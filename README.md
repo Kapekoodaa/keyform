@@ -10,6 +10,22 @@ A motion design and video production skill for coding agents. Start with a line 
 
 For a first cut, ask for a **contact sheet**. You’ll get a grid of stills to check the composition and reading order before spending time on a full render.
 
+## Explore the motion atlas
+
+![Bold type, paper collage, character, data, projected geometry, identity, generative lines and a modular pattern](docs/atlas.jpg)
+
+Mix [42 project types](references/atlas/jobs.md), [48 visual languages](references/atlas/looks.md), [43 animation techniques](references/atlas/methods.md), [27 destinations](references/atlas/surfaces.md) and [16 sound approaches](references/atlas/sounds.md). Each entry includes a production decision and something to check. The [atlas guide](references/atlas/README.md) shows how to combine them and develop unlisted styles.
+
+> $keyform Make a silent three-second cat reaction loop in cut paper. Use a held pose before the jump, keep the shadow grounded and make sure both ears stay in frame.
+
+[Watch the 24-second study reel](studies/atlas/reel.mp4)
+
+[Ten runnable studies](studies/atlas/) include eight short Python animations, a Blender sculpture and an accessible SVG interaction. The catalog is searchable with Python alone.
+
+```sh
+python scripts/atlas.py --job animated-poster --look swiss-grid --method procedural-geometry --surface led-wall --sound music-led
+```
+
 ## Cinematic motion with Forma
 
 ![Forma storyboard showing a prompt becoming a festival site and a second edit turning sunset into night](docs/forma.jpg)
@@ -43,7 +59,7 @@ Open a new Codex session and type `$keyform`. The link points to your checkout, 
 
 [SKILL.md](SKILL.md) directs the work from a brief through final playback. It links to focused guides for [production](references/production.md), [footage and compositing](references/footage.md), [sound and speech](references/sound-and-voice.md), and [delivery](references/delivery.md). The agent writes and runs the code in your project.
 
-**HyperFrames is optional.** If your project already uses it, Keyform follows that setup. The included examples use Canvas and FFmpeg. Examples with sound also use Python.
+**HyperFrames is optional.** If your project already uses it, Keyform follows that setup. Each example lists its own tools. The guides and lookup work independently of the renderers.
 
 ## Examples
 

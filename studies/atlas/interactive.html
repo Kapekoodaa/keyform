@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Daylight · reversible motion study</title>
+<style>
+body { margin:0; min-height:100svh; display:grid; place-items:center; background:#141528 }
+button { width:min(80vw,560px); padding:0; border:0; background:none; cursor:pointer; border-radius:999px }
+button:focus-visible { outline:4px solid white; outline-offset:8px }
+svg { display:block; width:100%; border-radius:999px; background:#ffbe72; overflow:hidden }
+path,circle,svg,g { transition:transform .68s cubic-bezier(.22,.72,.24,1),fill .48s,background .5s }
+[aria-pressed=true] svg { background:#252859 }
+[aria-pressed=true] g { transform:translateX(260px) }
+[aria-pressed=true] #shade { transform:translate(-80px,-17px); fill:#252859 }
+[aria-pressed=true] #far { fill:#615aab; transform:translateX(-22px) }
+[aria-pressed=true] #near { fill:#343772; transform:translateX(-65px) }
+@media (prefers-reduced-motion: reduce) { * { transition:none !important } }
+</style>
+<button type="button" aria-label="Night sky" aria-pressed="false">
+<svg viewBox="0 0 480 220" aria-hidden="true">
+<g><circle cx="110" cy="99" r="72" fill="#fff5c3"/>
+<circle id="shade" cx="260" cy="99" r="68" fill="#ffbe72"/></g>
+<path id="far" fill="#e26748" d="M-50 166L94 141L183 100L262 161L345 138L488 81L580 174V230H-50Z"/>
+<path id="near" fill="#a6373d" d="M-50 144Q110 235 232 158T580 186V230H-50Z"/>
+</svg>
+</button>
+<script>
+const toggle=document.querySelector('button');
+toggle.addEventListener('click',()=>toggle.setAttribute('aria-pressed',String(toggle.getAttribute('aria-pressed')!=='true')));
+</script>
+</html>

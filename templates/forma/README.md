@@ -64,3 +64,11 @@ For a different client, replace the sample identity throughout. Search film.cjs 
 - Share the working source with the lockfile, brief, assets, fonts and notices. Exclude node_modules and scratch renders. Include the approved MP4 separately.
 
 If canvas fails to load, check the Node architecture, rerun npm ci with optional dependencies enabled on the render machine and avoid copying node_modules across platforms. For missing input errors run commands from the folder containing brief.json. If the encoder stops, check FFmpeg stderr, libx264 availability and disk space before retrying.
+
+## Agent review sequence
+
+1. Write one sentence naming the visible change. Pick the most important before/after pair. Plan one thing the eye can follow across each transition. Cut any scene that only restates the previous one.
+2. For a matching brief, run `node <skill-root>/scripts/start-forma.cjs <new-project-directory>` from the user's workspace. Resolve skill-root from this SKILL.md. Work in the new directory. Run `npm ci`. Keep the working renderer and edit `brief.json` first. Replace the art, mark, controls and interaction as the brief requires. Check for leftover sample content.
+3. Run `npm run check`. **Open** `out/frames.jpg`. Judge the opening, change and landing at thumbnail size. Read every intended line at full size. Keep the edges quiet. Remove filler, corner credits, decorative status text, bottom rails and repeated one-word slogans with periods unless specifically required.
+4. Run `npm run check -- 2.71` for the shape handoff and `npm run check -- 12.63 0.06` for the wipe. Inspect the strips. Fix jumps at their source. Keep a moving control, its icon and its pointer under the same transform.
+5. Run `npm run preview` then `npm run verify -- preview`. Check the encoded film for attention, timing and audio. For preview requests deliver the preview. For final delivery, correct issues, run `npm run render` then `npm run verify`, inspect the final encode and deliver it with editable source. Report what actually ran and any checks you could not perform.

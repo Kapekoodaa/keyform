@@ -1,21 +1,19 @@
 ---
 name: keyform
-description: Direct, produce, render, or critique motion graphics and hybrid video. Use for cinematic camera moves, seamless shape transitions, Forma-style films, footage edits, title sequences, kinetic type, brand animation, data stories, interface demos, 3D composites, sound design, narration, captions, or delivery.
+description: Direct, produce, render, or critique motion graphics and hybrid video. Use for cinematic camera moves, seamless shape transitions, character animation, interactive states, motion identities, broadcast graphics, music visuals, generative art, footage edits, title sequences, kinetic type, brand animation, data stories, interface demos, 3D composites, sound design, narration, captions, or delivery.
 ---
 
 # Keyform
 
-## Fast path for cinematic motion
+## Start with the brief
 
-For a request like “make it like Forma”, “cinematic kinetic typography”, seamless shape transitions, or a polished product film, **read [the cinematic playbook](references/cinematic.md) and inspect [these frames](docs/forma.jpg) before coding**. Use the actual [Forma renderer](templates/forma/README.md) for a matching landscape prompt → result → revision story. For another subject, carry over the motion techniques and redesign the beats. Respect existing project tools. Do not insert a fake prompt, code, or product screen into an unrelated film.
+For new work, use the [motion atlas](references/atlas/README.md). Select only the rows needed. For a narrow fix or critique, go straight to the affected guide. Respect the user's chosen direction and the existing project. Keep the installed skill intact.
 
-1. Write one sentence naming the visible change. Pick the most important before/after pair. Plan one thing the eye can follow across each transition. Cut any scene that only restates the previous one.
-2. For a matching brief, run `node <skill-root>/scripts/start-forma.cjs <new-project-directory>` from the user's workspace. Resolve skill-root from this SKILL.md. Work in the new directory. Run `npm ci`. Keep the working renderer and edit `brief.json` first. Replace the art, mark, controls and interaction as the brief requires. Check for leftover sample content.
-3. Run `npm run check`. **Open** `out/frames.jpg`. Judge the opening, change and landing at thumbnail size. Read every intended line at full size. Keep the edges quiet. Remove filler, corner credits, decorative status text, bottom rails and repeated one-word slogans with periods unless specifically required.
-4. Run `npm run check -- 2.71` for the shape handoff and `npm run check -- 12.63 0.06` for the wipe. Inspect the strips. Fix jumps at their source. Keep a moving control, its icon and its pointer under the same transform.
-5. Run `npm run preview` then `npm run verify -- preview`. Check the encoded film for attention, timing and audio. For preview requests deliver the preview. For final delivery, correct issues, run `npm run render` then `npm run verify`, inspect the final encode and deliver it with editable source. Report what actually ran and any checks you could not perform.
-
-For a new renderer follow the same review sequence using its equivalents. If the task is a critique, storyboard, or stills only, stop at the requested deliverable.
+1. Choose a [job](references/atlas/jobs.md), [look](references/atlas/looks.md), [method](references/atlas/methods.md), [surface](references/atlas/surfaces.md) and [sound approach](references/atlas/sounds.md). These are independent choices. Use the tables directly or run `python <skill-root>/scripts/atlas.py --list all` then query selected keys. Resolve skill-root from this SKILL.md.
+2. Describe the starting state, change and landing. Set a timing source such as dialogue, a beat, a gesture, a simulation or a user action. State what remains fixed. For an unfamiliar style use the atlas's reference analysis and test a short fragment.
+3. Choose a renderer that can deliver the actual requested medium. Borrow only applicable techniques from the [ten studies](studies/atlas/), [dashboard](example/), [footage sample](studies/field-note/) or [cinematic playbook](references/cinematic.md). Use [Forma](templates/forma/README.md) for a matching prompt-driven website story or an explicit request for it. Never add a sample brand, prompt, code bridge, cursor or sunset to an unrelated brief.
+4. Build and inspect the key poses and hardest transition before polishing. Apply the rejection tests from the selected rows. Remove anything that competes with the subject. Check at delivery size and speed. For interactive work test interruption, keyboard operation and reduced motion. For a user-requested storyboard or draft, stop at that deliverable.
+5. Verify the actual output, supply editable sources and disclose untested conditions. Distinguish a written recipe, a rendered example and a tested runtime implementation.
 
 ## Use the guides that match the project
 
