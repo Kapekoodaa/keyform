@@ -15,6 +15,8 @@ For new work, use the [motion atlas](references/atlas/README.md). Select only th
 4. Build and inspect the key poses and hardest transition before polishing. Apply the rejection tests from the selected rows. Remove anything that competes with the subject. Check at delivery size and speed. For interactive work test interruption, keyboard operation and reduced motion. For a user-requested storyboard or draft, stop at that deliverable.
 5. Verify the actual output, supply editable sources and disclose untested conditions. Distinguish a written recipe, a rendered example and a tested runtime implementation.
 
+For product commercials, follow the [interaction review](references/review.md#prove-the-interaction-in-a-product-commercial). Verify each promised action is actually visible at phone size. Review quiet_spans from the inspector and justify each long hold. For simulated media controls derive all displayed state from a [single clock](studio/player.py).
+
 ## Run the tools when the brief fits
 
 For short type, photo, chart and abstract sequences, read [Studio](studio/README.md). Copy the nearest JSON example into the user project, replace sample content and run `python <skill-root>/studio/keyform.py plan BRIEF OUTPUT`. Set locked to true for a fixed time or type constraint. Inspect plan.json, board.jpg and the join sheets. Repair problems and rerun. Use preview for the timed pass and render for the master. Inspect the encoded file and report adjustments. Never deliver a sample as a new client project.

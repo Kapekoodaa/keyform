@@ -38,6 +38,22 @@ def sheet(frames, path, columns=3):
     out.save(path, quality=94)
 
 
+def find_holds(points, minimum=2.5, spacing=0.5):
+    """Report low visual activity, including holds with small moving controls."""
+    holds = []
+    start = end = None
+    for t, area in [*points, (None, 1)]:
+        if area < 0.035:
+            if start is None:
+                start = t
+            end = t
+        elif start is not None:
+            if end - start + spacing >= minimum:
+                holds.append([round(max(0, start - spacing), 3), round(end, 3)])
+            start = None
+    return holds
+
+
 def analyze(path, out, rate=6):
     info = probe(path)
     stream = next(s for s in info["streams"] if s["codec_type"] == "video")
@@ -51,6 +67,10 @@ def analyze(path, out, rate=6):
     n = 0
     step = max(1, round(fps / rate))
     interval = max(1, round(cap.get(cv.CAP_PROP_FRAME_COUNT) / step / 12))
+    # Compare on a half-second clock, independent of export cadence.
+    anchor = None
+    changes = []
+    stride = max(1, round(0.5 * fps / step))
     while cap.grab():
         n += 1
         if (n - 1) % step:
@@ -97,6 +117,12 @@ def analyze(path, out, rate=6):
                                 float(np.degrees(np.arctan2(mat[1, 0], mat[0, 0]))), 2
                             ),
                         }
+        if len(samples) % stride == 0:
+            if anchor is not None:
+                area = float(np.mean(cv.absdiff(anchor, gray) > 12))
+                row["changed_fraction"] = round(area, 5)
+                changes.append((row["seconds"], area))
+            anchor = gray
         samples.append(row)
         prev = gray
     cap.release()
@@ -110,6 +136,7 @@ def analyze(path, out, rate=6):
         fps=fps,
         frames_read=n,
         cut_candidates=[r["seconds"] for r in samples if r.get("possible_cut")],
+        quiet_spans=find_holds(changes, 2.5, stride * step / fps),
         samples=samples,
     )
     (out / "motion.json").write_text(json.dumps(report, indent=2))

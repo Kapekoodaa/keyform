@@ -37,3 +37,11 @@ For a scored piece, listen at normal volume on speakers or headphones. Sweep for
 ## Hand off
 
 Include the playable render, source, and the command that renders it. State the duration, frame rate, and any limits in what you could verify. For a loop, tell the viewer to enable repeat when the format or player does not loop automatically.
+
+## Prove the interaction in a product commercial
+
+Before rendering, list each promised action and its visible consequence. For discovery, show the query, at least two distinguishable options, a selection and the resulting state. Test at phone size. A cropped sliver of thumbnails cannot carry a collection scene. Reframe the results after the query instead of leaving them below an empty field.
+
+Compare the frame before contact, the pressed frame and the first settled result. Follow one recognizable feature such as a selected cover expanding from its actual bounds into the listening scene. Remove duplicate labels when the cover takes over. Make the transition audible through an intentional change in arrangement or perspective. Check playback icon, elapsed time, remaining time and progress together.
+
+Compare the middle of the longest hold with both ends. If a promise such as immersion is represented only by an advancing bar, design a change inside the subject. For example, an illustrated boat can move along the painted current as the camera follows the wake. Use separate layers, preserve occlusion and let the music motivate the movement. Leave room to appreciate the resulting composition. Shorten a static signoff if the main action needs that time.

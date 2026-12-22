@@ -75,6 +75,7 @@ def export(doc, base, out, master):
     if review["frames_read"] != count:
         raise RuntimeError("Missing decoded frames")
     print(path, count, "frames. Review large changes at", review["cut_candidates"])
+    print("Review low-motion holds", review["quiet_spans"])
     if audio:
         meter = subprocess.run(
             [
@@ -106,7 +107,9 @@ def main():
     base = args.input.parent
     out = args.output
     if args.mode == "inspect":
-        print("Candidate changes", analyze(args.input, out)["cut_candidates"])
+        report = analyze(args.input, out)
+        print("Candidate changes", report["cut_candidates"])
+        print("Review low-motion holds", report["quiet_spans"])
         return
     doc = plan(json.loads(args.input.read_text()), base)
     out.mkdir(parents=True, exist_ok=True)

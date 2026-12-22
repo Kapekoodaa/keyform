@@ -14,6 +14,30 @@ class Studio(unittest.TestCase):
         self.shot = dict(title="Blue sky", art="waves", seconds=3)
         self.doc = dict(style="press", ratio="16:9", sound=True, scenes=[self.shot])
 
+    def test_quiet_spans(self):
+        from inspect_video import find_holds
+
+        samples = [(i / 2, 0.01) for i in range(1, 13)]
+        samples[5] = (3, 0.42)
+        self.assertEqual(find_holds(samples), [[0, 2.5], [3, 6]])
+        self.assertEqual(find_holds(samples[:4]), [])
+
+    def test_player(self):
+        from player import playback
+
+        opts = dict(start=8, duration=222, offset=30)
+        self.assertEqual(playback(7, **opts)["control"], "play")
+        state = playback(12, **opts)
+        self.assertEqual(
+            state,
+            dict(
+                control="pause", fraction=34 / 222, elapsed="00:34", remaining="03:08"
+            ),
+        )
+        self.assertEqual(playback(18, stop=12, **opts)["elapsed"], "00:34")
+        self.assertEqual(playback(300, **opts)["control"], "play")
+        self.assertEqual(playback(300, **opts)["fraction"], 1)
+
     def test_examples(self):
         for name in ["coast", "transit"]:
             doc = plan(json.loads((ROOT / (name + ".json")).read_text()), ROOT)
