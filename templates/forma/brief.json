@@ -1,0 +1,14 @@
+{
+  "brand": "Forma",
+  "tools": ["Website", "Poster", "Brand"],
+  "request": "Build a site for a desert music festival",
+  "revision": "Take it past sunset",
+  "title": "Mirage",
+  "description": "Three nights of sound in the desert",
+  "navigation": ["Lineup", "Festival info"],
+  "action": "Get tickets",
+  "signoff": "Made in Forma",
+  "art": ["dunes0.png", "dunes1.png"],
+  "light": ["silk0.png", "silk1.png"],
+  "accent": "#ff713b"
+}

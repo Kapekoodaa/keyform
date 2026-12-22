@@ -1,0 +1,11 @@
+{
+  "name": "keyform-forma",
+  "private": true,
+  "scripts": {
+    "check": "node film.cjs check",
+    "preview": "node film.cjs preview",
+    "render": "node film.cjs render",
+    "verify": "node verify.cjs"
+  },
+  "dependencies": {"@napi-rs/canvas": "1.2.1"}
+}

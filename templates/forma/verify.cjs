@@ -1,0 +1,12 @@
+const {execFileSync: run}=require('node:child_process');
+const mode=process.argv[2]||'render';
+if (!['preview','render'].includes(mode)) throw Error('Expected preview or render');
+const file='out/'+mode+'.mp4';
+const info=JSON.parse(run('ffprobe',['-v','error','-show_streams','-show_format','-of','json',file]));
+const v=info.streams.find(s=>s.codec_type==='video'), a=info.streams.find(s=>s.codec_type==='audio');
+const [w,h,f]=mode==='render'?[1920,1080,60]:[960,540,24];
+if (!v||!a||v.width!==w||v.height!==h||v.codec_name!=='h264'||v.pix_fmt!=='yuv420p'||v.avg_frame_rate!==f+'/1'||+v.nb_frames!==17*f||a.codec_name!=='aac'||a.channels!==2||![a,v,info.format].every(s=>Math.abs(+s.duration-17)<.045)) throw Error('Unexpected format or duration. Inspect with ffprobe '+file);
+run('ffmpeg',['-hide_banner','-nostats','-xerror','-i',file,'-af','ebur128=peak=true:framelog=verbose','-f','null','-'],{stdio:'inherit'});
+const sheet='out/'+mode+'-encoded.jpg';
+run('ffmpeg',['-v','error','-y','-i',file,'-vf','fps=1,scale=384:216,tile=4x5','-frames:v','1','-q:v','2',sheet]);
+console.log('Decoded',file,w,h,f+'fps',v.nb_frames,'frames. Review',sheet,'and listen before delivery.');
