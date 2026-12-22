@@ -6,6 +6,14 @@ Watch at normal speed and at the size the viewer will see. Ask what looked impor
 
 Then scrub the edit. Inspect just before a move, at its fastest point, and at the first settled frame. Look for clipped glyphs, objects crossing unintentionally, and framing that crops a value or unit. For a seam, inspect the last and first few frames consecutively and loop three times at speed. A matching pose still jumps if an object changes speed or direction at the cut.
 
+## Edit the frame
+
+Load actual keyframes and a frame from the busiest transition. Inspect the corners and the bottom edge first. Check each element there, including chapter numbers, badges, taglines, rules, progress marks, and status bars. Hide it in the composition if the viewer can follow the same beat without it.
+
+For each remaining secondary label, identify what the viewer learns by reading it now. If the scene already shows the information, remove the duplicate. For instance, a transit stop can be named next to its marker. Repeating the journey in a persistent strip takes attention off the route. A playhead and beat numbers can explain timing on a sequencer. An ornamental bar count adds a second place to look.
+
+Export the revised still and compare it with the original at about one quarter of delivery size. Confirm that the main action is easier to find and required labels or captions still read. Apply the same cleanup to repeated shot templates before rendering.
+
 ## Check the idea against the frames
 
 | Format | Check |

@@ -54,7 +54,9 @@ Share the same state transitions, data and drawing routines between a playable d
 
 ## Direct the eye
 
-Choose type and color for the subject. Reserve the strongest contrast for the current action. Inspect the video at a quarter of its width. Remove redundant counters, tiny decorative labels, edge lines and generic corner marks. Keep essential context legible during close-ups. If an important value disappears on a push, show it clearly before or after.
+Start keyframes with the main subject and the words needed to understand it. Keep unused space clear. Add text where it serves the current beat, and place a label next to the object it identifies. Let a headline carry the beat on its own when a subtitle would say the same thing.
+
+Leave corners and the bottom edge clear by default. Add lower thirds, persistent overlays, or tiny metadata only when the brief or the information shown actually calls for them. Captions and functional labels should be readable at the intended size. Before the full render, apply the [frame edit](references/review.md#edit-the-frame) to each keyframe and the busiest moment between them.
 
 For pointer shots, try a 0.6–1.2 second curved pointer move, a short pause before contact and a subtle 80–140 ms press. Use a smooth quintic ease for the camera and shorter ease-outs for UI responses. Vary timing with distance and reading load. Check the first and last frames of masks, wipes and changes of scale.
 
