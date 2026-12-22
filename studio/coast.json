@@ -1,0 +1,11 @@
+{
+  "ratio": "16:9",
+  "style": "tidal",
+  "sound": true,
+  "scenes": [
+    {"title": "What does the ocean sound like?", "art": "shell", "seconds": 3.4, "cue": "resonance"},
+    {"title": "A low hum", "art": "waves", "seconds": 2.7, "transition": "sweep", "cue": "tide", "reverse": true},
+    {"title": "A thousand tiny clicks", "art": "particles", "seconds": 2.9, "transition": "iris", "cue": "grain"},
+    {"title": "Listen to the tide", "art": "shell", "seconds": 3.2, "transition": "push", "cue": "resonance", "reverse": true}
+  ]
+}

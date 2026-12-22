@@ -1,0 +1,8 @@
+{
+  "ratio":"9:16", "style":"signal", "sound":false,
+  "scenes":[
+    {"title":"How we get to work","art":"rings","seconds":2.5},
+    {"title":"Trips per week","data":{"Bike":32,"Train":27,"Car":15},"seconds":3.5,"transition":"push"},
+    {"title":"Bikes lead by five trips","art":"rings","seconds":3,"transition":"sweep"}
+  ]
+}

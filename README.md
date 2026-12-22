@@ -10,6 +10,14 @@ A motion design and video production skill for coding agents. Start with a line 
 
 For a first cut, ask for a **contact sheet**. You’ll get a grid of stills to check the composition and reading order before spending time on a full render.
 
+## Build with Keyform Studio
+
+[Studio](studio/README.md) turns an editable JSON brief into a storyboard, transition sheets, a scored preview and a checked master. It measures and refits text, protects reading time and lets you lock exact requirements. Its separate video inspector works on local reference clips and other renderers' outputs.
+
+![Studio storyboard for a sound-led ocean sequence](docs/studio.jpg)
+
+> $keyform Use Studio to make a vertical comparison from my three monthly totals. Keep the numbers accurate, use the signal palette, and show me the silent preview.
+
 ## Explore the motion atlas
 
 ![Bold type, paper collage, character, data, projected geometry, identity, generative lines and a modular pattern](docs/atlas.jpg)
