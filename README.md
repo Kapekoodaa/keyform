@@ -2,7 +2,7 @@
 
 ![Animated Keyform wordmark](docs/keyform.gif)
 
-A motion design skill for coding agents. Give it a line of copy, a dataset, a logo, or a working app. Keyform helps your agent decide what moves, when it moves, and where to let the viewer look.
+A motion design and video production skill for coding agents. Start with a line of copy, footage, a voiceover, a logo, a dataset, or a working app. Keyform helps turn it into a timed piece with editable source and a checked render.
 
 ## Try it in Codex
 
@@ -25,6 +25,7 @@ Open a new Codex session and type `$keyform`. The link points to your checkout, 
 
 | Bring | Ask Keyform to… |
 | --- | --- |
+| A clip and a script | Cut a short field note with a label that follows the action, clean narration, and captions. |
 | A logo | Build a four-second reveal from a single shape in the mark. Match the first and last frames. |
 | A CSV | Trace the biggest change over the year. Keep the scale fixed and label the turning point. |
 | A concept | Explain how a queue works using three shapes, one line, and no narration. |
@@ -32,12 +33,13 @@ Open a new Codex session and type `$keyform`. The link points to your checkout, 
 
 ## How it works
 
-[SKILL.md](SKILL.md) guides the agent through shot planning, animation, sound, and playback checks. The agent writes and runs the code in your project.
+[SKILL.md](SKILL.md) directs the work from a brief through final playback. It links to focused guides for [production](references/production.md), [footage and compositing](references/footage.md), [sound and speech](references/sound-and-voice.md), and [delivery](references/delivery.md). The agent writes and runs the code in your project.
 
-**HyperFrames is optional.** If your project already uses it, Keyform follows that setup. The included examples use Canvas and FFmpeg. The longer walkthrough also uses Python for sound.
+**HyperFrames is optional.** If your project already uses it, Keyform follows that setup. The included examples use Canvas and FFmpeg. Examples with sound also use Python.
 
 ## Examples
 
+- **Field Note** combines time-lapse footage with animation, narration, a sparse score, and captions. [Watch the mixed-media study](studies/field-note/)
 - **Breathing Room** uses expanding space to give a two-word headline its rhythm. [Watch the loop and see the source](studies/#breathing-room)
 - **A Queue** follows three lettered tiles to show first in, first out. [Watch the explainer and see the source](studies/#a-queue)
 - **Tempo** follows a listening spike through a working dashboard. [Explore the walkthrough](example/)

@@ -1,9 +1,21 @@
 ---
 name: keyform
-description: Plan, create, render, or critique motion graphics with code. Use for kinetic typography, logo reveals, seamless loops, animated data visualizations, visual explainers, interface walkthroughs, and synchronized sound design.
+description: Direct, produce, render, or critique motion graphics and hybrid video. Use for footage edits, title sequences, kinetic type, brand animation, data stories, interface demos, 3D composites, sound design, narration, captions, or delivery.
 ---
 
 # Keyform
+
+## Use the guides that match the project
+
+| Need | Guide |
+| --- | --- |
+| Brief, story beats, editorial cuts, social versions or localization | [Production](references/production.md) |
+| Footage, stills, tracking, mattes, color or retiming | [Footage and compositing](references/footage.md) |
+| Script, narration, music, effects, mixing or captions | [Sound and voice](references/sound-and-voice.md) |
+| Playback critique, continuity and loop seams | [Review](references/review.md) |
+| Format, encoding, inspection and handoff | [Delivery](references/delivery.md) |
+
+Use text, storyboards, or proxies to confirm the direction early. When a project has footage, voice, or both, align the edit around source action and phrasing before committing to frame-specific effects. Load the relevant guides as needed and follow the project's tools and conventions.
 
 ## Establish the brief
 
