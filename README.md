@@ -39,7 +39,8 @@ Open a new Codex session and type `$keyform`. The link points to your checkout, 
 
 ## Examples
 
-- **Field Note** combines time-lapse footage with animation, narration, a sparse score, and captions. [Watch the mixed-media study](studies/field-note/)
 - **Breathing Room** uses expanding space to give a two-word headline its rhythm. [Watch the loop and see the source](studies/#breathing-room)
 - **A Queue** follows three lettered tiles to show first in, first out. [Watch the explainer and see the source](studies/#a-queue)
 - **Tempo** follows a listening spike through a working dashboard. [Explore the walkthrough](example/)
+
+For a runnable illustration of footage compositing, caption muxing, and gain automation, see the [Field Note technical sample](studies/field-note/).

@@ -1,10 +1,10 @@
-# Field Note
+# Field Note technical sample
 
 ![A flower time-lapse beside a red illustration and the words “to bloom”](poster.jpg)
 
 [Watch the ten-second study](field-note.mp4) · [English captions](captions.vtt)
 
-The opening asks the viewer to look at the bud. The footage carries the main action. A flat red illustration opens alongside the real flower, and the second line of narration arrives just before the title resolves. The music uses a few plucked notes with gain ramps under the two phrases. The source audio is replaced by the original score and a synthetic voice.
+This sample demonstrates compositing a video plate, ducking a generated score under speech, and exporting selectable captions. The simple illustration mirrors the footage and the synthetic voice is a scratch track. Use the build to inspect those mechanics. For finished creative work, give each layer a distinct role and judge the voice and sound in playback.
 
 ## Rebuild or adapt
 

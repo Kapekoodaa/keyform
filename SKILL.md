@@ -57,6 +57,8 @@ For pointer shots, try a 0.6–1.2 second curved pointer move, a short pause bef
 
 ## Score and verify
 
+Before finishing, compare the cut with secondary layers muted or hidden. Keep a layer when it adds information, directs attention, or supplies a specific feeling the cut needs. Use speech where it adds context or perspective. Validate voice and sound in playback before calling a sound-led piece finished. If playback is unavailable, ship a clearly labeled draft when useful.
+
 Use the [playback review guide](references/review.md) to check legibility, continuity and the loop seam. Fix the issue that changes what the viewer understands before polishing secondary movement.
 
 Mark contact, acceleration, reveal and hold times. Choose a few events to emphasize. Vary material, weight and stereo position with the action. Leave room for silence. Introduce rhythm only when motivated by the subject. Watch muted, then listen separately where supported. Check encoded true peak, loudness, sync and end tails.

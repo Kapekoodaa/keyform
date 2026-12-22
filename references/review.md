@@ -16,6 +16,12 @@ Then scrub the edit. Inspect just before a move, at its fastest point, and at th
 | Data | Pause at the comparison and read both units. Verify the values against source data. |
 | Interface | Follow the pointer to the control and check that its response begins at the right moment. Test the same action in the working app. |
 
+## Review the creative cut
+
+Pick the shot you would show on its own. If the motion only fills space or repeats information already in the footage, try removing that layer. In a narrated piece, listen for a line that only names what's visible. Cut it or give it a job the image cannot do, such as explaining why the change matters. Compare the cut both ways at normal speed.
+
+For sound-led work, listen to the finished encode for voice performance, cue variety, and balance. Meter readings check levels. A listening pass is how you judge the delivery and whether the sound belongs with the cut. When you can only do technical checks, describe the result as a draft and identify what still needs listening.
+
 ## Listen separately
 
 For a scored piece, listen at normal volume on speakers or headphones. Sweep for repeated effects and check that tails clear the next cue. Compare against a muted pass to see whether the visual story still works. For silent playback, use timing and consistent marks to carry information that audio might otherwise supply.
