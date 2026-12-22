@@ -1,5 +1,7 @@
 # Tempo
 
+![Tempo dashboard walkthrough](../docs/tempo.gif)
+
 A scripted ChatGPT conversation opens a functional music analytics demo with fictional listening data. No API key or network connection is needed for playback.
 
 On Linux use Node 22+, Python 3 with numpy and scipy, and FFmpeg with libx264. Run `npm ci` here, then `sh build.sh check` to make Tempo.html and preview stills. Run `sh build.sh` for the film. The build overwrites generated outputs in this folder. Fonts are included under the SIL Open Font License.

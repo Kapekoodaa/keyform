@@ -1,49 +1,39 @@
-# Product Motion
+# Keyform
 
-A Codex skill for turning a working interface into a short product film. It helps plan the story, choreograph clicks and camera moves, score the action, and check the final render.
+![Animated Keyform wordmark](docs/keyform.gif)
 
-![Tempo demo showing a prompt becoming an interactive dashboard, then drilling into tracks and cities](docs/tempo.gif)
+A motion design skill for coding agents. Give it a line of copy, a dataset, a logo, or a working app. Keyform helps your agent decide what moves, when it moves, and where to let the viewer look.
 
-**Tempo** follows one spike in listening activity from a bar on a chart to a track and a city. The [example](example/) uses a scripted ChatGPT conversation and fictional data. Its clickable dashboard and 60 fps film share the same drawing code.
+## Try it in Codex
 
-## Use it in Codex
+> $keyform Animate the words “Take your time” in six seconds. Let “Take” rush in, give “your” a beat, then stretch “time” across the frame. Make it loop.
 
-Clone this repository into your personal skills directory using an account with access.
+For a first cut, ask for a **contact sheet**. You’ll get a grid of stills to check the composition and reading order before spending time on a full render.
+
+## Install
+
+From the root of your local clone, run the following in a macOS or Linux terminal.
 
 ```sh
 mkdir -p ~/.agents/skills
-git clone https://github.com/Kapekoodaa/product-motion.git ~/.agents/skills/product-motion
+ln -s "$PWD" ~/.agents/skills/keyform
 ```
 
-Open a fresh Codex session in your project and try this prompt.
+Open a new Codex session and type `$keyform`. The link points to your checkout, so pulling updates there keeps the skill current.
 
-> $product-motion Make a 25-second walkthrough of our search feature. Start with a messy inbox, filter down to a single invoice, then open it. Keep the sender and amount readable. Show me a contact sheet before rendering.
+## Other starting points
 
-The [skill](SKILL.md) provides direction. Your agent still needs access to the app or example files and the tools used to render them.
+| Bring | Ask Keyform to… |
+| --- | --- |
+| A logo | Build a four-second reveal from a single shape in the mark. Match the first and last frames. |
+| A CSV | Trace the biggest change over the year. Keep the scale fixed and label the turning point. |
+| A concept | Explain how a queue works using three shapes, one line, and no narration. |
+| An app | Follow one search from the first keystroke to the right result. Hold long enough to read it. |
 
-## Render Tempo
+## How it works
 
-The example uses Node Canvas for graphics, Python for sound, and FFmpeg for encoding. HyperFrames is optional. No paid rendering service or API key is required.
+[SKILL.md](SKILL.md) guides the agent through shot planning, animation, sound, and playback checks. The agent writes and runs the code in your project.
 
-With Node 22+, Python 3 and FFmpeg installed on Linux, run these commands from the repository root.
+**HyperFrames is optional.** If your project already uses it, Keyform follows that setup. The included examples use Canvas and FFmpeg. The longer walkthrough also uses Python for sound.
 
-```sh
-cd example
-npm ci
-sh build.sh check
-```
-
-Open `Tempo.html` to try the dashboard or inspect the generated JPEGs. For the full 33.5-second film, run the following in the same directory.
-
-```sh
-python3 -m venv .venv
-. .venv/bin/activate
-python3 -m pip install numpy scipy
-sh build.sh
-```
-
-The result is `Tempo.mp4` at 1920 × 1080 with stereo audio. See the [editing and test guide](example/README.md) to change the demo.
-
-## Already using HyperFrames?
-
-Use Product Motion to plan the shots and your existing HyperFrames project to render them. The bundled Tempo renderer runs independently. There is no HyperFrames adapter in this repository.
+[Animate the wordmark](docs/wordmark.cjs) · [Explore the Tempo walkthrough](example/)

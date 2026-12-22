@@ -1,39 +1,48 @@
 ---
-name: product-motion
-description: Direct and render short product walkthroughs with kinetic type, working UI, purposeful camera moves and synchronized original audio. Use when making, reviewing or refining a software demo video.
+name: keyform
+description: Plan, create, render, or critique motion graphics with code. Use for kinetic typography, logo reveals, seamless loops, animated data visualizations, visual explainers, interface walkthroughs, and synchronized sound design.
 ---
+
+# Keyform
+
+## Establish the brief
+
+Decide what the viewer should remember after one watch. Identify the delivery surface, aspect ratio, duration, available assets and sound requirements. Respect existing brand guidelines. Use the user's words and data accurately. If the brief leaves room, choose a direction and state the assumptions in the handoff.
+
+Sketch the strongest still first. Lay out a timeline in seconds with a focal point, action and reading hold for each beat. Test the text at actual delivery size. For an open brief, make a contact sheet and use it to refine the sequence before rendering. If the user asked for a review first, stop at that milestone.
 
 ## Pick the renderer
 
-Check the project files and installed tools. If the project already uses HyperFrames, follow its local composition and rendering instructions. Apply the shot planning and review steps below to that timeline. For a standalone demo, copy the example into a fresh working directory before editing and building. Keep the installed skill intact.
+Inspect project files and installed tools. For an existing HyperFrames project, follow its composition, timeline and export conventions. Otherwise choose a tool that suits the scene. The small Canvas loop in [wordmark.cjs](docs/wordmark.cjs) shows how to draw frames and encode a GIF. For a standalone interface walkthrough, copy the [example](example/) into a fresh working directory before editing. Keep the installed skill intact.
 
-## Choose the moment
+## Choose a motion principle
 
-Write the question the viewer should be able to answer after one watch. Pick a path with a visible result and work backwards to the first click. Use the actual product when available. Clearly identify prototypes and sample data in the handoff. Keep private details out of captures.
+Use the relevant guidance for the brief.
 
-## Build a sequence
+- **Kinetic type.** Read the line aloud and mark the stressed word. Give it the strongest change in scale, position or rhythm. Measure rendered glyphs, check descenders against masks and hold the full sentence long enough to read.
+- **Brand animation.** Find a distinctive shape or negative space in the supplied mark. Let that shape drive the reveal. Resolve to the original geometry, spacing and colors. Compare the final frame against the source.
+- **Data stories.** Verify units, dates and totals. Keep axes stable across comparisons. If a scale changes, make that change explicit. Keep labels attached to their values and distinguish interpolated motion from observed data.
+- **Explainers.** Show the starting state, change one condition, then show its effect. Preserve the identity of each object across cuts. Test whether a viewer could follow the cause and effect with sound muted.
+- **Interfaces.** Frame the task, lead into the target, settle, press, show the result, then reorient. Avoid moving the camera and reflowing the UI at full speed simultaneously. Use the actual product when available. Identify prototypes and sample data in the handoff. Keep private details out of captures.
 
-- Establish the goal with one readable line or action. Show the input, the response, and the moment the viewer gains control.
-- Preserve one anchor through a scene change. In the example the green Open button expands to cover the cut and reveals the app.
-- Give each click an intent. Show the whole layout first. Lead into the target, settle, press, show the result, then reorient. Avoid moving the camera and reflowing the UI at full speed simultaneously.
-- Hold on the evidence. Reuse the values the viewer just discovered in the ending. Remove any closing line that competes with the takeaway.
+## Build the timeline
 
-## Make the UI work
+Derive time from frame index / fps. Seed randomness and keep simulation steps deterministic. For a loop of N frames, sample phases 0 through (N−1)/N. Check position and velocity across the wrap by playing three repeats. Avoid a duplicate end frame.
+
+Preserve a visual anchor across a cut. Let the outgoing shape motivate the next composition. Use contrast to direct attention and hold on the result. Cut any closing line that competes with the takeaway.
+
+## For interactive scenes
 
 Share the same state transitions, data and drawing routines between a playable demo and the renderer where possible. Record input times in seconds and positions in logical UI coordinates. Derive each frame independently from frame index / fps. Use one transform for the product and pointer. Test the filmed clicks by hit testing on the actual interactive version, including alternative tabs, back paths and totals.
 
 ## Direct the eye
 
-Choose type and color for the product. Reserve the strongest contrast for the current action. Inspect the video at a quarter of its width. Remove redundant counters, tiny decorative labels, edge lines and generic corner marks. Keep essential context legible during close-ups. If an important value disappears on a push, show it clearly before or after.
+Choose type and color for the subject. Reserve the strongest contrast for the current action. Inspect the video at a quarter of its width. Remove redundant counters, tiny decorative labels, edge lines and generic corner marks. Keep essential context legible during close-ups. If an important value disappears on a push, show it clearly before or after.
 
-Try a 0.6–1.2 second curved pointer move, a short pause before contact and a subtle 80–140 ms press. Use a smooth quintic ease for the camera and shorter ease-outs for UI responses. Vary timing with distance and reading load. Check the first and last frames of masks, wipes and changes of scale.
+For pointer shots, try a 0.6–1.2 second curved pointer move, a short pause before contact and a subtle 80–140 ms press. Use a smooth quintic ease for the camera and shorter ease-outs for UI responses. Vary timing with distance and reading load. Check the first and last frames of masks, wipes and changes of scale.
 
 ## Score and verify
 
 Mark contact, acceleration, reveal and hold times. Choose a few events to emphasize. Vary material, weight and stereo position with the action. Leave room for silence. Introduce rhythm only when motivated by the subject. Watch muted, then listen separately where supported. Check encoded true peak, loudness, sync and end tails.
 
-Render a contact sheet first. Step through risky transitions. Export H.264, yuv420p, 1080p60 and AAC for a landscape master unless otherwise requested. Decode the finished file, verify duration and inspect small playback. Report any unverified playback conditions.
-
-## Example
-
-See example/README.md for the runnable Tempo project. Adapt its timing and state model to the new story. Choose the art direction independently.
+Render a contact sheet first. Step through risky transitions. Match the requested format. For a landscape video default to H.264, yuv420p, 1080p60 and AAC if audio is present. For GIFs, check the palette, frame timing, loop and file size. Decode the finished file, verify duration and inspect small playback. Report any unverified playback conditions.
