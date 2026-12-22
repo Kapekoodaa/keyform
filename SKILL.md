@@ -1,9 +1,21 @@
 ---
 name: keyform
-description: Direct, produce, render, or critique motion graphics and hybrid video. Use for footage edits, title sequences, kinetic type, brand animation, data stories, interface demos, 3D composites, sound design, narration, captions, or delivery.
+description: Direct, produce, render, or critique motion graphics and hybrid video. Use for cinematic camera moves, seamless shape transitions, Forma-style films, footage edits, title sequences, kinetic type, brand animation, data stories, interface demos, 3D composites, sound design, narration, captions, or delivery.
 ---
 
 # Keyform
+
+## Fast path for cinematic motion
+
+For a request like “make it like Forma”, “cinematic kinetic typography”, seamless shape transitions, or a polished product film, **read [the cinematic playbook](references/cinematic.md) and inspect [these frames](docs/forma.jpg) before coding**. Use the actual [Forma renderer](templates/forma/README.md) for a matching landscape prompt → result → revision story. For another subject, carry over the motion techniques and redesign the beats. Respect existing project tools. Do not insert a fake prompt, code, or product screen into an unrelated film.
+
+1. Write one sentence naming the visible change. Pick the most important before/after pair. Plan one thing the eye can follow across each transition. Cut any scene that only restates the previous one.
+2. For a matching brief, run `node <skill-root>/scripts/start-forma.cjs <new-project-directory>` from the user's workspace. Resolve skill-root from this SKILL.md. Work in the new directory. Run `npm ci`. Keep the working renderer and edit `brief.json` first. Replace the art, mark, controls and interaction as the brief requires. Check for leftover sample content.
+3. Run `npm run check`. **Open** `out/frames.jpg`. Judge the opening, change and landing at thumbnail size. Read every intended line at full size. Keep the edges quiet. Remove filler, corner credits, decorative status text, bottom rails and repeated one-word slogans with periods unless specifically required.
+4. Run `npm run check -- 2.71` for the shape handoff and `npm run check -- 12.63 0.06` for the wipe. Inspect the strips. Fix jumps at their source. Keep a moving control, its icon and its pointer under the same transform.
+5. Run `npm run preview` then `npm run verify -- preview`. Check the encoded film for attention, timing and audio. For preview requests deliver the preview. For final delivery, correct issues, run `npm run render` then `npm run verify`, inspect the final encode and deliver it with editable source. Report what actually ran and any checks you could not perform.
+
+For a new renderer follow the same review sequence using its equivalents. If the task is a critique, storyboard, or stills only, stop at the requested deliverable.
 
 ## Use the guides that match the project
 

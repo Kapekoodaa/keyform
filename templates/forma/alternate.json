@@ -1,0 +1,14 @@
+{
+  "brand": "Muse",
+  "tools": ["Website", "Print", "Logo"],
+  "request": "Make a site for my desert photo show",
+  "revision": "Show the night series",
+  "title": "Dusk",
+  "description": "A solo exhibition by Lena Park",
+  "navigation": ["Works", "Visit"],
+  "action": "Plan a visit",
+  "signoff": "Made in Muse",
+  "art": ["dunes0.png", "dunes1.png"],
+  "light": ["silk0.png", "silk1.png"],
+  "accent": "#ec5d38"
+}

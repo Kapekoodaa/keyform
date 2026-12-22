@@ -10,6 +10,14 @@ A motion design and video production skill for coding agents. Start with a line 
 
 For a first cut, ask for a **contact sheet**. You’ll get a grid of stills to check the composition and reading order before spending time on a full render.
 
+## Cinematic motion with Forma
+
+![Forma storyboard showing a prompt becoming a festival site and a second edit turning sunset into night](docs/forma.jpg)
+
+> $keyform Make a 17-second film for a fictional website builder called Muse. Show a desert photography exhibition being built, then switch to the night series. Use the Forma template. Give me the preview and editable source.
+
+The [cinematic playbook](references/cinematic.md) breaks down the camera, type, transitions, artwork and score. The [runnable template](templates/forma/README.md) includes the fonts, art, sound and source. It runs with Node, npm and FFmpeg. HyperFrames is optional for Keyform and isn't needed for this example.
+
 ## Install
 
 From the root of your local clone, run the following in a macOS or Linux terminal.

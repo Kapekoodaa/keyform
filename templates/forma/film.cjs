@@ -530,7 +530,16 @@ async function run() {
   silk = imgs.slice(0, 2);
   land = imgs.slice(2);
   if (mode === "check") {
-    const times = [
+    // Optional argument samples 15 instants around a contact or mask boundary.
+    const center = Number(process.argv[3]);
+    const step = Number(process.argv[4] ?? 1 / 60);
+    if (process.argv[3] !== undefined &&
+        (!(step > 0) || !(center >= 7 * step && center + 7 * step < duration)))
+      throw Error("Choose a center and positive spacing in seconds inside the film");
+    const detail = Number.isFinite(center);
+    const times = detail
+      ? Array.from({ length: 15 }, (_, i) => +(center + (i - 7) * step).toFixed(5))
+      : [
       0.86, 2.52, 2.78, 4.99, 5.55, 6.46, 7.36, 8.52, 9.64, 11.86, 12.62, 13.84,
       14.74, 15.28, 16.3,
     ];
@@ -541,8 +550,9 @@ async function run() {
       grid.drawImage(canvas, (i % 3) * 480, Math.floor(i / 3) * 270, 480, 270);
       fs.writeFileSync("out/" + t + ".jpg", canvas.toBuffer("image/jpeg", 92));
     }
-    fs.writeFileSync("out/frames.jpg", sheet.toBuffer("image/jpeg", 92));
-    console.log("Inspect out/frames.jpg and individual stills in out/");
+    const name = detail ? "out/strip-" + center + ".jpg" : "out/frames.jpg";
+    fs.writeFileSync(name, sheet.toBuffer("image/jpeg", 92));
+    console.log("Inspect", name, "and individual stills in out/", times);
     return;
   }
   const ff = spawn(
