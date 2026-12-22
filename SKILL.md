@@ -9,6 +9,7 @@ description: Direct, produce, render, or critique motion graphics and hybrid vid
 
 | Need | Guide |
 | --- | --- |
+| Opening, strongest beat, and ending keyframes | [Visual direction](references/visual-direction.md) |
 | Brief, story beats, editorial cuts, social versions or localization | [Production](references/production.md) |
 | Footage, stills, tracking, mattes, color or retiming | [Footage and compositing](references/footage.md) |
 | Script, narration, music, effects, mixing or captions | [Sound and voice](references/sound-and-voice.md) |
@@ -21,7 +22,9 @@ Use text, storyboards, or proxies to confirm the direction early. When a project
 
 Decide what the viewer should remember after one watch. Identify the delivery surface, aspect ratio, duration, available assets and sound requirements. Respect existing brand guidelines. Use the user's words and data accurately. If the brief leaves room, choose a direction and state the assumptions in the handoff.
 
-Sketch the strongest still first. Lay out a timeline in seconds with a focal point, action and reading hold for each beat. Test the text at actual delivery size. For an open brief, make a contact sheet and use it to refine the sequence before rendering. If the user asked for a review first, stop at that milestone.
+For a new visual direction, build three representative keyframes for the opening, strongest beat, and ending. Use actual copy, palette, composition, and rendering style. See the [visual direction pass](references/visual-direction.md) for what to check and how to review it with the user.
+
+Lay out a timeline in seconds with a focal point, action and reading hold for each beat. Test the text at actual delivery size. If the user asked to approve the direction before animation, stop at the keyframes. If they asked for a preview, use the keyframes to refine the direction and deliver both.
 
 ## Pick the renderer
 
