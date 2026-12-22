@@ -26,6 +26,8 @@ guides = [
     "README.md",
     "SKILL.md",
     "templates/forma/README.md",
+    "templates/motion/README.md",
+    "docs/motion-benchmark.md",
     "studies/atlas/README.md",
     "studies/sound/README.md",
     "studio/README.md",

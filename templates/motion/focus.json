@@ -1,0 +1,8 @@
+{
+  "scene": "focus",
+  "before": "demo-before.png",
+  "after": "demo-after.png",
+  "target": [1480, 407, 298, 76],
+  "result": [392, 156, 872, 770],
+  "sound": true
+}

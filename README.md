@@ -10,6 +10,16 @@ A motion design and video production skill for coding agents. Start with a line 
 
 For a first cut, ask for a **contact sheet**. You’ll get a grid of stills to check the composition and reading order before spending time on a full render.
 
+## See two camera moves in context
+
+[Watch Bounce · 14 seconds](docs/bounce.mp4) · [Watch Focus · 6 seconds](docs/focus.mp4) · [Build a project](templates/motion/README.md) · [Benchmark a model](docs/motion-benchmark.md)
+
+**Bounce** turns a letter into a ball, follows its impacts and pulls back to show the curve driving it. **Focus** uses two screenshots to frame one control, press it and follow the result. Both examples use fictional interfaces.
+
+> $keyform Use Focus with these two captures. Follow the palette selection, show the poster change, then pull back with the new palette still selected.
+
+The [choreography guide](references/choreography.md) explains how to adapt individual transitions. The [small motion module](templates/motion/motion.py) includes camera framing, coordinate projection, easing and parabolic flight. The project generator writes an editable copy and leaves the installed skill intact.
+
 ## Design sound effects
 
 [Watch the 11.3-second sound study](studies/sound/sound.mp4) · [See the cue sheets and source](studies/sound/)

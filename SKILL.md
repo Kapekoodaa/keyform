@@ -1,13 +1,20 @@
 ---
 name: keyform
-description: Direct, produce, render, or critique motion graphics and hybrid video. Design sound effects, tactile product and UI sounds, Foley and synchronized mixes for animation or existing footage. Use for standalone SFX, cinematic transitions, character animation, interactive states, motion identities, broadcast graphics, music visuals, generative art, footage edits, kinetic type, brand animation, data stories, interface demos, 3D composites, narration, captions, or delivery.
+description: Direct, produce, render, or critique motion graphics and hybrid video, including cinematic UI demos, continuous camera moves and kinetic typography with shape transitions. Design sound effects, tactile product and UI sounds, Foley and synchronized mixes for animation or existing footage. Use for standalone SFX, cinematic transitions, character animation, interactive states, motion identities, broadcast graphics, music visuals, generative art, footage edits, kinetic type, brand animation, data stories, interface demos, 3D composites, narration, captions, or delivery.
 ---
 
 # Keyform
 
 ## Start with the brief
 
-For effects or an audio-only brief, go straight to [Choose and place sounds](#choose-and-place-sounds). For new visual work, use the [motion atlas](references/atlas/README.md). Select only the rows needed. For a narrow fix or critique, go straight to the affected guide. Respect the user's chosen direction and the existing project. Keep the installed skill intact.
+For effects or an audio-only brief, go straight to [Choose and place sounds](#choose-and-place-sounds). For new visual work, choose one route below. For a narrow fix or critique, go straight to the affected guide. Respect the user's chosen direction and the existing project. Keep the installed skill intact.
+
+For a short film with continuous camera movement, kinetic transformations or a supplied motion reference, start with [choreography](references/choreography.md). Identify the change, the anchor the eye will follow and the pair of frames that prove the result. If one of the following projects fits, take that route directly.
+
+- **Bounce** animates a letter into a physical object, a curve editor and six studies. Use for a motion lesson or a requested Bounce variation. For an unrelated film borrow the relevant technique and replace the story.
+- **Focus** follows one click from a control to a separate result. Use two registered screenshots. Identify the target and result in source pixels and keep the after state through the pullback. Use the actual app for live interaction tests.
+
+Run `python <skill-root>/scripts/start-motion.py bounce NEW_DIRECTORY` or substitute `focus`. Follow [project setup](templates/motion/README.md). Edit the copy. Render and inspect the board and joins, repair the weakest handoff, then review the timed preview before the master. Never ship the sample as a new commission. For other briefs select only the relevant [motion atlas](references/atlas/README.md) rows.
 
 1. Choose a [job](references/atlas/jobs.md), [look](references/atlas/looks.md), [method](references/atlas/methods.md), [surface](references/atlas/surfaces.md) and [sound approach](references/atlas/sounds.md). These are independent choices. Use the tables directly or run `python <skill-root>/scripts/atlas.py --list all` then query selected keys. Resolve skill-root from this SKILL.md.
 2. Describe the starting state, change and landing. Set a timing source such as dialogue, a beat, a gesture, a simulation or a user action. State what remains fixed. For an unfamiliar style use the atlas's reference analysis and test a short fragment.
