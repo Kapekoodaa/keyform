@@ -29,6 +29,8 @@ Use the relevant guidance for the brief.
 
 Derive time from frame index / fps. Seed randomness and keep simulation steps deterministic. For a loop of N frames, sample phases 0 through (N−1)/N. Check position and velocity across the wrap by playing three repeats. Avoid a duplicate end frame.
 
+Choose the one property that carries the idea. In [Breathing Room](studies/), the expanding gap makes the phrase physical. In the queue study, position tells you the order while color and letters preserve identity. Let supporting motion yield when the main action needs attention.
+
 Preserve a visual anchor across a cut. Let the outgoing shape motivate the next composition. Use contrast to direct attention and hold on the result. Cut any closing line that competes with the takeaway.
 
 ## For interactive scenes
@@ -42,6 +44,8 @@ Choose type and color for the subject. Reserve the strongest contrast for the cu
 For pointer shots, try a 0.6–1.2 second curved pointer move, a short pause before contact and a subtle 80–140 ms press. Use a smooth quintic ease for the camera and shorter ease-outs for UI responses. Vary timing with distance and reading load. Check the first and last frames of masks, wipes and changes of scale.
 
 ## Score and verify
+
+Use the [playback review guide](references/review.md) to check legibility, continuity and the loop seam. Fix the issue that changes what the viewer understands before polishing secondary movement.
 
 Mark contact, acceleration, reveal and hold times. Choose a few events to emphasize. Vary material, weight and stereo position with the action. Leave room for silence. Introduce rhythm only when motivated by the subject. Watch muted, then listen separately where supported. Check encoded true peak, loudness, sync and end tails.
 

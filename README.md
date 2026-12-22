@@ -36,4 +36,8 @@ Open a new Codex session and type `$keyform`. The link points to your checkout, 
 
 **HyperFrames is optional.** If your project already uses it, Keyform follows that setup. The included examples use Canvas and FFmpeg. The longer walkthrough also uses Python for sound.
 
-[Animate the wordmark](docs/wordmark.cjs) · [Explore the Tempo walkthrough](example/)
+## Examples
+
+- **Breathing Room** uses expanding space to give a two-word headline its rhythm. [Watch the loop and see the source](studies/#breathing-room)
+- **A Queue** follows three lettered tiles to show first in, first out. [Watch the explainer and see the source](studies/#a-queue)
+- **Tempo** follows a listening spike through a working dashboard. [Explore the walkthrough](example/)

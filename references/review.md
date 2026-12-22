@@ -1,0 +1,25 @@
+# Review motion by watching it
+
+## Make the first pass
+
+Watch at normal speed and at the size the viewer will see. Ask what looked important and what stayed readable. If the answer differs from the intended beat, change the timing or hierarchy before adjusting color or adding effects.
+
+Then scrub the edit. Inspect just before a move, at its fastest point, and at the first settled frame. Look for clipped glyphs, objects crossing unintentionally, and framing that crops a value or unit. For a seam, inspect the last and first few frames consecutively and loop three times at speed. A matching pose still jumps if an object changes speed or direction at the cut.
+
+## Check the idea against the frames
+
+| Format | Check |
+| --- | --- |
+| Typography | Can you read the whole phrase during the hold? Do changes in scale or space convey the intended emphasis? |
+| Logo | Does the reveal grow from recognizable geometry? Compare the final mark to the source at the same size. |
+| Explainer | Can you track one object from before to after? Show the cause long enough to connect it to the result. |
+| Data | Pause at the comparison and read both units. Verify the values against source data. |
+| Interface | Follow the pointer to the control and check that its response begins at the right moment. Test the same action in the working app. |
+
+## Listen separately
+
+For a scored piece, listen at normal volume on speakers or headphones. Sweep for repeated effects and check that tails clear the next cue. Compare against a muted pass to see whether the visual story still works. For silent playback, use timing and consistent marks to carry information that audio might otherwise supply.
+
+## Hand off
+
+Include the playable render, source, and the command that renders it. State the duration, frame rate, and any limits in what you could verify. For a loop, tell the viewer to enable repeat when the format or player does not loop automatically.
