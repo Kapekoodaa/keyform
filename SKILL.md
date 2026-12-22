@@ -1,13 +1,13 @@
 ---
 name: keyform
-description: Direct, produce, render, or critique motion graphics and hybrid video. Use for cinematic camera moves, seamless shape transitions, character animation, interactive states, motion identities, broadcast graphics, music visuals, generative art, footage edits, title sequences, kinetic type, brand animation, data stories, interface demos, 3D composites, sound design, narration, captions, or delivery.
+description: Direct, produce, render, or critique motion graphics and hybrid video. Design sound effects, tactile product and UI sounds, Foley and synchronized mixes for animation or existing footage. Use for standalone SFX, cinematic transitions, character animation, interactive states, motion identities, broadcast graphics, music visuals, generative art, footage edits, kinetic type, brand animation, data stories, interface demos, 3D composites, narration, captions, or delivery.
 ---
 
 # Keyform
 
 ## Start with the brief
 
-For new work, use the [motion atlas](references/atlas/README.md). Select only the rows needed. For a narrow fix or critique, go straight to the affected guide. Respect the user's chosen direction and the existing project. Keep the installed skill intact.
+For effects or an audio-only brief, go straight to [Choose and place sounds](#choose-and-place-sounds). For new visual work, use the [motion atlas](references/atlas/README.md). Select only the rows needed. For a narrow fix or critique, go straight to the affected guide. Respect the user's chosen direction and the existing project. Keep the installed skill intact.
 
 1. Choose a [job](references/atlas/jobs.md), [look](references/atlas/looks.md), [method](references/atlas/methods.md), [surface](references/atlas/surfaces.md) and [sound approach](references/atlas/sounds.md). These are independent choices. Use the tables directly or run `python <skill-root>/scripts/atlas.py --list all` then query selected keys. Resolve skill-root from this SKILL.md.
 2. Describe the starting state, change and landing. Set a timing source such as dialogue, a beat, a gesture, a simulation or a user action. State what remains fixed. For an unfamiliar style use the atlas's reference analysis and test a short fragment.
@@ -23,6 +23,15 @@ For short type, photo, chart and abstract sequences, read [Studio](studio/README
 
 For supplied footage or another renderer's output, `python <skill-root>/studio/keyform.py inspect VIDEO OUTPUT` produces samples.jpg and motion.json. Compare the fastest change and longest hold with the intended beats. Treat motion estimates as clues. Watch the original before identifying a cut or a camera move. For a Forma-style request keep the [Forma workflow](templates/forma/README.md) and use the inspector as an additional review tool.
 
+## Choose and place sounds
+
+Leave silent briefs silent. For product and interface work with sound, default to the clean, tactile feel of the [eight-second product sequence](sound/product.wav) unless the brief sets a different direction. Use `"palette":"product"` in Studio or a motion track. Adapt the [editable example](sound/product.json) to the actual gestures. Leave holds quiet.
+
+- Use `tap` for a light press, `dial` for stepped rotation, `slide` for travel, `dock` for seating, `latch` or `snap` for a lock and `peel` for protective film. Reserve `confirm` for the visible result. Avoid doubling a built-in stop.
+- Start with supplied recordings or the [offline library](sound/index.html). Its [52 effects](references/atlas/effects.md) each have two edited WAVs. Listen to both for important actions. Use the chosen file directly from `sound/library/` or specify the same take in a cue such as `{"effect":"dock","take":"b","frame":42}`. Match contact to compression, the crest of travel to maximum speed and the release to the object's settling motion.
+- With the [sound tools](sound/README.md), run `python <skill-root>/scripts/sfx.py audition dock OUTPUT --takes 2` or `python <skill-root>/scripts/sfx.py render SHEET OUTPUT`. Use the skill's existing virtual environment when present, including its Scripts or bin directory on PATH for FFmpeg. Write outputs in the user project. For a standalone effect deliver the chosen audio.
+- If no take fits, follow the [recording workflow](references/sound-design.md#choose-a-source) to source free, licensed audio. Keep [credits](sound/CREDITS.md) with the edit. Use synthesis for an intentionally synthetic sound.
+
 ## Use the guides that match the project
 
 | Need | Guide |
@@ -30,6 +39,7 @@ For supplied footage or another renderer's output, `python <skill-root>/studio/k
 | Opening, strongest beat, and ending keyframes | [Visual direction](references/visual-direction.md) |
 | Brief, story beats, editorial cuts, social versions or localization | [Production](references/production.md) |
 | Footage, stills, tracking, mattes, color or retiming | [Footage and compositing](references/footage.md) |
+| Sound effects, material, motion timing, sample sources or mixing | [Sound design](references/sound-design.md) · [Playable library](sound/index.html) |
 | Script, narration, music, effects, mixing or captions | [Sound and voice](references/sound-and-voice.md) |
 | Playback critique, continuity and loop seams | [Review](references/review.md) |
 | Format, encoding, inspection and handoff | [Delivery](references/delivery.md) |
@@ -84,6 +94,6 @@ Before finishing, compare the cut with secondary layers muted or hidden. Keep a 
 
 Use the [playback review guide](references/review.md) to check legibility, continuity and the loop seam. Fix the issue that changes what the viewer understands before polishing secondary movement.
 
-Mark contact, acceleration, reveal and hold times. Choose a few events to emphasize. Vary material, weight and stereo position with the action. Leave room for silence. Introduce rhythm only when motivated by the subject. Watch muted, then listen separately where supported. Check encoded true peak, loudness, sync and end tails.
+For a scored cut, follow the [listening checks](references/sound-design.md#audition-and-repair). Audition the loudest event in context, keep the simplest version that reads and render the editable sheet with stems. Check encoded true peak, loudness, sync and end tails. Report whether you actually listened.
 
 Render a contact sheet first. Step through risky transitions. Match the requested format. For a landscape video default to H.264, yuv420p, 1080p60 and AAC if audio is present. For GIFs, check the palette, frame timing, loop and file size. Decode the finished file, verify duration and inspect small playback. Report any unverified playback conditions.

@@ -4,14 +4,10 @@ import cv2 as cv
 import numpy as np
 from PIL import Image, ImageDraw, ImageColor, ImageOps
 from compose import STYLES, font
+from timing import ease, text_window, bar_window, progress, boundary
 import math
 
 cv.setNumThreads(1)
-
-
-def ease(p):
-    u = max(0, min(1, p))
-    return u**3 * (10 + u * (6 * u - 15))
 
 
 def spring(t, settle=0.65):
@@ -39,7 +35,7 @@ def transition(a, b, p, kind):
     if kind == "dissolve":
         return cv.addWeighted(a, 1 - u, b, u, 0)
     if kind == "push":
-        x = round(w * u)
+        x = w - round(boundary(kind, u, w, h, h/2))
         return np.concatenate([a[:, x:], b[:, :x]], axis=1)
     if kind == "iris":
         mask = np.zeros((h, w), np.uint8)
@@ -53,7 +49,7 @@ def transition(a, b, p, kind):
         )
     else:
         mask = np.zeros((h, w), np.uint8)
-        x = round((w + 0.25 * h) * u)
+        x = round(boundary(kind, u, w, h, 0))
         cv.fillConvexPoly(
             mask, np.int32([[0, 0], [x, 0], [x - h * 0.25, h], [0, h]]), 255, cv.LINE_AA
         )
@@ -156,7 +152,7 @@ class Film:
             f = font("Inter", round(38 * self.scale))
             for j, (k, v) in enumerate(data.items()):
                 top = y + round((j + 0.5) * h / len(data))
-                p = ease((t - j * 0.08) / 0.65)
+                p = progress(t, bar_window(j))
                 d.text((x, top), k, fg, font=f, anchor="ls")
                 d.text((r, top), str(round(v * p)), fg, font=f, anchor="rs")
                 length = round(w * v * p / max(data.values()))
@@ -191,7 +187,7 @@ class Film:
         block = Image.new("RGB", (right - left, bottom - top), bg)
         draw = ImageDraw.Draw(block)
         for j, line in enumerate(s["lines"]):
-            p = ease((t - 0.075 * j - 0.32 * s["delay"]) / 0.58)
+            p = progress(t, text_window(s, j))
             dx = 0.32 * (1 - p) if self.entry == "slide" else 0
             dy = 0.48 * (1 - p) if self.entry == "rise" else 0
             ox, oy = self.rect(line["origin"])

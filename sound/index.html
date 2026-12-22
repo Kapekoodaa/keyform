@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Keyform · Sound library · Product collection</title>
+    <link rel="stylesheet" href="player.css" />
+    <script defer src="library.js"></script>
+    <script defer src="player.js"></script>
+  </head>
+  <body>
+    <a class="skip" href="#player">Skip to player</a>
+    <header>
+      <div class="brand">
+        <svg
+          aria-hidden="true"
+          width="31"
+          height="31"
+          viewBox="0 0 32 32"
+          stroke="currentColor"
+          stroke-width="4"
+        >
+          <path d="M3 9v14M10 3v26M17 7v18M24 3v10m0 6v10M30 11v10" /></svg
+        >Keyform
+      </div>
+      <span class="division">Sound library</span>
+      <span class="spec mono">48 kHz &nbsp; / &nbsp; Stereo WAV</span>
+      <button id="demo" type="button" title="Eight-second product sequence">Play demo</button>
+      <a class="browse" href="#catalog">Browse sounds ↓</a>
+    </header>
+    <div class="workspace">
+      <nav id="catalog" tabindex="-1" aria-label="Sound library">
+        <div class="tools">
+          <div class="search">
+            <label for="query">Search</label>
+            <input id="query" type="search" placeholder="Sound or action" autocomplete="off" />
+          </div>
+          <div class="filters">
+            <label for="category">Family</label>
+            <select id="category">
+              <option value="">All sounds</option>
+            </select>
+            <span id="count" role="status" class="mono"></span>
+          </div>
+          <label class="autoplay"><input type="checkbox" id="preview" /> Play on selection</label>
+          <a class="skip" href="#player">Return to player</a>
+        </div>
+        <div id="results"></div>
+      </nav>
+      <main id="player" tabindex="-1">
+        <div class="detail">
+          <div class="row heading">
+            <div class="mono" id="family"></div>
+            <button id="pin" type="button" aria-pressed="false">Pin take</button>
+          </div>
+          <h1 id="title"></h1>
+          <p id="use"></p>
+          <div class="deck">
+            <div class="row top">
+              <div id="sides" class="segmented" role="group" aria-label="Take">
+                <button id="a" aria-pressed="true">Take A</button>
+                <button id="b" aria-pressed="false">Take B</button>
+              </div>
+              <span id="takeName"></span>
+              <span class="mono" id="meter"></span>
+            </div>
+            <div class="display">
+              <svg
+                id="wave"
+                viewBox="0 0 768 200"
+                preserveAspectRatio="none"
+                aria-hidden="true"
+              ></svg>
+              <div id="needle"></div>
+            </div>
+            <div class="row ticks mono" id="ticks" aria-hidden="true"></div>
+            <div class="transport">
+              <button id="play">
+                <svg
+                  width="16"
+                  height="16"
+                  aria-hidden="true"
+                  viewBox="0 0 16 16"
+                  fill="currentColor"
+                >
+                  <path d="M3 1L15 8L3 15Z" /></svg
+                ><span>Play</span>
+              </button>
+              <button id="compare">Compare A/B</button>
+              <label class="loop"><input type="checkbox" id="loop" /> Loop</label>
+              <label class="volume"
+                >Volume <input type="range" min="0" max="100" value="70" id="volume"
+              /></label>
+            </div>
+            <div class="row" id="pinned" hidden>
+              <span id="pin-label"></span><button id="clear">Unpin</button>
+            </div>
+          </div>
+          <div class="row actions">
+            <div role="status" id="status"></div>
+            <a id="download" download>Download WAV ↓</a>
+          </div>
+          <section id="sequence" hidden>
+            <h2>Cues in this demo</h2>
+            <div id="chapters"></div>
+          </section>
+          <div class="notes">
+            <section>
+              <h2>Sound design</h2>
+              <p id="build"></p>
+            </section>
+            <section>
+              <h2>Listen for</h2>
+              <p id="check"></p>
+            </section>
+          </div>
+          <p id="sample"></p>
+          <div class="code">
+            <div class="row">
+              <h2 id="codeTitle">Timeline cue</h2>
+              <button id="copy">Copy JSON</button>
+            </div>
+            <pre id="cue"></pre>
+          </div>
+        </div>
+      </main>
+    </div>
+    <noscript
+      >Enable JavaScript for the player, or open individual WAV files in the library
+      folder.</noscript
+    >
+  </body>
+</html>

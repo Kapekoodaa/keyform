@@ -1,0 +1,22 @@
+{
+  "seconds": 8,
+  "fps": 60,
+  "palette": "product",
+  "mix": {"ceiling_db": -2, "foley": 3.6, "movement": 3.6, "accents": 3.6},
+  "cues": [
+    {"id":"press", "effect":"tap", "at":0.2, "pan":-0.18},
+    {"id":"tray", "effect":"slide", "at":0.4, "duration":0.51, "pan":-0.22, "pan_end":0.22, "gain_db":-3},
+    {"id":"seat", "effect":"dock", "at":0.89, "pan":0.22, "gain_db":1.8},
+    {"id":"tab", "effect":"peel", "at":1.46, "pan":0.16, "pan_end":-0.15, "pitch":-3, "lowpass":3600, "gain_db":1.5},
+    {"id":"turn-1", "effect":"dial", "at":2.46, "pitch":2, "pan":0.15, "gain_db":-1.6},
+    {"id":"turn-2", "effect":"dial", "take":"b", "at":2.93, "pan":0.15, "gain_db":-1.9},
+    {"id":"switch", "effect":"toggle", "at":3.55, "pan":-0.16, "gain_db":1.3},
+    {"id":"shift", "effect":"whoosh", "at":3.94, "pan":-0.34, "pan_end":0.23, "gain_db":-1.4},
+    {"id":"lock", "effect":"latch", "at":4.37, "pan":0.23, "gain_db":-0.4},
+    {"id":"touch", "effect":"tap", "take":"b", "at":5.11, "pan":-0.13},
+    {"id":"choose", "effect":"select", "at":5.49, "pan":0.04, "gain_db":0.8},
+    {"id":"close", "effect":"whoosh", "take":"b", "at":5.88, "duration":0.59, "pan":0.35, "pan_end":0, "gain_db":-3.1},
+    {"id":"stop", "effect":"impact", "at":6.34, "gain_db":-1.4},
+    {"id":"saved", "effect":"confirm", "at":6.81, "gain_db":-1.1}
+  ]
+}

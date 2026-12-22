@@ -32,6 +32,8 @@ For sound-led work, listen to the finished encode for voice performance, cue var
 
 ## Listen separately
 
+For effects, use the [audition and repair pass](sound-design.md#audition-and-repair). Read review.json to locate early attacks, truncated tails or possible masking. If available, compare the encoded audio with the source score using [inspect](../sound/README.md#mix-and-delivery). Alignment to a WAV only checks the encode. Watch the contacts against picture too.
+
 For a scored piece, listen at normal volume on speakers or headphones. Sweep for repeated effects and check that tails clear the next cue. Compare against a muted pass to see whether the visual story still works. For silent playback, use timing and consistent marks to carry information that audio might otherwise supply.
 
 ## Hand off

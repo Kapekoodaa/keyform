@@ -20,6 +20,8 @@ Fit the cuts to the chosen performance and leave space for the viewer to hear ke
 
 ## Give audio a job
 
+For individual effects, Foley, layered transitions or sound against picture, use the [sound design guide](sound-design.md) and [renderer](../sound/README.md). Put dry narration on the dialogue stem to check competing cues. A sound-led animation can work without a music bed.
+
 Mark cue times against the rough cut. Use transient sounds for contact and softer textures for movement. Place recurring cues consistently when the same action recurs. For emphasis, vary pitch, envelope and material. Use silence before a key event if it helps the beat. Allow room tone when it belongs to the source scene.
 
 Balance dialogue first. Remove low rumble or distracting resonance where needed, compress gently if phrases vary too much, then bring music and effects up underneath. Use gain automation with ramps for a small number of phrases or a tuned sidechain for a dense edit. Listen through dips and recoveries for pumping. Check mono and small speakers. Measure final encoded integrated loudness and true peak against the destination's specs. Platforms and broadcasters call for different targets.

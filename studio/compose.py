@@ -5,6 +5,7 @@ from pathlib import Path
 from PIL import ImageFont, ImageColor, Image, ImageDraw
 import math
 import copy
+from score import CUES, build_sheet
 
 FONTS = Path(__file__).resolve().parents[1] / "templates/forma"
 # paper, ink, accent, typeface, transition duration, type entrance, tracking via native shaping
@@ -18,7 +19,6 @@ STYLES = {
 RATIOS = {"16:9": (16, 9), "9:16": (9, 16), "1:1": (1, 1), "4:5": (4, 5)}
 ART = ("shell", "waves", "particles", "rings")
 MOVES = ("iris", "push", "sweep", "dissolve", "cut")
-CUES = ("resonance", "tide", "grain", "tap", "none")
 
 
 @lru_cache(256)
@@ -141,7 +141,7 @@ def plan(source, base):
     require(isinstance(source, dict), "Expected a JSON object")
     doc = copy.deepcopy(source)
     require(
-        not set(doc) - {"style", "ratio", "scenes", "sound", "locked"},
+        not set(doc) - {"style", "ratio", "scenes", "sound", "locked", "palette", "mix", "seed"},
         "Unknown project option",
     )
     require(
@@ -177,6 +177,7 @@ def plan(source, base):
                 "data",
                 "transition",
                 "cue",
+                "effects",
                 "reverse",
                 "size",
                 "layout",
@@ -212,7 +213,8 @@ def plan(source, base):
                 tag + " missing or nonlocal image",
             )
         s.setdefault("transition", "dissolve")
-        s.setdefault("cue", "tap")
+        require(isinstance(s.get("effects", []), list), tag + " effects must be a list")
+        s.setdefault("cue", "none" if "effects" in s else "auto")
         require(
             s["transition"] in MOVES and s["cue"] in CUES,
             tag + " unknown transition or cue",
@@ -271,13 +273,13 @@ def plan(source, base):
             size -= 1
         require(lines, tag + " cannot fit copy at minimum size. Split the shot.")
         if size != wanted:
-            repairs.append(f"{tag} size {wanted} → {size}")
+            repairs.append(f"{tag} size {wanted} to {size}")
         delay = travel if i and s["transition"] != "cut" else 0
         hold = max(0.96, len(title.split()) / 3.3, 0.46 * len(s.get("data", {})))
         minimum = math.ceil((delay + 0.58 + 0.075 * (len(lines) - 1) + hold) * 30) / 30
         seconds = round(max(minimum, s["seconds"]) * 30) / 30
         if abs(seconds - s["seconds"]) > 0.00001:
-            repairs.append(f"{tag} time {s['seconds']} → {seconds:.3f}")
+            repairs.append(f"{tag} time {s['seconds']} to {seconds:.3f}")
         if i and title == doc["scenes"][i - 1]["title"]:
             notes.append(tag + " repeated copy")
         if len(title.split()) == 1 and title.endswith("."):
@@ -297,4 +299,6 @@ def plan(source, base):
         "Locked brief requires review: " + str(repairs),
     )
     doc.update(width=w, height=h, seconds=start, repairs=repairs, review=notes)
+    if doc["sound"]:
+        doc["score"] = build_sheet(doc, base)
     return doc

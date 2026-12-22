@@ -1,0 +1,3637 @@
+{
+  "sources": {
+    "388958.ogg": {
+      "credit": "jackieAZ",
+      "source": "https://freesound.org/people/jackieAZ/sounds/388958/",
+      "title": "Soft Two-Finger Snap",
+      "license": "CC0-1.0",
+      "via": "https://cdn.freesound.org/previews/388/388958_4385633-hq.ogg",
+      "sha256": "c15fbc514d4cd038e0b67a99ec3b3f9229ef8317b8aabada754473dba7fb8662"
+    },
+    "538236.ogg": {
+      "credit": "DesignDean",
+      "source": "https://freesound.org/people/DesignDean/sounds/538236/",
+      "title": "Minimal UI pack – pops clicks ticks.wav",
+      "license": "CC0-1.0",
+      "via": "https://cdn.freesound.org/previews/538/538236_3366726-hq.ogg",
+      "sha256": "d5c02425237ee576df7c521249f609ed2bd99cffd998a2c901e607854e4aaee6"
+    },
+    "FoleySet/audio/03514.wav": {
+      "credit": "15HPanska_Ruttner_Jan",
+      "source": "https://freesound.org/people/15HPanska_Ruttner_Jan/sounds/461674/",
+      "title": "Knock · FoleySet 03514",
+      "license": "CC0-1.0",
+      "via": "https://zenodo.org/records/20735877",
+      "sha256": "22f10f60f0f78292a09654d80c1b9d24275c303a227dd067f50ab3df63f07943"
+    },
+    "766639.ogg": {
+      "credit": "StavSounds",
+      "source": "https://freesound.org/people/StavSounds/sounds/766639/",
+      "title": "Keyboard_Tactile_8",
+      "license": "CC0-1.0",
+      "via": "https://cdn.freesound.org/previews/766/766639_7862587-hq.ogg",
+      "sha256": "df879efdb2547d419e2f5e88288e9bc2bc45fb0ee1b1ea111795203d73fb05a1"
+    },
+    "690300.ogg": {
+      "credit": "Ralph0o7",
+      "source": "https://freesound.org/people/Ralph0o7/sounds/690300/",
+      "title": "Flashlight Switch Click",
+      "license": "CC0-1.0",
+      "via": "https://cdn.freesound.org/previews/690/690300_13580458-hq.ogg",
+      "sha256": "60feddbafbb3ead41ab2a373bc1a00bc281df96d93077be2872ef939801c997b"
+    },
+    "FoleySet/audio/04593.wav": {
+      "credit": "toddcircle",
+      "source": "https://freesound.org/people/toddcircle/sounds/442344/",
+      "title": "PunchHit · FoleySet 04593",
+      "license": "CC0-1.0",
+      "via": "https://zenodo.org/records/20735877",
+      "sha256": "f5371e071e3169787cafdfe751abcca39fe79888cdf9d97ce6f45accc2890640"
+    },
+    "629020.ogg": {
+      "credit": "Kolombooo",
+      "source": "https://freesound.org/people/Kolombooo/sounds/629020/",
+      "title": "Button click",
+      "license": "CC0-1.0",
+      "via": "https://cdn.freesound.org/previews/629/629020_12471724-hq.ogg",
+      "sha256": "fc9f16b9ac4f4890b51634f90a221d10789eed29202ee575674cb361d5f1d525"
+    },
+    "836200.ogg": {
+      "credit": "MATUSTRM",
+      "source": "https://freesound.org/people/MATUSTRM/sounds/836200/",
+      "title": "UI_Confirm",
+      "license": "CC0-1.0",
+      "via": "https://cdn.freesound.org/previews/836/836200_16384535-hq.ogg",
+      "sha256": "6de911e5146b380c95a86a545aa1abef7c8d6f1fd88ce8e62af2a0a768fe3d15"
+    },
+    "822568.ogg": {
+      "credit": "qubodup",
+      "source": "https://freesound.org/people/qubodup/sounds/822568/",
+      "title": "User Interface Elegant Wooden Confirmation Sound",
+      "license": "CC0-1.0",
+      "via": "https://cdn.freesound.org/previews/822/822568_71257-hq.ogg",
+      "sha256": "03d498a0ed524de059959217d63f7eec14bda151908251c5dd812c7bfb53d652"
+    },
+    "542044.ogg": {
+      "credit": "Rob_Marion",
+      "source": "https://freesound.org/people/Rob_Marion/sounds/542044/",
+      "title": "GASP_UI_Confirm.wav",
+      "license": "CC0-1.0",
+      "via": "https://cdn.freesound.org/previews/542/542044_6856600-hq.ogg",
+      "sha256": "9f6712bd80bb6c8318552c3d1205b44aaef5346fe100b27886917b9b1054e80f"
+    },
+    "FoleySet/audio/01488.wav": {
+      "credit": "astriferal",
+      "source": "https://freesound.org/s/516164/",
+      "title": "GlassDing · FoleySet 01488",
+      "license": "CC0-1.0",
+      "via": "https://zenodo.org/records/20735877",
+      "sha256": "d1d3d3ed02ee5046482ad9914d06c4bdebed5bae6a3cc8c44d53da7bbcf84cff"
+    },
+    "FoleySet/audio/04496.wav": {
+      "credit": "tbsounddesigns",
+      "source": "https://freesound.org/people/tbsounddesigns/sounds/530235/",
+      "title": "GlassDing · FoleySet 04496",
+      "license": "CC0-1.0",
+      "via": "https://zenodo.org/records/20735877",
+      "sha256": "9c92cbd92f5c2c6ec1b7ee853c8c01e767f6ed6cfd66c983dbd129237762565b"
+    },
+    "594210.ogg": {
+      "credit": "steaq",
+      "source": "https://freesound.org/people/steaq/sounds/594210/",
+      "title": "Robo Nope (16bit flac)",
+      "license": "CC0-1.0",
+      "via": "https://cdn.freesound.org/previews/594/594210_1474204-hq.ogg",
+      "sha256": "190a6116c2692ce848bef67076f9989430c64e4b9f9468022d5a4978ded39adf"
+    },
+    "520684.ogg": {
+      "credit": "Tonik1105",
+      "source": "https://freesound.org/people/Tonik1105/sounds/520684/",
+      "title": "Contarex camera shutter.wav",
+      "license": "CC0-1.0",
+      "via": "https://cdn.freesound.org/previews/520/520684_10067806-hq.ogg",
+      "sha256": "2e4c87257ecb48b3e2865c154fc5836274d69bdd691355850a6e46aff7d14278"
+    },
+    "871470.ogg": {
+      "credit": "kurumik",
+      "source": "https://freesound.org/people/kurumik/sounds/871470/",
+      "title": "1968 Praktica Super TL Camera Shutter 03",
+      "license": "CC0-1.0",
+      "via": "https://cdn.freesound.org/previews/871/871470_14923891-hq.ogg",
+      "sha256": "387da318ee8989f6c097b631ac9ac16982d9b837042290ccbfcdf4efeff80cf3"
+    },
+    "194799.ogg": {
+      "credit": "jim-ph",
+      "source": "https://freesound.org/people/jim-ph/sounds/194799/",
+      "title": "keyboard5.wav",
+      "license": "CC0-1.0",
+      "via": "https://cdn.freesound.org/previews/194/194799_670763-hq.ogg",
+      "sha256": "8dfce404055a6495838124bfa502953f6309ddd96ebab803306a6473c3c14e8f"
+    },
+    "FoleySet/audio/02384.wav": {
+      "credit": "soundsofscienceupf",
+      "source": "https://freesound.org/people/soundsofscienceupf/sounds/488104/",
+      "title": "ButtonPress · FoleySet 02384",
+      "license": "CC0-1.0",
+      "via": "https://zenodo.org/records/20735877",
+      "sha256": "2d50907c1abab7205c01f3ed4fd017dc78deef37a5b087833b9da30a73dd54f7"
+    },
+    "k50.ogg": {
+      "credit": "Kenney",
+      "source": "https://kenney.nl/assets/casino-audio",
+      "title": "die throw 1",
+      "license": "CC0-1.0",
+      "via": "https://raw.githubusercontent.com/Mcamento8/open-game-sfx-index/main/audio/casino-audio/die-throw-1.ogg",
+      "sha256": "b31d716165be60e442da3c1ca25a3968aad1e0851a7f0859f495aecc02fd9e13"
+    },
+    "FoleySet/audio/02590.wav": {
+      "credit": "pbharri",
+      "source": "https://freesound.org/people/pbharri/sounds/426372/",
+      "title": "Knock · FoleySet 02590",
+      "license": "CC0-1.0",
+      "via": "https://zenodo.org/records/20735877",
+      "sha256": "511a2a4deb1529b42931e75db67d5e5d03595d212ba4ef60643840a979627d47"
+    },
+    "FoleySet/audio/01840.wav": {
+      "credit": "OneKellyOrdered",
+      "source": "https://freesound.org/people/OneKellyOrdered/sounds/624637/",
+      "title": "ButtonPress · FoleySet 01840",
+      "license": "CC0-1.0",
+      "via": "https://zenodo.org/records/20735877",
+      "sha256": "155dad59a41f73cc00e47cfb2fcfb8162066d602a31305913cdec2df22e02450"
+    },
+    "k26.ogg": {
+      "credit": "Kenney",
+      "source": "https://kenney.nl/assets/casino-audio",
+      "title": "chips collide 1",
+      "license": "CC0-1.0",
+      "via": "https://raw.githubusercontent.com/Mcamento8/open-game-sfx-index/main/audio/casino-audio/chips-collide-1.ogg",
+      "sha256": "f41b3d106360fc68ebc061a211d4265b4cb5fa1fbe86e4d57d3673510e2c3784"
+    },
+    "FoleySet/audio/02192.wav": {
+      "credit": "Groovy_Studio",
+      "source": "https://freesound.org/people/Groovy_Studio/sounds/717428/",
+      "title": "Knob · FoleySet 02192",
+      "license": "CC0-1.0",
+      "via": "https://zenodo.org/records/20735877",
+      "sha256": "cd6f8efd22fb121f464b09bab7620d3f71c3c6c36f25eecc121d37bf6da19927"
+    },
+    "k0.ogg": {
+      "credit": "Kenney",
+      "source": "https://kenney.nl/assets/casino-audio",
+      "title": "card fan 1",
+      "license": "CC0-1.0",
+      "via": "https://raw.githubusercontent.com/Mcamento8/open-game-sfx-index/main/audio/casino-audio/card-fan-1.ogg",
+      "sha256": "7a9758ccad8899baef1b9f60b4064e4baa724a548293832fdaea07e6e07e638d"
+    },
+    "FoleySet/audio/00795.wav": {
+      "credit": "Joao_Janz",
+      "source": "https://freesound.org/people/Joao_Janz/sounds/493379/",
+      "title": "ClothMovement · FoleySet 00795",
+      "license": "CC0-1.0",
+      "via": "https://zenodo.org/records/20735877",
+      "sha256": "0258e1ab4fc248b05b7183e2dd6f5d9659b5d5e01605919ed6309dd6a3be6e60"
+    },
+    "FoleySet/audio/02191.wav": {
+      "credit": "giddster",
+      "source": "https://freesound.org/people/giddster/sounds/414468/",
+      "title": "DrawerOpenClose · FoleySet 02191",
+      "license": "CC0-1.0",
+      "via": "https://zenodo.org/records/20735877",
+      "sha256": "5977314e7c8ffee94fc3dd9268c1c62cf54ab9889da30cadcd56e5c73f849d5a"
+    },
+    "FoleySet/audio/02585.wav": {
+      "credit": "RealSquink",
+      "source": "https://freesound.org/people/RealSquink/sounds/787711/",
+      "title": "DrawerOpenClose · FoleySet 02585",
+      "license": "CC0-1.0",
+      "via": "https://zenodo.org/records/20735877",
+      "sha256": "b09b7fed9aa70b76f3d38b58d9b20516e987fc303963cf88db45cb75b4f9f773"
+    },
+    "k1184.ogg": {
+      "credit": "Kenney",
+      "source": "https://kenney.nl/assets/rpg-audio",
+      "title": "metalClick",
+      "license": "CC0-1.0",
+      "via": "https://raw.githubusercontent.com/Mcamento8/open-game-sfx-index/main/audio/rpg-audio/metalClick.ogg",
+      "sha256": "9851a69d0c613e13bceef08060ecc4148f098ef487927cbebe270d642398a3b3"
+    },
+    "FoleySet/audio/00637.wav": {
+      "credit": "SamuelGremaud",
+      "source": "https://freesound.org/people/SamuelGremaud/sounds/426736/",
+      "title": "Knock · FoleySet 00637",
+      "license": "CC0-1.0",
+      "via": "https://zenodo.org/records/20735877",
+      "sha256": "66fc284c600baea3b3bba49f9118d53e6abb009a20097ed637307a31987d22e2"
+    },
+    "FoleySet/audio/00586.wav": {
+      "credit": "MrFossy",
+      "source": "https://freesound.org/people/MrFossy/sounds/590316/",
+      "title": "TapePeel · FoleySet 00586",
+      "license": "CC0-1.0",
+      "via": "https://zenodo.org/records/20735877",
+      "sha256": "0f55b143b8f60caef2dfcada77cccf9a1a45f5ddd58e58310cb86ed568cd668e"
+    },
+    "FoleySet/audio/03517.wav": {
+      "credit": "Geoff-Bremner-Audio",
+      "source": "https://freesound.org/people/Geoff-Bremner-Audio/sounds/791111/",
+      "title": "TapePeel · FoleySet 03517",
+      "license": "CC0-1.0",
+      "via": "https://zenodo.org/records/20735877",
+      "sha256": "fe7311438c554aea8eb751ee53c720fd5907dcbcafa3372d439f5415bb124d13"
+    },
+    "FoleySet/audio/02426.wav": {
+      "credit": "neverak",
+      "source": "https://freesound.org/people/neverak/sounds/708606/",
+      "title": "SwitchToggle · FoleySet 02426",
+      "license": "CC0-1.0",
+      "via": "https://zenodo.org/records/20735877",
+      "sha256": "d17582f56beddbba8f55396884849e9172e403b3b24c2a4bf7085201e24ad3cb"
+    },
+    "FoleySet/audio/01935.wav": {
+      "credit": "Joao_Janz",
+      "source": "https://freesound.org/people/Joao_Janz/sounds/493504/",
+      "title": "ClothMovement · FoleySet 01935",
+      "license": "CC0-1.0",
+      "via": "https://zenodo.org/records/20735877",
+      "sha256": "c7bde23070bde466aeeecb1f6d4d609923fafa3911ddb80e3fa8ec0e34993dd4"
+    },
+    "521047.ogg": {
+      "credit": "Alex_hears_things",
+      "source": "https://freesound.org/people/Alex_hears_things/sounds/521047/",
+      "title": "Whoosh_Simple_ER_SFX_4.wav",
+      "license": "CC0-1.0",
+      "via": "https://cdn.freesound.org/previews/521/521047_2309965-hq.ogg",
+      "sha256": "febd7f155d3c3b7f575b2ebd63da01f0ee0ac351199b1e9542f551b25d2caeed",
+      "record": "https://api.openverse.org/v1/audio/850a5b59-5877-4ca2-8224-5174b23b3883/"
+    },
+    "FoleySet/audio/01660.wav": {
+      "credit": "Joao_Janz",
+      "source": "https://freesound.org/people/Joao_Janz/sounds/493451/",
+      "title": "ClothMovement · FoleySet 01660",
+      "license": "CC0-1.0",
+      "via": "https://zenodo.org/records/20735877",
+      "sha256": "4df2dcbbebe353d8c5cadcfacf9cb55279f17080d3cb0f099372f3d853382a31"
+    },
+    "812646.ogg": {
+      "credit": "AudioPapkin",
+      "source": "https://freesound.org/people/AudioPapkin/sounds/812646/",
+      "title": "Sound Design Elements Whoosh SFX 011",
+      "license": "CC0-1.0",
+      "via": "https://cdn.freesound.org/previews/812/812646_8698658-hq.ogg",
+      "sha256": "d8bf2dc21884f793dc8c2226b224af30e1be3fcf10d1a512c7bdeafb1936eaee"
+    },
+    "485275.ogg": {
+      "credit": "Joao_Janz",
+      "source": "https://freesound.org/people/Joao_Janz/sounds/485275/",
+      "title": "Swing 1_9",
+      "license": "CC0-1.0",
+      "via": "https://cdn.freesound.org/previews/485/485275_9961300-hq.ogg",
+      "sha256": "8951b03a5e903f83a07132c4555b3e15f674c49e4f6a61b17eeb0e6b5b108a49",
+      "record": "https://api.openverse.org/v1/audio/84da624a-0e5e-47ba-ba9a-72cae2e4b3de/"
+    },
+    "FoleySet/audio/04242.wav": {
+      "credit": "Joao_Janz",
+      "source": "https://freesound.org/people/Joao_Janz/sounds/493420/",
+      "title": "ClothMovement · FoleySet 04242",
+      "license": "CC0-1.0",
+      "via": "https://zenodo.org/records/20735877",
+      "sha256": "5c740ddd783dfba174bc89d66d595eb0958d384cbc8d8c717bbf2908bfb858c4"
+    },
+    "485276.ogg": {
+      "credit": "Joao_Janz",
+      "source": "https://freesound.org/people/Joao_Janz/sounds/485276/",
+      "title": "Wooden Stick Swing 1_3",
+      "license": "CC0-1.0",
+      "via": "https://cdn.freesound.org/previews/485/485276_9961300-hq.ogg",
+      "sha256": "f7cb75099c8057591d4d38ca501d9b6b2f6633a05f2ff03ee6d4d9ca1961940c",
+      "record": "https://api.openverse.org/v1/audio/4a28c24e-e059-4efc-8b91-d4bc74f21537/"
+    },
+    "FoleySet/audio/08137.wav": {
+      "credit": "tbsounddesigns",
+      "source": "https://freesound.org/people/tbsounddesigns/sounds/530243/",
+      "title": "GlassDing · FoleySet 08137",
+      "license": "CC0-1.0",
+      "via": "https://zenodo.org/records/20735877",
+      "sha256": "fbc46612a0ef503653e769b5490ae91a3cad29c4ff8e546d85d68d2ba9bfd83e"
+    },
+    "521044.ogg": {
+      "credit": "Alex_hears_things",
+      "source": "https://freesound.org/people/Alex_hears_things/sounds/521044/",
+      "title": "Whoosh_Simple_ER_SFX_1.wav",
+      "license": "CC0-1.0",
+      "via": "https://cdn.freesound.org/previews/521/521044_2309965-hq.ogg",
+      "sha256": "2c232ae8e4abb1c7ce59129cc2812bf089c4e9f4d992b9d5a9644f04e096fc84",
+      "record": "https://api.openverse.org/v1/audio/22756dbc-3369-434b-8838-61c2d10cf7fe/"
+    },
+    "FoleySet/audio/00618.wav": {
+      "credit": "Joao_Janz",
+      "source": "https://freesound.org/people/Joao_Janz/sounds/552524/",
+      "title": "Magazine · FoleySet 00618",
+      "license": "CC0-1.0",
+      "via": "https://zenodo.org/records/20735877",
+      "sha256": "e76322d13c10f8ce3ad7abb95370089f9b33ace3b5d66e67a43ced1530f559d8"
+    },
+    "546622.ogg": {
+      "credit": "Wax_vibe",
+      "source": "https://freesound.org/people/Wax_vibe/sounds/546622/",
+      "title": "Cinematic impact.wav",
+      "license": "CC0-1.0",
+      "via": "https://cdn.freesound.org/previews/546/546622_12197619-hq.ogg",
+      "sha256": "c64ca748315d20cc3b88601a19656fa4e8cef16fcb2d317b1731c890854a1e29",
+      "record": "https://api.openverse.org/v1/audio/0468b911-1830-434f-bc49-a5a1e0756f7c/"
+    },
+    "FoleySet/audio/02230.wav": {
+      "credit": "bspiller5",
+      "source": "https://freesound.org/people/bspiller5/sounds/478155/",
+      "title": "PunchHit · FoleySet 02230",
+      "license": "CC0-1.0",
+      "via": "https://zenodo.org/records/20735877",
+      "sha256": "50c0493ec57bbe9fa6b266ca827d878d4e09fcbd3bc1e379924fc8cc707695a1"
+    },
+    "FoleySet/audio/00977.wav": {
+      "credit": "CVLTIV8R",
+      "source": "https://freesound.org/people/CVLTIV8R/sounds/805727/",
+      "title": "MetalClank · FoleySet 00977",
+      "license": "CC0-1.0",
+      "via": "https://zenodo.org/records/20735877",
+      "sha256": "8186a827f9f4877b4f2de7dc19330036c73204ed863c9177ab2b193b36e4b92b"
+    },
+    "500659.ogg": {
+      "credit": "Reg1n0ld",
+      "source": "https://freesound.org/people/Reg1n0ld/sounds/500659/",
+      "title": "Trailer Sub.wav",
+      "license": "CC0-1.0",
+      "via": "https://cdn.freesound.org/previews/500/500659_10846245-hq.ogg",
+      "sha256": "e818620485cac1456ee024c7dfd7ff86669f7ac0fe74014305960282beaa33ba",
+      "record": "https://api.openverse.org/v1/audio/ddf9e7cb-d3a2-47fe-89a4-d3c16b535236/"
+    },
+    "FoleySet/audio/01471.wav": {
+      "credit": "Joao_Janz",
+      "source": "https://freesound.org/people/Joao_Janz/sounds/552207/",
+      "title": "Magazine · FoleySet 01471",
+      "license": "CC0-1.0",
+      "via": "https://zenodo.org/records/20735877",
+      "sha256": "5cd2df8edc6dd81a51128588e993121bb9955062bf3b8b32682be302af84e0cd"
+    },
+    "k11.ogg": {
+      "credit": "Kenney",
+      "source": "https://kenney.nl/assets/casino-audio",
+      "title": "card slide 1",
+      "license": "CC0-1.0",
+      "via": "https://raw.githubusercontent.com/Mcamento8/open-game-sfx-index/main/audio/casino-audio/card-slide-1.ogg",
+      "sha256": "006cf9822d15d7063f8899e56041f41646df30adb6fbd8b974ee5d5420012690"
+    },
+    "k1145.ogg": {
+      "credit": "Kenney",
+      "source": "https://kenney.nl/assets/rpg-audio",
+      "title": "bookPlace1",
+      "license": "CC0-1.0",
+      "via": "https://raw.githubusercontent.com/Mcamento8/open-game-sfx-index/main/audio/rpg-audio/bookPlace1.ogg",
+      "sha256": "26f3ce60fbde85b678b0ad7f6624d80535fe540d88232ad1e38e47a96662d977"
+    },
+    "FoleySet/audio/01461.wav": {
+      "credit": "Vrymaa",
+      "source": "https://freesound.org/people/Vrymaa/sounds/753427/",
+      "title": "PunchHit · FoleySet 01461",
+      "license": "CC0-1.0",
+      "via": "https://zenodo.org/records/20735877",
+      "sha256": "7e094add91c45c8578d872c5b5b018316ab682efe9ef4719a948a9af63b7d9f2"
+    },
+    "k23.ogg": {
+      "credit": "Kenney",
+      "source": "https://kenney.nl/assets/casino-audio",
+      "title": "chip lay 1",
+      "license": "CC0-1.0",
+      "via": "https://raw.githubusercontent.com/Mcamento8/open-game-sfx-index/main/audio/casino-audio/chip-lay-1.ogg",
+      "sha256": "4b2111252ccb64eed67f171e061053849cfbb29873536c03948646f244a3905c"
+    },
+    "FoleySet/audio/00805.wav": {
+      "credit": "wasserbjorn",
+      "source": "https://freesound.org/people/wasserbjorn/sounds/761135/",
+      "title": "GlassDing · FoleySet 00805",
+      "license": "CC0-1.0",
+      "via": "https://zenodo.org/records/20735877",
+      "sha256": "ddfddc75e99b50abe40481ba583b8873fb23b5f45cc9ea132ff3dbf9b82f0cf4"
+    },
+    "FoleySet/audio/01510.wav": {
+      "credit": "kyles",
+      "source": "https://freesound.org/people/kyles/sounds/452611/",
+      "title": "DrawerOpenClose · FoleySet 01510",
+      "license": "CC0-1.0",
+      "via": "https://zenodo.org/records/20735877",
+      "sha256": "6961163fa8b368efe7a8ab3e07b3002f8da65bc303d91f30937de6928e8b15f6"
+    },
+    "FoleySet/audio/00435.wav": {
+      "credit": "CVLTIV8R",
+      "source": "https://freesound.org/s/805737/",
+      "title": "MetalClank · FoleySet 00435",
+      "license": "CC0-1.0",
+      "via": "https://zenodo.org/records/20735877",
+      "sha256": "55a6bb254267f6f23919da571997ad3428f24290497379f369d4e998dd80fc3a"
+    },
+    "k1185.ogg": {
+      "credit": "Kenney",
+      "source": "https://kenney.nl/assets/rpg-audio",
+      "title": "metalLatch",
+      "license": "CC0-1.0",
+      "via": "https://raw.githubusercontent.com/Mcamento8/open-game-sfx-index/main/audio/rpg-audio/metalLatch.ogg",
+      "sha256": "ba9ba60b172b3ebc131a940f25793cd2e207aca7af73dc80d637277f060f1708"
+    },
+    "FoleySet/audio/01689.wav": {
+      "credit": "CVLTIV8R",
+      "source": "https://freesound.org/people/CVLTIV8R/sounds/805888/",
+      "title": "MetalClank · FoleySet 01689",
+      "license": "CC0-1.0",
+      "via": "https://zenodo.org/records/20735877",
+      "sha256": "feb386a6f05a7e8916300d8aeff4906da776af2131db26054612ca419947f048"
+    },
+    "k47.ogg": {
+      "credit": "Kenney",
+      "source": "https://kenney.nl/assets/casino-audio",
+      "title": "dice throw 1",
+      "license": "CC0-1.0",
+      "via": "https://raw.githubusercontent.com/Mcamento8/open-game-sfx-index/main/audio/casino-audio/dice-throw-1.ogg",
+      "sha256": "4e6581c73465cdd7ec32e86a709b4ea5c682e819c9bdb7989d1df1880ba67886"
+    },
+    "FoleySet/audio/05934.wav": {
+      "credit": "tec_studio",
+      "source": "https://freesound.org/people/tec_studio/sounds/362759/",
+      "title": "CoinJingle · FoleySet 05934",
+      "license": "CC0-1.0",
+      "via": "https://zenodo.org/records/20735877",
+      "sha256": "22ed669e8b892fb1fd6729c9d93ac1995ecbd7df810837f9d540d8588d926fdb"
+    },
+    "FoleySet/audio/08521.wav": {
+      "credit": "basharov",
+      "source": "https://freesound.org/people/basharov/sounds/406345/",
+      "title": "GlassDing · FoleySet 08521",
+      "license": "CC0-1.0",
+      "via": "https://zenodo.org/records/20735877",
+      "sha256": "a1762f61a05da3080ef12394a490a4789d03b1f515008d107897616c15c1eb5b"
+    },
+    "FoleySet/audio/01614.wav": {
+      "credit": "Joao_Janz",
+      "source": "https://freesound.org/people/Joao_Janz/sounds/552267/",
+      "title": "Magazine · FoleySet 01614",
+      "license": "CC0-1.0",
+      "via": "https://zenodo.org/records/20735877",
+      "sha256": "5306d9dbe79609bf3aa9a4f9861a90a5a393f921df332410ff83e6063a6f421b"
+    },
+    "FoleySet/audio/01978.wav": {
+      "credit": "Joao_Janz",
+      "source": "https://freesound.org/people/Joao_Janz/sounds/552133/",
+      "title": "Magazine · FoleySet 01978",
+      "license": "CC0-1.0",
+      "via": "https://zenodo.org/records/20735877",
+      "sha256": "d666fcdd86981f1228c2e7c540899c82e3c3340f90a4deef34e82015a992c84b"
+    },
+    "FoleySet/audio/06096.wav": {
+      "credit": "Joao_Janz",
+      "source": "https://freesound.org/people/Joao_Janz/sounds/493440/",
+      "title": "ClothMovement · FoleySet 06096",
+      "license": "CC0-1.0",
+      "via": "https://zenodo.org/records/20735877",
+      "sha256": "30e96d0766cd3efa4a87c089768787f46f44a978d5f4b050bda8dac19d6ba697"
+    },
+    "FoleySet/audio/00597.wav": {
+      "credit": "Joao_Janz",
+      "source": "https://freesound.org/people/Joao_Janz/sounds/493377/",
+      "title": "ClothMovement · FoleySet 00597",
+      "license": "CC0-1.0",
+      "via": "https://zenodo.org/records/20735877",
+      "sha256": "6dfb6020f7b832b92c03cebe4656c0507668b3778db56175c27ed12f9bcfb5bb"
+    },
+    "329568.ogg": {
+      "credit": "leonelmail",
+      "source": "https://freesound.org/people/leonelmail/sounds/329568/",
+      "title": "Room Tone Apartment Small Bachelor",
+      "license": "CC0-1.0",
+      "via": "https://cdn.freesound.org/previews/329/329568_4437257-hq.ogg",
+      "sha256": "641e36165abd2e4a0158fc393d89dbf1ce74825a56c43a9115e0aa1bc3d681ae",
+      "record": "https://api.openverse.org/v1/audio/63e63843-1c05-47b3-a270-6c21d6ff0135/"
+    },
+    "451616.ogg": {
+      "credit": "kyles",
+      "source": "https://freesound.org/people/kyles/sounds/451616/",
+      "title": "room tone large empty bass hum rumble mosque.flac",
+      "license": "CC0-1.0",
+      "via": "https://cdn.freesound.org/previews/451/451616_612689-hq.ogg",
+      "sha256": "f313ab7ba075b44af8479a8beceeff52690ee443a592a3cde4afcb2ee1f5eaac",
+      "record": "https://api.openverse.org/v1/audio/92eaafad-7cd9-409f-87d1-0ef74bea3f21/"
+    },
+    "460114.ogg": {
+      "credit": "nickmaysoundmusic",
+      "source": "https://freesound.org/people/nickmaysoundmusic/sounds/460114/",
+      "title": "suburban_ambience_windy_distant_traffic_rustles_town_city_nature_reserve.wav",
+      "license": "CC0-1.0",
+      "via": "https://cdn.freesound.org/previews/460/460114_1287465-hq.ogg",
+      "sha256": "97e654c8476feb33791a4148adf795203ab278e16cf6fad6313e73315ce5363b",
+      "record": "https://api.openverse.org/v1/audio/ca751440-6cf0-4546-ada4-c14b921ea802/"
+    },
+    "407423.ogg": {
+      "credit": "PivanlaDbrouille",
+      "source": "https://freesound.org/people/PivanlaDbrouille/sounds/407423/",
+      "title": "room tone house plane tram car neighborhood",
+      "license": "CC0-1.0",
+      "via": "https://cdn.freesound.org/previews/407/407423_7342155-hq.ogg",
+      "sha256": "073f6271ed82a5efd837b0389eb697163706f3d5cf07587b5385a012412f96e1",
+      "record": "https://api.openverse.org/v1/audio/06ccdb46-baf2-4a8d-ba68-7ceefefb6192/"
+    },
+    "573204.ogg": {
+      "credit": "itinerantmonk108",
+      "source": "https://freesound.org/people/itinerantmonk108/sounds/573204/",
+      "title": "City night rain stereo 1.wav",
+      "license": "CC0-1.0",
+      "via": "https://cdn.freesound.org/previews/573/573204_2397507-hq.ogg",
+      "sha256": "7bd880c10dfe2cd22f37e76dc6c9a7dcebc8391322edde61a05892ebf5fa1aa1",
+      "record": "https://api.openverse.org/v1/audio/97bb5ca0-ba20-4bf8-927e-5569b248d76e/"
+    },
+    "556403.ogg": {
+      "credit": "y_ltr27",
+      "source": "https://freesound.org/people/y_ltr27/sounds/556403/",
+      "title": "Smooth rain (stereo).WAV",
+      "license": "CC0-1.0",
+      "via": "https://cdn.freesound.org/previews/556/556403_12346164-hq.ogg",
+      "sha256": "df5b47f7fa16ec67027390f86f47178216d5eff3fe405fda7c932c06c48a418c",
+      "record": "https://api.openverse.org/v1/audio/8dab5df9-1252-425f-bdc7-58cebe04d82c/"
+    },
+    "447810.ogg": {
+      "credit": "florianreichelt",
+      "source": "https://freesound.org/people/florianreichelt/sounds/447810/",
+      "title": "Wheat Field Ambience",
+      "license": "CC0-1.0",
+      "via": "https://cdn.freesound.org/previews/447/447810_6253486-hq.ogg",
+      "sha256": "0079a70242904443748fde8d3036fb2e6d177465e4cb0f0ad14327d8760a6589",
+      "record": "https://api.openverse.org/v1/audio/de9a3d5c-6237-4698-a4d7-f488e5a29702/"
+    },
+    "697217.ogg": {
+      "credit": "dhallcomposer",
+      "source": "https://freesound.org/people/dhallcomposer/sounds/697217/",
+      "title": "Looping Gentle Wind Ambience on an Open Desert Plain.wav",
+      "license": "CC0-1.0",
+      "via": "https://cdn.freesound.org/previews/697/697217_7678208-hq.ogg",
+      "sha256": "565d522f5f1545266747fc56c24658b2af927c089d51dc9cb5e477f5266d5fb7",
+      "record": "https://api.openverse.org/v1/audio/9e96e237-e985-4280-abf2-0c398e754413/"
+    },
+    "193786.ogg": {
+      "credit": "jhumbucker",
+      "source": "https://freesound.org/people/jhumbucker/sounds/193786/",
+      "title": "Ocean waves close up",
+      "license": "CC0-1.0",
+      "via": "https://cdn.freesound.org/previews/193/193786_208303-hq.ogg",
+      "sha256": "f86a53d131cec954b30959619405b1e217b818a8a71e694d478fb4acc0e31811",
+      "record": "https://api.openverse.org/v1/audio/e1c68afe-7761-464d-b11d-2fcb811322a5/"
+    },
+    "518669.ogg": {
+      "credit": "jackmichaelking",
+      "source": "https://freesound.org/people/jackmichaelking/sounds/518669/",
+      "title": "Gentle ocean waves fizzing bubbles.WAV",
+      "license": "CC0-1.0",
+      "via": "https://cdn.freesound.org/previews/518/518669_6089496-hq.ogg",
+      "sha256": "53aeb4aa2363a457b8b6949bf8fbbdb6e3247bc6c7ad314442e0ce7553ff70ab",
+      "record": "https://api.openverse.org/v1/audio/be423167-0881-4380-b283-13a5f4cbcebf/"
+    },
+    "FoleySet/audio/01171.wav": {
+      "credit": "MTJohnson",
+      "source": "https://freesound.org/people/MTJohnson/sounds/444420/",
+      "title": "Drip · FoleySet 01171",
+      "license": "CC0-1.0",
+      "via": "https://zenodo.org/records/20735877",
+      "sha256": "10c56eec2c61f0541354ccd3c132f1215b784c6d23d8bb410f482f68a07336d3"
+    },
+    "FoleySet/audio/00379.wav": {
+      "credit": "giddster",
+      "source": "https://freesound.org/people/giddster/sounds/386437/",
+      "title": "Drip · FoleySet 00379",
+      "license": "CC0-1.0",
+      "via": "https://zenodo.org/records/20735877",
+      "sha256": "fb78e5558794c965ff6a4db4f8863006db9b2b694ab92fe5d76741ab941bd942"
+    },
+    "FoleySet/audio/09773.wav": {
+      "credit": "EverydayEldritch",
+      "source": "https://freesound.org/people/EverydayEldritch.com/sounds/615047/",
+      "title": "Breath · FoleySet 09773",
+      "license": "CC0-1.0",
+      "via": "https://zenodo.org/records/20735877",
+      "sha256": "b817e4f2b39e1507354a3820cae9665720314a211488c60109eedc6627705443"
+    },
+    "FoleySet/audio/00096.wav": {
+      "credit": "audione",
+      "source": "https://freesound.org/people/audione/sounds/108160/",
+      "title": "Breath · FoleySet 00096",
+      "license": "CC0-1.0",
+      "via": "https://zenodo.org/records/20735877",
+      "sha256": "89e1cde6ad3175cf89c9fb608536c19e46352959147c842896ba202fcd596699"
+    },
+    "FoleySet/audio/00336.wav": {
+      "credit": "stevielematt",
+      "source": "https://freesound.org/people/stevielematt/sounds/707813/",
+      "title": "IceCube · FoleySet 00336",
+      "license": "CC0-1.0",
+      "via": "https://zenodo.org/records/20735877",
+      "sha256": "95bbbbb6fb80a0dc160facf4d46874a463aad507561a7ef9182d2f5645b274f0"
+    },
+    "FoleySet/audio/00467.wav": {
+      "credit": "ticr2",
+      "source": "https://freesound.org/people/ticr2/sounds/560025/",
+      "title": "CoinJingle · FoleySet 00467",
+      "license": "CC0-1.0",
+      "via": "https://zenodo.org/records/20735877",
+      "sha256": "4a3e6d4ef58b78423c3b97757d83a221d1d6c45965c1590540027d2a4381936a"
+    },
+    "FoleySet/audio/00345.wav": {
+      "credit": "Anthousai",
+      "source": "https://freesound.org/people/Anthousai/sounds/336574/",
+      "title": "CoinJingle · FoleySet 00345",
+      "license": "CC0-1.0",
+      "via": "https://zenodo.org/records/20735877",
+      "sha256": "1f3ac3a90fcb13fdd7ba727bc510dd657d9dac327adc6d104fb6207202269815"
+    },
+    "347698.ogg": {
+      "credit": "dotY21",
+      "source": "https://freesound.org/people/dotY21/sounds/347698/",
+      "title": "Electric static interference sound",
+      "license": "CC0-1.0",
+      "via": "https://cdn.freesound.org/previews/347/347698_5048136-hq.ogg",
+      "sha256": "20c3bc0eaa2e730678e9875eebc70738364cba79c23bb0cef2aa9c76bc6c26c3",
+      "record": "https://api.openverse.org/v1/audio/6702f798-a7b6-4fd3-842a-565a09025069/"
+    },
+    "FoleySet/audio/00501.wav": {
+      "credit": "Anthousai",
+      "source": "https://freesound.org/people/Anthousai/sounds/406119/",
+      "title": "IceCube · FoleySet 00501",
+      "license": "CC0-1.0",
+      "via": "https://zenodo.org/records/20735877",
+      "sha256": "69f16698a9bafd5de910eb763a79946a871bcc19ac9a5d1880ba3d9ae9e07a4b"
+    },
+    "349900.ogg": {
+      "credit": "dotY21",
+      "source": "https://freesound.org/people/dotY21/sounds/349900/",
+      "title": "Digital Glitches",
+      "license": "CC0-1.0",
+      "via": "https://cdn.freesound.org/previews/349/349900_5048136-hq.ogg",
+      "sha256": "36aa4eada55d9c778c249aa8b3263d113971b9fe494f8d3e8aef200c9f83861f",
+      "record": "https://api.openverse.org/v1/audio/180dc55e-0b55-4f5e-a911-a27317da520d/"
+    },
+    "348585.ogg": {
+      "credit": "dotY21",
+      "source": "https://freesound.org/people/dotY21/sounds/348585/",
+      "title": "Glitch Corruption",
+      "license": "CC0-1.0",
+      "via": "https://cdn.freesound.org/previews/348/348585_5048136-hq.ogg",
+      "sha256": "ba76dae66c994163e0069446f8eaf83f745e580503129b57342e8cd1f8cfbf58",
+      "record": "https://api.openverse.org/v1/audio/cf912290-c563-49b4-827a-6d577cf4b69d/"
+    },
+    "521050.ogg": {
+      "credit": "Alex_hears_things",
+      "source": "https://freesound.org/people/Alex_hears_things/sounds/521050/",
+      "title": "Whoosh_StutterMuted_ER_SFX_13.wav",
+      "license": "CC0-1.0",
+      "via": "https://cdn.freesound.org/previews/521/521050_2309965-hq.ogg",
+      "sha256": "d780d6f1041902eb66d064d9a816f26b05dae0d84bd11c600ab0b49fb47d4c58",
+      "record": "https://api.openverse.org/v1/audio/27839d86-c0ed-4d7e-83fb-90e30a43b208/"
+    },
+    "FoleySet/audio/04126.wav": {
+      "credit": "MrFossy",
+      "source": "https://freesound.org/people/MrFossy/sounds/590307/",
+      "title": "TapePeel · FoleySet 04126",
+      "license": "CC0-1.0",
+      "via": "https://zenodo.org/records/20735877",
+      "sha256": "6797f8d7b46a62d2c49f93ad7402e8d747c93ef0893344377a45db2521fb22b6"
+    },
+    "522095.ogg": {
+      "credit": "magnuswaker",
+      "source": "https://freesound.org/people/magnuswaker/sounds/522095/",
+      "title": "Energy Riser",
+      "license": "CC0-1.0",
+      "via": "https://cdn.freesound.org/previews/522/522095_11537497-hq.ogg",
+      "sha256": "0a382dd0ddd0313aa3e6a4e32c01807bc407beea25c39553b5d52bac96c249dd",
+      "record": "https://api.openverse.org/v1/audio/dd07153a-ca3d-4693-a6c8-fbe1338bce06/"
+    },
+    "556153.ogg": {
+      "credit": "NatBon",
+      "source": "https://freesound.org/people/NatBon/sounds/556153/",
+      "title": "Zaphirchimeslong.wav",
+      "license": "CC0-1.0",
+      "via": "https://cdn.freesound.org/previews/556/556153_12344524-hq.ogg",
+      "sha256": "1771c769d5f08e3170599435bdf571f1879603d9759ceb970547693da01fb75a",
+      "record": "https://api.openverse.org/v1/audio/32953220-894d-4f63-8d09-5cf79e450e17/"
+    },
+    "773403.ogg": {
+      "credit": "newlocknew",
+      "source": "https://freesound.org/people/newlocknew/sounds/773403/",
+      "title": "MAGShim_Atonal Crystal Chime Transition.Short x20_EM",
+      "license": "CC0-1.0",
+      "via": "https://cdn.freesound.org/previews/773/773403_5828667-hq.ogg",
+      "sha256": "7756c52ef89a9eec84da71538865f074749fc52564300abb2fbd53e1cb9798e4",
+      "record": "https://api.openverse.org/v1/audio/d3ef21b5-373b-45d4-a83b-250ec3b124c8/"
+    },
+    "561207.ogg": {
+      "credit": "Rizzard",
+      "source": "https://freesound.org/people/Rizzard/sounds/561207/",
+      "title": "Riser",
+      "license": "CC0-1.0",
+      "via": "https://cdn.freesound.org/previews/561/561207_10825267-hq.ogg",
+      "sha256": "253d731e56a55c83884a9ea39b9aa880ce67ed008d567bca8a2d80ce7421b26b",
+      "record": "https://api.openverse.org/v1/audio/96a9062b-be8d-42ae-aacc-f64d3a34294a/"
+    },
+    "609765.ogg": {
+      "credit": "xkeril",
+      "source": "https://freesound.org/people/xkeril/sounds/609765/",
+      "title": "Bright riser",
+      "license": "CC0-1.0",
+      "via": "https://cdn.freesound.org/previews/609/609765_13504080-hq.ogg",
+      "sha256": "ecf8dde03bd296409dfc4cc042b2edc3384850108ae8681d151f89acec42ecac",
+      "record": "https://api.openverse.org/v1/audio/0776d0f1-15db-44da-8087-4c38840fbb52/"
+    },
+    "108952.ogg": {
+      "credit": "fons",
+      "source": "https://freesound.org/people/fons/sounds/108952/",
+      "title": "sphere110.70.wav",
+      "license": "CC0-1.0",
+      "via": "https://cdn.freesound.org/previews/108/108952_9499-hq.ogg",
+      "sha256": "cd6a76b29524c4afd932516262b8e10d3eff5b5bf9aca2dea24c8396d621551e",
+      "record": "https://api.openverse.org/v1/audio/ab423536-0e9a-4617-a5bb-2b791af7ba97/"
+    },
+    "223835.ogg": {
+      "credit": "waveplaySFX",
+      "source": "https://freesound.org/people/waveplaySFX/sounds/223835/",
+      "title": "[Synth] ambient key",
+      "license": "CC0-1.0",
+      "via": "https://cdn.freesound.org/previews/223/223835_1676145-hq.ogg",
+      "sha256": "6202fbe7710797f219abb440309277da74ad358c7b23f02dca296a20950bd296",
+      "record": "https://api.openverse.org/v1/audio/454eb648-acd1-4ab1-b513-740a337f632d/"
+    },
+    "449742.ogg": {
+      "credit": "tyballer92",
+      "source": "https://freesound.org/people/tyballer92/sounds/449742/",
+      "title": "Soft Synth Pad Chord Progression 95 bpm",
+      "license": "CC0-1.0",
+      "via": "https://cdn.freesound.org/previews/449/449742_1696610-hq.ogg",
+      "sha256": "dbb6217355db2c2fa95d15d66a3bd295b26f0d0d280df25576c162f6ebc9ef62",
+      "record": "https://api.openverse.org/v1/audio/dc7a916b-f9c9-42fa-a506-4945e0fd731c/"
+    },
+    "46992.ogg": {
+      "credit": "Sub-d",
+      "source": "https://freesound.org/people/Sub-d/sounds/46992/",
+      "title": "Emin 9 guitar chord interup.wav",
+      "license": "CC0-1.0",
+      "via": "https://cdn.freesound.org/previews/46/46992_514283-hq.ogg",
+      "sha256": "cc9962a0f61f6fbc9b596bd086e33338c4bd973aea9e9ac3c0992264ff57f87d",
+      "record": "https://api.openverse.org/v1/audio/6bc2a2dd-d0be-4260-a5a8-50f4b1730fc9/"
+    },
+    "753819.ogg": {
+      "credit": "harrisonlace",
+      "source": "https://freesound.org/people/harrisonlace/sounds/753819/",
+      "title": "pleasant_UI_trill",
+      "license": "CC0-1.0",
+      "via": "https://cdn.freesound.org/previews/753/753819_9839964-hq.ogg",
+      "sha256": "43fdd577c65f25fd18f00497564d60df7b171357c40ef751b9e5eeb44864dfd6"
+    },
+    "FoleySet/audio/03608.wav": {
+      "credit": "Kragnour",
+      "source": "https://freesound.org/people/Kragnour/sounds/474802/",
+      "title": "MouseButtonClick · FoleySet 03608",
+      "license": "CC0-1.0",
+      "via": "https://zenodo.org/records/20735877",
+      "sha256": "09ddf31cd0fd68490040cc661666b6ee7c83b07b897d149b42e4b529595e51b6"
+    },
+    "FoleySet/audio/00551.wav": {
+      "credit": "deleted_user_4772965",
+      "source": "https://freesound.org/people/deleted_user_4772965/sounds/256456/",
+      "title": "MouseButtonClick · FoleySet 00551",
+      "license": "CC0-1.0",
+      "via": "https://zenodo.org/records/20735877",
+      "sha256": "7582ad47916785cb30c9b6f651ec4c999e01d01793da47393b5be50f543c81e6"
+    },
+    "FoleySet/audio/02261.wav": {
+      "credit": "Joao_Janz",
+      "source": "https://freesound.org/people/Joao_Janz/sounds/493294/",
+      "title": "ClothRubbing · FoleySet 02261",
+      "license": "CC0-1.0",
+      "via": "https://zenodo.org/records/20735877",
+      "sha256": "f85c2d6f0dc2c20c8adc2781805e9f1eec92fed9ecd901714541df2da542922a"
+    },
+    "FoleySet/audio/01407.wav": {
+      "credit": "Joao_Janz",
+      "source": "https://freesound.org/people/Joao_Janz/sounds/493272/",
+      "title": "ClothRubbing · FoleySet 01407",
+      "license": "CC0-1.0",
+      "via": "https://zenodo.org/records/20735877",
+      "sha256": "aa9e118e1fa36ca3fd0e3ef47266628938e207a4cf5e945a0324dc0f65174766"
+    },
+    "FoleySet/audio/03130.wav": {
+      "credit": "kyles",
+      "source": "https://freesound.org/people/kyles/sounds/452570/",
+      "title": "WoodBreak · FoleySet 03130",
+      "license": "CC0-1.0",
+      "via": "https://zenodo.org/records/20735877",
+      "sha256": "aa77412cce32064e970696a350ad0b02144cc36d96f26bfbd02af7f424219576"
+    },
+    "FoleySet/audio/09665.wav": {
+      "credit": "190129_Tristan_Woolmington",
+      "source": "https://freesound.org/people/190129_Tristan_Woolmington/sounds/492478/",
+      "title": "WoodBreak · FoleySet 09665",
+      "license": "CC0-1.0",
+      "via": "https://zenodo.org/records/20735877",
+      "sha256": "7bb6cb0f35317f3362628e97df530dff057f781678a84d15c5bdf36deeef3977"
+    },
+    "FoleySet/audio/04271.wav": {
+      "credit": "XfiXy8",
+      "source": "https://freesound.org/people/XfiXy8/sounds/467291/",
+      "title": "Sword · FoleySet 04271",
+      "license": "CC0-1.0",
+      "via": "https://zenodo.org/records/20735877",
+      "sha256": "49e91bc1e31591b58abfd6ff61f4d15eb8a90157e62a61c312bfe423bafdcae9"
+    },
+    "FoleySet/audio/05729.wav": {
+      "credit": "xkeril",
+      "source": "https://freesound.org/people/xkeril/sounds/815765/",
+      "title": "Sword · FoleySet 05729",
+      "license": "CC0-1.0",
+      "via": "https://zenodo.org/records/20735877",
+      "sha256": "301f1fb9d144bf4a116abc4ac7d853e6e90c38b43ab96ebe28e8a9194d1622f9"
+    },
+    "FoleySet/audio/01409.wav": {
+      "credit": "Joao_Janz",
+      "source": "https://freesound.org/people/Joao_Janz/sounds/571951/",
+      "title": "SingleStep · FoleySet 01409",
+      "license": "CC0-1.0",
+      "via": "https://zenodo.org/records/20735877",
+      "sha256": "6f2a2f2d72ad81238bb02fd9eec6856683a64ab7d783f807d7c00fadfb52b390"
+    },
+    "FoleySet/audio/01304.wav": {
+      "credit": "Nox_Sound",
+      "source": "https://freesound.org/people/Nox_Sound/sounds/564893/",
+      "title": "SingleStep · FoleySet 01304",
+      "license": "CC0-1.0",
+      "via": "https://zenodo.org/records/20735877",
+      "sha256": "00dd23ae6b687b413f88beb800a2d625f230cedff976b20a6b876648823acc1a"
+    }
+  },
+  "takes": {
+    "tap-a": {
+      "label": "Fingertip",
+      "frames": 6960,
+      "peak_db": -7.2,
+      "layers": [
+        {
+          "source": "388958.ogg",
+          "start": 0.051,
+          "end": 0.19,
+          "pitch": -1.7,
+          "highpass": 262,
+          "lowpass": 6300
+        },
+        {
+          "source": "538236.ogg",
+          "start": 3.664,
+          "end": 3.74,
+          "pitch": -3.5,
+          "level_db": -6,
+          "highpass": 310,
+          "lowpass": 7500
+        },
+        {
+          "source": "FoleySet/audio/03514.wav",
+          "start": 0.101,
+          "end": 0.216,
+          "pitch": 5,
+          "level_db": -9,
+          "at": 0.002,
+          "highpass": 226,
+          "lowpass": 1500
+        }
+      ],
+      "sha256": "8587577536de07dba242bd1603608313c6303214c5cdb1ceee0565faaee605ae"
+    },
+    "tap-b": {
+      "label": "Soft key",
+      "frames": 6000,
+      "peak_db": -7.2,
+      "layers": [
+        {
+          "source": "538236.ogg",
+          "start": 2.01,
+          "end": 2.112,
+          "pitch": -4,
+          "highpass": 155,
+          "lowpass": 6050
+        },
+        {
+          "source": "766639.ogg",
+          "start": 0.004,
+          "end": 0.098,
+          "pitch": -3,
+          "level_db": -5,
+          "highpass": 65,
+          "lowpass": 1400
+        }
+      ],
+      "sha256": "850b4ae0f2edd6639bc15cc3c87e19aa731bee0b32cf0b852aca186c96f92e70"
+    },
+    "toggle-a": {
+      "label": "Flashlight",
+      "frames": 9120,
+      "peak_db": -9,
+      "layers": [
+        {
+          "source": "690300.ogg",
+          "start": 0,
+          "end": 0.172,
+          "pitch": -2.5,
+          "highpass": 100,
+          "lowpass": 8500,
+          "width": 0.44
+        },
+        {
+          "source": "FoleySet/audio/04593.wav",
+          "start": 0.107,
+          "end": 0.249,
+          "pitch": 4,
+          "level_db": -3,
+          "at": 0.029,
+          "highpass": 188,
+          "lowpass": 1470
+        }
+      ],
+      "sha256": "7595713d2de018a848c4e5d5af96958e2eb7d65027a36ab8ab31ab8179992020"
+    },
+    "toggle-b": {
+      "label": "Two detents",
+      "frames": 11136,
+      "peak_db": -6.8,
+      "layers": [
+        {
+          "source": "538236.ogg",
+          "start": 25.912,
+          "end": 26.143,
+          "pitch": -1.5,
+          "highpass": 170,
+          "lowpass": 9500
+        },
+        {
+          "source": "629020.ogg",
+          "start": 0.22,
+          "end": 0.295,
+          "pitch": -4,
+          "level_db": -7,
+          "at": 0.151,
+          "highpass": 75,
+          "lowpass": 2900
+        }
+      ],
+      "sha256": "f47440f1ec5b9f2cc64be9de8fb20cb2bd61caafb463ce585f954e172768d061"
+    },
+    "select-a": {
+      "label": "Round tick",
+      "frames": 9408,
+      "peak_db": -9,
+      "layers": [
+        {
+          "source": "538236.ogg",
+          "start": 20.992,
+          "end": 21.13,
+          "pitch": -2,
+          "highpass": 130,
+          "lowpass": 4900
+        },
+        {
+          "source": "836200.ogg",
+          "start": 0,
+          "end": 0.19,
+          "pitch": -5,
+          "level_db": -10,
+          "at": 0.002,
+          "lowpass": 3800,
+          "release": 0.09
+        }
+      ],
+      "sha256": "ff4ca845c681fd77363ef4664d9f0c60e52f89f865724decaa464660f205505f"
+    },
+    "select-b": {
+      "label": "Camera grip",
+      "frames": 7728,
+      "peak_db": -10,
+      "layers": [
+        {
+          "source": "822568.ogg",
+          "start": 0.004,
+          "end": 0.15,
+          "pitch": -2.5,
+          "highpass": 140,
+          "lowpass": 6300
+        },
+        {
+          "source": "538236.ogg",
+          "start": 0.313,
+          "end": 0.39,
+          "pitch": 1,
+          "level_db": -7,
+          "at": 0.006,
+          "highpass": 280
+        }
+      ],
+      "sha256": "0c51f47e7b44b05393c31acdcc00b8ace7fbe9b2ad88c034869d244b4ea44e43"
+    },
+    "confirm-a": {
+      "label": "Soft pair",
+      "frames": 27840,
+      "peak_db": -17,
+      "layers": [
+        {
+          "source": "542044.ogg",
+          "start": 0,
+          "end": 0.55,
+          "pitch": -2,
+          "lowpass": 5700,
+          "release": 0.19
+        },
+        {
+          "source": "538236.ogg",
+          "start": 6.914,
+          "end": 7.035,
+          "pitch": -4,
+          "level_db": -7,
+          "highpass": 155,
+          "lowpass": 2500
+        }
+      ],
+      "sha256": "4886f484f1cb80bba583a72fd3a99d5eba2fcf5a85feba4a8a7088727e8c0990"
+    },
+    "confirm-b": {
+      "label": "Bottle chime",
+      "frames": 22080,
+      "peak_db": -14.5,
+      "layers": [
+        {
+          "source": "FoleySet/audio/01488.wav",
+          "start": 0.049,
+          "end": 0.29,
+          "pitch": -8,
+          "highpass": 170,
+          "lowpass": 4200,
+          "decay": 0.134
+        },
+        {
+          "source": "FoleySet/audio/01488.wav",
+          "start": 1.197,
+          "end": 1.42,
+          "pitch": -1,
+          "level_db": -2,
+          "at": 0.111,
+          "highpass": 150,
+          "lowpass": 3600
+        },
+        {
+          "source": "FoleySet/audio/04496.wav",
+          "start": 0.102,
+          "end": 0.55,
+          "pitch": -9,
+          "level_db": -10,
+          "at": 0.114,
+          "lowpass": 3200,
+          "release": 0.2
+        }
+      ],
+      "sha256": "42b55e57ab03d3f66eb761a4a7aac85a07945d7cbc4604128f36d53ee1f10ad0"
+    },
+    "error-a": {
+      "label": "Damped pair",
+      "frames": 21600,
+      "peak_db": -14,
+      "layers": [
+        {
+          "source": "538236.ogg",
+          "start": 28.638,
+          "end": 29.03,
+          "pitch": -1,
+          "highpass": 140,
+          "lowpass": 2700,
+          "release": 0.096
+        },
+        {
+          "source": "538236.ogg",
+          "start": 16.228,
+          "end": 16.33,
+          "pitch": -6,
+          "level_db": -9,
+          "highpass": 140,
+          "lowpass": 3600
+        }
+      ],
+      "sha256": "8e11a8f026952cfd3808be827c4e8f39acc04f610cf39a075a4a22ca4262829b"
+    },
+    "error-b": {
+      "label": "Low refusal",
+      "frames": 28320,
+      "peak_db": -15,
+      "layers": [
+        {
+          "source": "594210.ogg",
+          "start": 0.011,
+          "end": 0.59,
+          "pitch": 2,
+          "highpass": 65,
+          "lowpass": 3500,
+          "release": 0.18
+        },
+        {
+          "source": "690300.ogg",
+          "start": 0,
+          "end": 0.142,
+          "pitch": -5,
+          "level_db": -7,
+          "at": 0.001,
+          "highpass": 100,
+          "lowpass": 2700
+        }
+      ],
+      "sha256": "2f882db216363e61214447242756a1bb4fdc085e33368ec2656958889a11b141"
+    },
+    "shutter-a": {
+      "label": "Contarex",
+      "frames": 16320,
+      "peak_db": -6.3,
+      "layers": [
+        {
+          "source": "520684.ogg",
+          "start": 0.814,
+          "end": 1.14,
+          "pitch": -1.3,
+          "highpass": 94,
+          "lowpass": 12800,
+          "release": 0.073,
+          "width": 0.75
+        }
+      ],
+      "sha256": "ee76dcf9c53c91d058ed0cd44ea7eaf09dc95bbe692afc9b05c35cd866e83530"
+    },
+    "shutter-b": {
+      "label": "1968 Praktica",
+      "frames": 23520,
+      "peak_db": -11.4,
+      "layers": [
+        {
+          "source": "871470.ogg",
+          "start": 0.004,
+          "end": 0.51,
+          "highpass": 92,
+          "lowpass": 13200,
+          "release": 0.127,
+          "width": 0.8
+        }
+      ],
+      "sha256": "870b11ab19bbeb2bfbab8a81d889a33d0ed4e60bb6d69994b4d07650fd46c985"
+    },
+    "key-a": {
+      "label": "Tactile switch",
+      "frames": 11040,
+      "peak_db": -7.6,
+      "layers": [
+        {
+          "source": "766639.ogg",
+          "start": 0.004,
+          "end": 0.218,
+          "pitch": -1.4,
+          "highpass": 80,
+          "lowpass": 9200
+        }
+      ],
+      "sha256": "cc5867ad1fd476e8d438fe6f4fbb89e6489dd421dbc0878bc704dad8d16b1508"
+    },
+    "key-b": {
+      "label": "1986 keyboard",
+      "frames": 13536,
+      "peak_db": -7.4,
+      "layers": [
+        {
+          "source": "194799.ogg",
+          "start": 0.005,
+          "end": 0.292,
+          "pitch": 0.3,
+          "highpass": 90,
+          "lowpass": 7900,
+          "release": 0.055
+        }
+      ],
+      "sha256": "7cb44175a189418ffc52baea4a8c3000de27272629aaa809161d43f3dd6ce51b"
+    },
+    "dock-a": {
+      "label": "Soft seat",
+      "frames": 10752,
+      "peak_db": -9.6,
+      "layers": [
+        {
+          "source": "FoleySet/audio/03514.wav",
+          "start": 0.101,
+          "end": 0.252,
+          "pitch": -5,
+          "highpass": 65,
+          "lowpass": 2300
+        },
+        {
+          "source": "FoleySet/audio/02384.wav",
+          "start": 0.355,
+          "end": 0.449,
+          "pitch": -6,
+          "level_db": -2,
+          "at": 0.006,
+          "highpass": 190,
+          "lowpass": 6350
+        },
+        {
+          "source": "k50.ogg",
+          "start": 0.154,
+          "end": 0.25,
+          "pitch": -2,
+          "level_db": -6,
+          "at": 0.004,
+          "highpass": 110,
+          "lowpass": 2750
+        }
+      ],
+      "sha256": "aee51b07d9baa98de72a269e6334a5a50b75dcb42699afe24e4a09ddc70b98d5"
+    },
+    "dock-b": {
+      "label": "Hard stop",
+      "frames": 11280,
+      "peak_db": -9,
+      "layers": [
+        {
+          "source": "FoleySet/audio/02590.wav",
+          "start": 0.104,
+          "end": 0.314,
+          "pitch": -3,
+          "highpass": 80,
+          "lowpass": 3900
+        },
+        {
+          "source": "FoleySet/audio/01840.wav",
+          "start": 2.435,
+          "end": 2.573,
+          "pitch": 2,
+          "level_db": -1,
+          "at": 0.008,
+          "highpass": 200,
+          "lowpass": 7800
+        },
+        {
+          "source": "k26.ogg",
+          "start": 0.079,
+          "end": 0.189,
+          "pitch": -4,
+          "level_db": -7,
+          "at": 0.039
+        }
+      ],
+      "sha256": "d63d77bd83243ebb39a3a5c39cface0388957c8c7c888ec2c72685e688d1c3b3"
+    },
+    "dial-a": {
+      "label": "Roland encoder",
+      "frames": 14112,
+      "peak_db": -10.4,
+      "layers": [
+        {
+          "source": "FoleySet/audio/02192.wav",
+          "start": 0.082,
+          "end": 0.429,
+          "pitch": 2.2,
+          "level_db": -4,
+          "highpass": 170,
+          "lowpass": 8800,
+          "attack": 0.012,
+          "release": 0.033
+        },
+        {
+          "source": "k0.ogg",
+          "start": 0.18,
+          "end": 0.44,
+          "pitch": 1,
+          "level_db": -5,
+          "at": 0.021,
+          "highpass": 390,
+          "lowpass": 6200,
+          "attack": 0.024,
+          "release": 0.024
+        },
+        {
+          "source": "FoleySet/audio/02384.wav",
+          "start": 0.104,
+          "end": 0.19,
+          "pitch": -3.3,
+          "level_db": -4,
+          "at": 0.016,
+          "highpass": 160,
+          "lowpass": 4900
+        },
+        {
+          "source": "FoleySet/audio/02384.wav",
+          "start": 0.355,
+          "end": 0.449,
+          "pitch": -5,
+          "at": 0.221,
+          "highpass": 180,
+          "lowpass": 7300
+        }
+      ],
+      "sha256": "248686ab69f5668b005ccf8a90045513362200cb5237cfeeb0abb01322808b33"
+    },
+    "dial-b": {
+      "label": "Four detents",
+      "frames": 14592,
+      "peak_db": -10,
+      "layers": [
+        {
+          "source": "FoleySet/audio/02384.wav",
+          "start": 0.104,
+          "end": 0.19,
+          "pitch": -3,
+          "level_db": -5,
+          "highpass": 145,
+          "lowpass": 5800
+        },
+        {
+          "source": "FoleySet/audio/02384.wav",
+          "start": 0.354,
+          "end": 0.43999999999999995,
+          "pitch": -4,
+          "level_db": -3,
+          "at": 0.043,
+          "highpass": 145,
+          "lowpass": 5800
+        },
+        {
+          "source": "FoleySet/audio/02384.wav",
+          "start": 0.55,
+          "end": 0.636,
+          "pitch": -3,
+          "level_db": -2,
+          "at": 0.101,
+          "highpass": 145,
+          "lowpass": 5800
+        },
+        {
+          "source": "FoleySet/audio/02384.wav",
+          "start": 0.816,
+          "end": 0.9019999999999999,
+          "pitch": -5,
+          "at": 0.187,
+          "highpass": 145,
+          "lowpass": 5800
+        },
+        {
+          "source": "FoleySet/audio/02192.wav",
+          "start": 1.852,
+          "end": 2.215,
+          "pitch": 4,
+          "level_db": -8,
+          "highpass": 105,
+          "lowpass": 1700,
+          "attack": 0.016
+        }
+      ],
+      "sha256": "18745bd710ab23571bd4be9164a6539ac4ddef206b917be4cb5f1e5f17c2a323"
+    },
+    "slide-a": {
+      "label": "Felt track",
+      "frames": 20400,
+      "peak_db": -14,
+      "layers": [
+        {
+          "source": "FoleySet/audio/00795.wav",
+          "start": 0.055,
+          "end": 0.687,
+          "pitch": 6,
+          "highpass": 110,
+          "lowpass": 4500,
+          "attack": 0.024,
+          "release": 0.072
+        },
+        {
+          "source": "FoleySet/audio/02191.wav",
+          "start": 0.115,
+          "end": 0.776,
+          "pitch": 7,
+          "level_db": -4,
+          "at": 0.006,
+          "highpass": 105,
+          "lowpass": 1700,
+          "attack": 0.055,
+          "release": 0.12
+        }
+      ],
+      "sha256": "71e4f546162c9567392fd7e7ca793e6fd4c9e721066af7d8f3d67f571fb86896"
+    },
+    "slide-b": {
+      "label": "Keyboard tray",
+      "frames": 24864,
+      "peak_db": -13.1,
+      "layers": [
+        {
+          "source": "FoleySet/audio/02585.wav",
+          "start": 0.176,
+          "end": 0.949,
+          "pitch": 6,
+          "highpass": 84,
+          "lowpass": 6100,
+          "attack": 0.012,
+          "release": 0.106
+        },
+        {
+          "source": "FoleySet/audio/03514.wav",
+          "start": 0.298,
+          "end": 0.435,
+          "pitch": -3,
+          "level_db": -4,
+          "at": 0.312,
+          "lowpass": 3200
+        }
+      ],
+      "sha256": "51db182077b62477b293dd892d33421738376713825ac80ec1fed62e8d108764"
+    },
+    "latch-a": {
+      "label": "Cassette key",
+      "frames": 14880,
+      "peak_db": -8,
+      "layers": [
+        {
+          "source": "FoleySet/audio/01840.wav",
+          "start": 0.088,
+          "end": 0.445,
+          "pitch": 2,
+          "highpass": 130,
+          "lowpass": 8450
+        },
+        {
+          "source": "FoleySet/audio/03514.wav",
+          "start": 0.102,
+          "end": 0.24,
+          "pitch": -3,
+          "level_db": -3,
+          "at": 0.084,
+          "highpass": 90,
+          "lowpass": 1400
+        }
+      ],
+      "sha256": "8f3498e8f4037ace9ce0189fc51b9e82ec17869f6f25e28f953395371c0e5073"
+    },
+    "latch-b": {
+      "label": "Steel clasp",
+      "frames": 17856,
+      "peak_db": -9,
+      "layers": [
+        {
+          "source": "k1184.ogg",
+          "start": 0.083,
+          "end": 0.419,
+          "pitch": -1.2,
+          "highpass": 165,
+          "lowpass": 11700
+        },
+        {
+          "source": "FoleySet/audio/00637.wav",
+          "start": 0.583,
+          "end": 0.805,
+          "pitch": 1,
+          "level_db": -4,
+          "at": 0.18,
+          "highpass": 100,
+          "lowpass": 1350
+        }
+      ],
+      "sha256": "37ad35a235e58c9271809057569259abc463a8caacf1cc41a6746d5076fc254f"
+    },
+    "peel-a": {
+      "label": "Film tab",
+      "frames": 25632,
+      "peak_db": -14.9,
+      "layers": [
+        {
+          "source": "FoleySet/audio/00586.wav",
+          "start": 0.059,
+          "end": 0.641,
+          "pitch": -0.5,
+          "highpass": 140,
+          "lowpass": 10900,
+          "attack": 0.019,
+          "release": 0.06
+        }
+      ],
+      "sha256": "54d2e137fa6370b89ded4dbac7a98b396da499f4e5aa65967e910684f0e0db88"
+    },
+    "peel-b": {
+      "label": "Packing tape",
+      "frames": 31440,
+      "peak_db": -10,
+      "layers": [
+        {
+          "source": "FoleySet/audio/03517.wav",
+          "start": 0.095,
+          "end": 0.804,
+          "pitch": 1.2,
+          "highpass": 105,
+          "lowpass": 10300,
+          "attack": 0.013,
+          "release": 0.044
+        }
+      ],
+      "sha256": "f057ed54434479964980d7c76bf30117efe8364ce17dcaabfe0697966d6aafda"
+    },
+    "snap-a": {
+      "label": "Dry snap",
+      "frames": 7584,
+      "peak_db": -9,
+      "layers": [
+        {
+          "source": "FoleySet/audio/02384.wav",
+          "start": 1.942,
+          "end": 2.083,
+          "pitch": -2.8,
+          "highpass": 100,
+          "lowpass": 8900
+        },
+        {
+          "source": "388958.ogg",
+          "start": 0.051,
+          "end": 0.172,
+          "pitch": -1.9,
+          "level_db": -4,
+          "at": 0.003,
+          "highpass": 256,
+          "lowpass": 1770
+        }
+      ],
+      "sha256": "c78f39e7c1b7a5816319d974148b2615926c6af729df09fa8b355775aad6568c"
+    },
+    "snap-b": {
+      "label": "Spring clip",
+      "frames": 8208,
+      "peak_db": -8.6,
+      "layers": [
+        {
+          "source": "FoleySet/audio/02426.wav",
+          "start": 4.447,
+          "end": 4.629,
+          "pitch": 0.45,
+          "highpass": 130,
+          "lowpass": 10600,
+          "release": 0.056
+        },
+        {
+          "source": "FoleySet/audio/03514.wav",
+          "start": 0.102,
+          "end": 0.217,
+          "pitch": 1,
+          "level_db": -6,
+          "at": 0.018,
+          "lowpass": 1900
+        }
+      ],
+      "sha256": "8adce34438d9a671fae1dbc75c91d98d8c54ce73608db14f86137e3466301dc6"
+    },
+    "whoosh-a": {
+      "label": "Silk and air",
+      "frames": 26880,
+      "peak_db": -13.6,
+      "layers": [
+        {
+          "source": "FoleySet/audio/01935.wav",
+          "start": 0.041,
+          "end": 0.461,
+          "pitch": -4.7,
+          "level_db": -2.7,
+          "at": 0.039,
+          "highpass": 84,
+          "lowpass": 6800,
+          "attack": 0.038,
+          "release": 0.095
+        },
+        {
+          "source": "521047.ogg",
+          "start": 1.951,
+          "end": 3.126,
+          "pitch": 12,
+          "level_db": -7,
+          "highpass": 265,
+          "lowpass": 9200,
+          "attack": 0.201,
+          "release": 0.184,
+          "width": 0.63
+        },
+        {
+          "source": "FoleySet/audio/01660.wav",
+          "start": 0.085,
+          "end": 0.382,
+          "pitch": -4.3,
+          "at": 0.076,
+          "highpass": 62,
+          "lowpass": 740,
+          "attack": 0.068,
+          "release": 0.12
+        }
+      ],
+      "sha256": "7ca17dba41f84b658de58744823b72dded7006ea43337093a663605e90188162"
+    },
+    "whoosh-b": {
+      "label": "Wide sweep",
+      "frames": 31920,
+      "peak_db": -14,
+      "layers": [
+        {
+          "source": "812646.ogg",
+          "start": 0.008,
+          "end": 1.225,
+          "pitch": 9.3,
+          "highpass": 65,
+          "lowpass": 6700,
+          "attack": 0.038,
+          "release": 0.16,
+          "width": 0.62
+        },
+        {
+          "source": "FoleySet/audio/00795.wav",
+          "start": 0.058,
+          "end": 0.708,
+          "pitch": 2,
+          "level_db": -4,
+          "at": 0.014,
+          "highpass": 170,
+          "lowpass": 6400,
+          "attack": 0.08,
+          "release": 0.12
+        }
+      ],
+      "sha256": "d4aceb9a24b3982be0149751e8217157d8add0b438f7e9366fd1bb7afba98d9d"
+    },
+    "whip-a": {
+      "label": "Close swing",
+      "frames": 15216,
+      "peak_db": -11,
+      "layers": [
+        {
+          "source": "485275.ogg",
+          "start": 0.014,
+          "end": 0.346,
+          "pitch": 1,
+          "highpass": 74,
+          "lowpass": 9000,
+          "attack": 0.019,
+          "release": 0.071,
+          "width": 0.7
+        },
+        {
+          "source": "FoleySet/audio/04242.wav",
+          "start": 0.06,
+          "end": 0.29,
+          "pitch": 1,
+          "level_db": -5,
+          "at": 0.01,
+          "highpass": 300,
+          "lowpass": 9900,
+          "attack": 0.015
+        }
+      ],
+      "sha256": "cb766d52a4bb7c6d97941441ccd62423d0a60f916c1ce36202ddcbbf09c3c6a1"
+    },
+    "whip-b": {
+      "label": "Fast cut",
+      "frames": 17808,
+      "peak_db": -11.1,
+      "layers": [
+        {
+          "source": "FoleySet/audio/01935.wav",
+          "start": 0.045,
+          "end": 0.445,
+          "pitch": 2.6,
+          "highpass": 132,
+          "lowpass": 8200,
+          "attack": 0.018
+        },
+        {
+          "source": "485276.ogg",
+          "start": 0.016,
+          "end": 0.341,
+          "pitch": -1.5,
+          "level_db": -2,
+          "at": 0.098,
+          "highpass": 75,
+          "lowpass": 5600,
+          "attack": 0.01
+        }
+      ],
+      "sha256": "79de6ae235f1fe3f22af94c8c8723e6b8a8f412c9498836034b25a7ac2f6e285"
+    },
+    "reverse-a": {
+      "label": "Inward brush",
+      "frames": 31920,
+      "peak_db": -15.5,
+      "layers": [
+        {
+          "source": "FoleySet/audio/00795.wav",
+          "start": 0.17,
+          "end": 0.752,
+          "pitch": -1.7,
+          "level_db": -2,
+          "highpass": 152,
+          "lowpass": 5800,
+          "attack": 0.27,
+          "release": 0.05,
+          "reverse": true
+        },
+        {
+          "source": "812646.ogg",
+          "start": 0.13,
+          "end": 1.52,
+          "pitch": 12,
+          "level_db": -2,
+          "highpass": 75,
+          "lowpass": 1280,
+          "attack": 0.158,
+          "release": 0.028,
+          "reverse": true,
+          "width": 0.8
+        }
+      ],
+      "fade_out": 0.03,
+      "sha256": "270627bc859f3222da740d0d0e45e166db445ac7a3663778bdb14434b03d8189"
+    },
+    "reverse-b": {
+      "label": "Glass lift",
+      "frames": 41952,
+      "peak_db": -15,
+      "layers": [
+        {
+          "source": "FoleySet/audio/08137.wav",
+          "start": 0.105,
+          "end": 0.634,
+          "pitch": -9,
+          "highpass": 120,
+          "lowpass": 5750,
+          "attack": 0.31,
+          "reverse": true
+        },
+        {
+          "source": "521044.ogg",
+          "start": 1.24,
+          "end": 3.112,
+          "pitch": 13.2,
+          "level_db": -4,
+          "highpass": 110,
+          "lowpass": 8900,
+          "attack": 0.31,
+          "release": 0.026,
+          "width": 0.75
+        }
+      ],
+      "sha256": "54027e694921286b03cd7b680063486531477c4eaa018876ce416300ee0b5f7c"
+    },
+    "suction-a": {
+      "label": "Iris shut",
+      "frames": 16944,
+      "peak_db": -11.3,
+      "layers": [
+        {
+          "source": "FoleySet/audio/01660.wav",
+          "start": 0.122,
+          "end": 0.38,
+          "pitch": -4.4,
+          "highpass": 68,
+          "lowpass": 2400,
+          "attack": 0.08,
+          "release": 0.028,
+          "reverse": true
+        },
+        {
+          "source": "538236.ogg",
+          "start": 18.729,
+          "end": 18.844,
+          "pitch": -2,
+          "level_db": -4,
+          "at": 0.22,
+          "highpass": 130,
+          "lowpass": 4600
+        }
+      ],
+      "sha256": "a0815e7ed2792dd6932f4e63cd30e13f7419e9dccf0996af943a51e8f45468ea"
+    },
+    "suction-b": {
+      "label": "Quick tuck",
+      "frames": 16224,
+      "peak_db": -11,
+      "layers": [
+        {
+          "source": "FoleySet/audio/01935.wav",
+          "start": 0.114,
+          "end": 0.43,
+          "pitch": 0.33,
+          "highpass": 135,
+          "lowpass": 6000,
+          "attack": 0.03,
+          "release": 0.025,
+          "reverse": true
+        },
+        {
+          "source": "485276.ogg",
+          "start": 0.04,
+          "end": 0.325,
+          "pitch": 0.8,
+          "level_db": -2,
+          "at": 0.029,
+          "highpass": 74,
+          "lowpass": 1400,
+          "reverse": true
+        }
+      ],
+      "sha256": "7c8eb23137e5d17d23c0eba02657dd8f7ee04e272f5ba1092b602112e7644428"
+    },
+    "impact-a": {
+      "label": "Padded landing",
+      "frames": 33360,
+      "peak_db": -8.4,
+      "layers": [
+        {
+          "source": "FoleySet/audio/04593.wav",
+          "start": 0.106,
+          "end": 0.565,
+          "pitch": -2,
+          "highpass": 44,
+          "lowpass": 3700
+        },
+        {
+          "source": "FoleySet/audio/00618.wav",
+          "start": 0.098,
+          "end": 0.302,
+          "pitch": -6,
+          "level_db": -2,
+          "at": 0.002,
+          "highpass": 160,
+          "lowpass": 4700
+        },
+        {
+          "source": "546622.ogg",
+          "start": 0.003,
+          "end": 0.878,
+          "pitch": 4,
+          "level_db": -8,
+          "at": 0.004,
+          "highpass": 30,
+          "lowpass": 430,
+          "attack": 0.009,
+          "release": 0.28,
+          "decay": 0.32
+        }
+      ],
+      "sha256": "88122870719f8f1a70e8eb53dca424613bee6b78ab7db704d5797d9f4211930f"
+    },
+    "impact-b": {
+      "label": "Hard landing",
+      "frames": 43440,
+      "peak_db": -9,
+      "layers": [
+        {
+          "source": "FoleySet/audio/02230.wav",
+          "start": 0.102,
+          "end": 0.569,
+          "pitch": -2,
+          "highpass": 53,
+          "lowpass": 5300
+        },
+        {
+          "source": "FoleySet/audio/00977.wav",
+          "start": 0.58,
+          "end": 0.99,
+          "pitch": -3,
+          "level_db": -4,
+          "at": 0.001,
+          "highpass": 150,
+          "lowpass": 4150
+        },
+        {
+          "source": "546622.ogg",
+          "start": 0.003,
+          "end": 1.18,
+          "pitch": 3,
+          "level_db": -7,
+          "at": 0.006,
+          "highpass": 30,
+          "lowpass": 900,
+          "attack": 0.015,
+          "release": 0.33,
+          "decay": 0.39
+        }
+      ],
+      "sha256": "374978565e6ee803de95d4ef24370c7cb5d717662ce57222f44bcae499a81645"
+    },
+    "sub-a": {
+      "label": "Compact low end",
+      "frames": 58560,
+      "peak_db": -9.6,
+      "layers": [
+        {
+          "source": "546622.ogg",
+          "start": 0.002,
+          "end": 1.429,
+          "pitch": 2.1,
+          "highpass": 26,
+          "lowpass": 1400,
+          "release": 0.34
+        },
+        {
+          "source": "FoleySet/audio/04593.wav",
+          "start": 1.69,
+          "end": 2.12,
+          "pitch": -6,
+          "level_db": -2,
+          "highpass": 55,
+          "lowpass": 720,
+          "decay": 0.145
+        }
+      ],
+      "sha256": "d6ef2c415ef7b0a34e45cb2c6d6f58600cc76124f978527f1f61e33153e0323d"
+    },
+    "sub-b": {
+      "label": "Low tail",
+      "frames": 83040,
+      "peak_db": -10.5,
+      "layers": [
+        {
+          "source": "500659.ogg",
+          "start": 0,
+          "end": 2.46,
+          "pitch": 4,
+          "highpass": 26,
+          "lowpass": 680,
+          "attack": 0.009,
+          "release": 0.43,
+          "decay": 0.762
+        },
+        {
+          "source": "FoleySet/audio/02230.wav",
+          "start": 1.434,
+          "end": 1.928,
+          "pitch": -8,
+          "highpass": 38,
+          "lowpass": 1280
+        }
+      ],
+      "fade_out": 0.28,
+      "sha256": "7852bb1f9c0932f3c5e5795b56825f161d34055f8015e3d29bc4adc518f440f9"
+    },
+    "stamp-a": {
+      "label": "Paper stack",
+      "frames": 15696,
+      "peak_db": -8.8,
+      "layers": [
+        {
+          "source": "FoleySet/audio/02590.wav",
+          "start": 0.104,
+          "end": 0.41,
+          "pitch": -4.3,
+          "highpass": 85,
+          "lowpass": 6400
+        },
+        {
+          "source": "FoleySet/audio/01471.wav",
+          "start": 0.29,
+          "end": 0.538,
+          "pitch": 0.2,
+          "level_db": -4,
+          "at": 0.006,
+          "highpass": 105,
+          "lowpass": 4800
+        },
+        {
+          "source": "k11.ogg",
+          "start": 0.15,
+          "end": 0.297,
+          "pitch": -4,
+          "level_db": -7,
+          "at": 0.021,
+          "highpass": 420,
+          "lowpass": 8000
+        }
+      ],
+      "sha256": "e7939b5aca4a1f8c1d6e52aecb2cba0e0e7555214d4a9f4c2cc415b471807829"
+    },
+    "stamp-b": {
+      "label": "Book spine",
+      "frames": 14496,
+      "peak_db": -8.3,
+      "layers": [
+        {
+          "source": "k1145.ogg",
+          "start": 0.045,
+          "end": 0.27,
+          "pitch": -2,
+          "highpass": 67,
+          "lowpass": 7400
+        },
+        {
+          "source": "FoleySet/audio/01461.wav",
+          "start": 0.106,
+          "end": 0.41,
+          "pitch": 0.8,
+          "level_db": -1,
+          "highpass": 55,
+          "lowpass": 2100
+        },
+        {
+          "source": "k23.ogg",
+          "start": 0.046,
+          "end": 0.151,
+          "pitch": -8,
+          "level_db": -10,
+          "at": 0.047,
+          "lowpass": 6300
+        }
+      ],
+      "sha256": "507da858c5b77ad2f18d94c3a012ce5da224974a17fd5be16310800758d30338"
+    },
+    "glass-a": {
+      "label": "Rim strike",
+      "frames": 41184,
+      "peak_db": -14.4,
+      "layers": [
+        {
+          "source": "FoleySet/audio/08137.wav",
+          "start": 0.103,
+          "end": 0.764,
+          "pitch": -5.7,
+          "highpass": 215,
+          "lowpass": 8600,
+          "release": 0.23
+        },
+        {
+          "source": "FoleySet/audio/01488.wav",
+          "start": 0.05,
+          "end": 0.282,
+          "pitch": -4.8,
+          "level_db": -7,
+          "highpass": 150,
+          "lowpass": 5200
+        }
+      ],
+      "sha256": "a03de0f3f3774c2d535a711b27b9f0acf7caff7c916df35394334755bfec83c0"
+    },
+    "glass-b": {
+      "label": "Wine glasses",
+      "frames": 34512,
+      "peak_db": -15.1,
+      "layers": [
+        {
+          "source": "FoleySet/audio/00805.wav",
+          "start": 0.102,
+          "end": 0.744,
+          "pitch": -3.9,
+          "highpass": 175,
+          "lowpass": 7850,
+          "release": 0.143
+        },
+        {
+          "source": "FoleySet/audio/03514.wav",
+          "start": 0.101,
+          "end": 0.206,
+          "pitch": 0.3,
+          "level_db": -9,
+          "highpass": 100,
+          "lowpass": 1770
+        }
+      ],
+      "sha256": "cee110b33fd859e8462840de5e8fb7aaade13b70c8a02827c31b3aacc6abc3c3"
+    },
+    "wood-a": {
+      "label": "Knuckle",
+      "frames": 13536,
+      "peak_db": -11.1,
+      "layers": [
+        {
+          "source": "FoleySet/audio/00637.wav",
+          "start": 0.582,
+          "end": 0.912,
+          "pitch": 3.8,
+          "highpass": 94,
+          "lowpass": 6800,
+          "release": 0.084
+        },
+        {
+          "source": "FoleySet/audio/00618.wav",
+          "start": 0.098,
+          "end": 0.235,
+          "pitch": 2,
+          "level_db": -5,
+          "at": 0.001,
+          "highpass": 153,
+          "lowpass": 4500
+        }
+      ],
+      "sha256": "a89b82b9583e9db4b95a61aa83f6a6120cfcec8f0cd10a9e65605db8c0ab84f2"
+    },
+    "wood-b": {
+      "label": "Wooden stop",
+      "frames": 14256,
+      "peak_db": -9.7,
+      "layers": [
+        {
+          "source": "FoleySet/audio/01510.wav",
+          "start": 0.495,
+          "end": 0.868,
+          "pitch": 2,
+          "highpass": 71,
+          "lowpass": 6600,
+          "release": 0.065
+        },
+        {
+          "source": "FoleySet/audio/02590.wav",
+          "start": 0.104,
+          "end": 0.321,
+          "pitch": -0.2,
+          "level_db": -4,
+          "highpass": 170,
+          "lowpass": 3400
+        }
+      ],
+      "sha256": "0f804ea27d0664c7eb0b69fa77e14966dae9c69fe238a433bd995a84001422ad"
+    },
+    "metal-a": {
+      "label": "Steel tongue",
+      "frames": 26496,
+      "peak_db": -11,
+      "layers": [
+        {
+          "source": "FoleySet/audio/00435.wav",
+          "start": 0.677,
+          "end": 1.059,
+          "pitch": -6,
+          "highpass": 100,
+          "lowpass": 9500,
+          "release": 0.156
+        },
+        {
+          "source": "FoleySet/audio/00977.wav",
+          "start": 0.58,
+          "end": 1.034,
+          "pitch": -2,
+          "level_db": -2,
+          "at": 0.004,
+          "highpass": 105,
+          "lowpass": 5700
+        }
+      ],
+      "sha256": "81232af37e1346a77d109d46be451536c660b2faf89ac4ce3b34577aaa59ec64"
+    },
+    "metal-b": {
+      "label": "Bright catch",
+      "frames": 23520,
+      "peak_db": -10.1,
+      "layers": [
+        {
+          "source": "k1185.ogg",
+          "start": 0.038,
+          "end": 0.251,
+          "pitch": -3,
+          "highpass": 110,
+          "lowpass": 10700
+        },
+        {
+          "source": "FoleySet/audio/01689.wav",
+          "start": 1.716,
+          "end": 2.373,
+          "pitch": 1,
+          "level_db": -7,
+          "highpass": 190,
+          "lowpass": 6930,
+          "release": 0.18,
+          "decay": 0.172
+        }
+      ],
+      "sha256": "7cd1b72ab4f4ba92ed65b5fef07beb548bad51a9ae1e2493d4eee0fc2c2966c2"
+    },
+    "rubber-a": {
+      "label": "Damped bounce",
+      "frames": 16416,
+      "peak_db": -10.3,
+      "layers": [
+        {
+          "source": "FoleySet/audio/04593.wav",
+          "start": 0.108,
+          "end": 0.458,
+          "pitch": 3.9,
+          "highpass": 62,
+          "lowpass": 1650
+        },
+        {
+          "source": "k50.ogg",
+          "start": 0.154,
+          "end": 0.44,
+          "pitch": -5.8,
+          "level_db": -2,
+          "highpass": 95,
+          "lowpass": 2500,
+          "width": 0.57
+        }
+      ],
+      "sha256": "d6c56d65283cefa19a622bfd2bca89fa72dab25a90130bcbd02256fce2de26d1"
+    },
+    "rubber-b": {
+      "label": "Lighter stop",
+      "frames": 13872,
+      "peak_db": -10.5,
+      "layers": [
+        {
+          "source": "FoleySet/audio/03514.wav",
+          "start": 0.101,
+          "end": 0.282,
+          "pitch": -0.67,
+          "highpass": 70,
+          "lowpass": 1720
+        },
+        {
+          "source": "k47.ogg",
+          "start": 0.03,
+          "end": 0.185,
+          "pitch": -4.2,
+          "level_db": -3,
+          "at": 0.003,
+          "highpass": 78,
+          "lowpass": 2350
+        },
+        {
+          "source": "FoleySet/audio/00618.wav",
+          "start": 0.099,
+          "end": 0.296,
+          "pitch": 2,
+          "level_db": -9,
+          "at": 0.006,
+          "highpass": 225,
+          "lowpass": 3200
+        }
+      ],
+      "sha256": "a0810392638f48c7d39b1914266d06e7027a1ea6d9bd2857ab38b280bb16bf8f"
+    },
+    "ceramic-a": {
+      "label": "Saucer",
+      "frames": 21264,
+      "peak_db": -11.6,
+      "layers": [
+        {
+          "source": "FoleySet/audio/01488.wav",
+          "start": 0.05,
+          "end": 0.325,
+          "pitch": -6.8,
+          "highpass": 127,
+          "lowpass": 6400
+        },
+        {
+          "source": "FoleySet/audio/00618.wav",
+          "start": 0.098,
+          "end": 0.347,
+          "pitch": -2,
+          "level_db": -2,
+          "at": 0.003,
+          "lowpass": 4800
+        },
+        {
+          "source": "FoleySet/audio/05934.wav",
+          "start": 2.046,
+          "end": 2.142,
+          "pitch": -6,
+          "level_db": -16,
+          "at": 0.011,
+          "highpass": 385,
+          "lowpass": 7400,
+          "release": 0.065
+        }
+      ],
+      "sha256": "306b927ec5ff0c1663036b5130db6cb53fc3c1e687c540f5873bc437eb334344"
+    },
+    "ceramic-b": {
+      "label": "Porcelain edge",
+      "frames": 23760,
+      "peak_db": -11.5,
+      "layers": [
+        {
+          "source": "FoleySet/audio/05934.wav",
+          "start": 2.046,
+          "end": 2.158,
+          "pitch": -8,
+          "highpass": 170,
+          "lowpass": 6200,
+          "release": 0.05
+        },
+        {
+          "source": "FoleySet/audio/03514.wav",
+          "start": 0.297,
+          "end": 0.484,
+          "pitch": -2,
+          "level_db": -3,
+          "at": 0.008,
+          "highpass": 75,
+          "lowpass": 2000
+        },
+        {
+          "source": "FoleySet/audio/08521.wav",
+          "start": 0.202,
+          "end": 0.567,
+          "pitch": -7,
+          "level_db": -11,
+          "at": 0.01,
+          "highpass": 320,
+          "lowpass": 5200,
+          "release": 0.149
+        }
+      ],
+      "sha256": "3f9f7d9f6a7d92b9bf93f4c44de7b037e6274ebc5745f8291c0720b074708dd4"
+    },
+    "paper-a": {
+      "label": "Page curl",
+      "frames": 36480,
+      "peak_db": -13.7,
+      "layers": [
+        {
+          "source": "FoleySet/audio/01614.wav",
+          "start": 0.072,
+          "end": 0.901,
+          "pitch": 2,
+          "highpass": 134,
+          "lowpass": 11400,
+          "attack": 0.023,
+          "release": 0.171
+        }
+      ],
+      "sha256": "404fd7bb758cc5cbdede92309d320bc7797e730cd7a23abf6797999e95bd5984"
+    },
+    "paper-b": {
+      "label": "Quick flip",
+      "frames": 29760,
+      "peak_db": -11,
+      "layers": [
+        {
+          "source": "FoleySet/audio/01978.wav",
+          "start": 0.079,
+          "end": 0.717,
+          "pitch": 0.6,
+          "highpass": 96,
+          "lowpass": 12600,
+          "attack": 0.022,
+          "release": 0.074
+        }
+      ],
+      "sha256": "15223447308eb2006ea706ab9433dfbfbfc5219a4c4b43e9e62234ae270cb5c3"
+    },
+    "fabric-a": {
+      "label": "Cotton brush",
+      "frames": 33120,
+      "peak_db": -15.1,
+      "layers": [
+        {
+          "source": "FoleySet/audio/06096.wav",
+          "start": 0.082,
+          "end": 0.835,
+          "pitch": 1,
+          "highpass": 88,
+          "lowpass": 11100,
+          "attack": 0.033,
+          "release": 0.086
+        }
+      ],
+      "sha256": "461273b76ba8d092ef75f83d1665ea72fee60041129f208bfffb12d43e51008e"
+    },
+    "fabric-b": {
+      "label": "Jacket pass",
+      "frames": 26112,
+      "peak_db": -12.3,
+      "layers": [
+        {
+          "source": "FoleySet/audio/00597.wav",
+          "start": 0.06,
+          "end": 0.722,
+          "pitch": 3.1,
+          "highpass": 76,
+          "lowpass": 8450,
+          "attack": 0.039,
+          "release": 0.057
+        }
+      ],
+      "sha256": "d489d364073540893240800cf451d9a23e4de979ad9d5f02ab74bb4f12abb74a"
+    },
+    "room-a": {
+      "label": "Apartment",
+      "frames": 226560,
+      "peak_db": -25,
+      "layers": [
+        {
+          "source": "329568.ogg",
+          "start": 2.35,
+          "end": 7.07,
+          "highpass": 62,
+          "lowpass": 12800,
+          "attack": 0.119,
+          "release": 0.212
+        }
+      ],
+      "sha256": "8f79faead0709afa7653a4a9b79edc5f99f81bfe194ac8d2008a5e1e404150f0"
+    },
+    "room-b": {
+      "label": "Large empty room",
+      "frames": 228960,
+      "peak_db": -24,
+      "layers": [
+        {
+          "source": "451616.ogg",
+          "start": 4.52,
+          "end": 9.29,
+          "highpass": 52,
+          "lowpass": 10500,
+          "attack": 0.127,
+          "release": 0.24
+        }
+      ],
+      "sha256": "ddf2507c64a67f8c843f9694a6dfee000f2498e7a697f249658dd140c7502f06"
+    },
+    "distant-a": {
+      "label": "Outside the window",
+      "frames": 224640,
+      "peak_db": -21,
+      "layers": [
+        {
+          "source": "460114.ogg",
+          "start": 6.43,
+          "end": 11.11,
+          "highpass": 84,
+          "lowpass": 4370,
+          "attack": 0.291,
+          "release": 0.404,
+          "width": 0.72
+        },
+        {
+          "source": "451616.ogg",
+          "start": 11,
+          "end": 15.68,
+          "level_db": -8,
+          "highpass": 55,
+          "lowpass": 680,
+          "attack": 0.23,
+          "release": 0.36
+        }
+      ],
+      "sha256": "0e0196f24b73050109f905153c080e2babab41503a7d55c1a8b2708e5bcaafc8"
+    },
+    "distant-b": {
+      "label": "Overhead",
+      "frames": 225600,
+      "peak_db": -19.5,
+      "layers": [
+        {
+          "source": "407423.ogg",
+          "start": 51.679,
+          "end": 56.379,
+          "highpass": 45,
+          "lowpass": 3120,
+          "attack": 0.323,
+          "release": 0.42
+        },
+        {
+          "source": "573204.ogg",
+          "start": 17.1,
+          "end": 21.8,
+          "pitch": -1,
+          "level_db": -11,
+          "highpass": 160,
+          "lowpass": 2500,
+          "attack": 0.413,
+          "release": 0.5
+        }
+      ],
+      "sha256": "2d82c8791e7ccd4eb6aa6b2ace45cc052038117e1afbc19e087ea55f9753bc70"
+    },
+    "rain-a": {
+      "label": "Sheltered drops",
+      "frames": 217920,
+      "peak_db": -14.5,
+      "layers": [
+        {
+          "source": "556403.ogg",
+          "start": 12.58,
+          "end": 17.12,
+          "highpass": 70,
+          "lowpass": 14600,
+          "attack": 0.149,
+          "release": 0.236
+        }
+      ],
+      "sha256": "c988ce550b4048896af4335ac0aabb178f80254ffc3005ab082f5aa490c1a7de"
+    },
+    "rain-b": {
+      "label": "City at night",
+      "frames": 230400,
+      "peak_db": -18.9,
+      "layers": [
+        {
+          "source": "573204.ogg",
+          "start": 16.076,
+          "end": 20.876,
+          "highpass": 63,
+          "lowpass": 13400,
+          "attack": 0.157,
+          "release": 0.254
+        }
+      ],
+      "sha256": "e0d1c8b47e1eb9fcca2735886c9da33ccc0be12d62d6c7bd0272f4da003ae4a3"
+    },
+    "wind-a": {
+      "label": "Wheat field",
+      "frames": 214080,
+      "peak_db": -18.8,
+      "layers": [
+        {
+          "source": "447810.ogg",
+          "start": 14.61,
+          "end": 19.07,
+          "highpass": 73,
+          "lowpass": 12200,
+          "attack": 0.315,
+          "release": 0.367
+        }
+      ],
+      "sha256": "331ce089992309eca439cddf2cbfb315dba9391cd88ef8b35b26463fc4b70162"
+    },
+    "wind-b": {
+      "label": "Open air",
+      "frames": 218400,
+      "peak_db": -18,
+      "layers": [
+        {
+          "source": "697217.ogg",
+          "start": 3.456,
+          "end": 8.006,
+          "highpass": 68,
+          "lowpass": 11700,
+          "attack": 0.33,
+          "release": 0.392
+        }
+      ],
+      "sha256": "4284c16a5aa8e7d80ada38293b15667a103e4ccebc58f4163e812b88bc1ec4a8"
+    },
+    "tide-a": {
+      "label": "Shore break",
+      "frames": 258240,
+      "peak_db": -15.8,
+      "layers": [
+        {
+          "source": "193786.ogg",
+          "start": 13.635,
+          "end": 19.015,
+          "highpass": 61,
+          "lowpass": 16000,
+          "attack": 0.32,
+          "release": 0.547
+        }
+      ],
+      "sha256": "6ed5cb2da1b9a407a0e92476ea4783f3974e841549b85cd86cdb3ec659733416"
+    },
+    "tide-b": {
+      "label": "At the waterline",
+      "frames": 222960,
+      "peak_db": -16.2,
+      "layers": [
+        {
+          "source": "518669.ogg",
+          "start": 2.175,
+          "end": 6.82,
+          "highpass": 71,
+          "lowpass": 15900,
+          "attack": 0.347,
+          "release": 0.485
+        }
+      ],
+      "sha256": "e8a15dd0426f5d9fbb74ec23440511d995fb0674eae237733e1f40aabb44050d"
+    },
+    "drop-a": {
+      "label": "Faucet",
+      "frames": 16320,
+      "peak_db": -10,
+      "layers": [
+        {
+          "source": "FoleySet/audio/01171.wav",
+          "start": 0.256,
+          "end": 0.531,
+          "pitch": -1.7,
+          "highpass": 220,
+          "lowpass": 9500,
+          "release": 0.12
+        }
+      ],
+      "sha256": "bb5f08897143f8dfab339578e8bfcf117868b760f2d4b9fbe725e3e29a092631"
+    },
+    "drop-b": {
+      "label": "Into a glass",
+      "frames": 22080,
+      "peak_db": -14.5,
+      "layers": [
+        {
+          "source": "FoleySet/audio/00379.wav",
+          "start": 0.097,
+          "end": 0.52,
+          "pitch": -1,
+          "highpass": 210,
+          "lowpass": 12400,
+          "release": 0.082
+        }
+      ],
+      "sha256": "09b767f4db5bd19167b156df0c0d1978e5bb969374d947fafddbbfd96b5e535c"
+    },
+    "breath-a": {
+      "label": "Soft inhale",
+      "frames": 58560,
+      "peak_db": -17.4,
+      "layers": [
+        {
+          "source": "FoleySet/audio/09773.wav",
+          "start": 0.099,
+          "end": 1.336,
+          "highpass": 170,
+          "lowpass": 10500,
+          "attack": 0.089,
+          "release": 0.179
+        }
+      ],
+      "sha256": "be93cba191d99a8ec8011c48e2d273b672ac8f86bac81a8a00ce45895805b72b"
+    },
+    "breath-b": {
+      "label": "Quick breath",
+      "frames": 32112,
+      "peak_db": -16.2,
+      "layers": [
+        {
+          "source": "FoleySet/audio/00096.wav",
+          "start": 0.042,
+          "end": 0.668,
+          "pitch": -1.6,
+          "highpass": 131,
+          "lowpass": 9300,
+          "attack": 0.082,
+          "release": 0.138
+        }
+      ],
+      "sha256": "27d664942a856eba46bee324accf9c919881241414c602190324f95ea04ecd74"
+    },
+    "scatter-a": {
+      "label": "Loose pieces",
+      "frames": 34464,
+      "peak_db": -9.6,
+      "layers": [
+        {
+          "source": "k47.ogg",
+          "start": 0.031,
+          "end": 0.574,
+          "pitch": -2,
+          "highpass": 140,
+          "lowpass": 6100,
+          "pan": -0.16
+        },
+        {
+          "source": "FoleySet/audio/00336.wav",
+          "start": 0.928,
+          "end": 1.43,
+          "pitch": -0.6,
+          "level_db": -4,
+          "at": 0.137,
+          "highpass": 220,
+          "lowpass": 5500,
+          "pan": 0.24
+        },
+        {
+          "source": "k50.ogg",
+          "start": 0.154,
+          "end": 0.438,
+          "pitch": 3.8,
+          "level_db": -7,
+          "at": 0.371,
+          "highpass": 140,
+          "lowpass": 5200,
+          "pan": 0.39
+        }
+      ],
+      "sha256": "9e635e8eec523322b563f642d84286ecfc3d57d2a1b5632033d5910ff508c35b"
+    },
+    "scatter-b": {
+      "label": "Coin spin",
+      "frames": 50784,
+      "peak_db": -14.3,
+      "layers": [
+        {
+          "source": "FoleySet/audio/00467.wav",
+          "start": 0.099,
+          "end": 1.369,
+          "pitch": 2.1,
+          "highpass": 140,
+          "lowpass": 7300,
+          "release": 0.171
+        }
+      ],
+      "sha256": "73d25eeca15bad28ff6601fe202137bf120e8a9eff8e7a5ee09cbe472188aa52"
+    },
+    "grain-a": {
+      "label": "Fine particles",
+      "frames": 49344,
+      "peak_db": -14.1,
+      "layers": [
+        {
+          "source": "FoleySet/audio/00345.wav",
+          "start": 0.089,
+          "end": 1.04,
+          "pitch": -0.7,
+          "highpass": 670,
+          "lowpass": 7350,
+          "attack": 0.034,
+          "pan": 0.17
+        },
+        {
+          "source": "FoleySet/audio/00345.wav",
+          "start": 0.124,
+          "end": 1.03,
+          "pitch": 1,
+          "level_db": -7,
+          "at": 0.078,
+          "highpass": 320,
+          "lowpass": 6500,
+          "attack": 0.078,
+          "reverse": true,
+          "pan": -0.29
+        },
+        {
+          "source": "347698.ogg",
+          "start": 0.374,
+          "end": 1.448,
+          "pitch": 3,
+          "level_db": -4,
+          "at": 0.035,
+          "highpass": 190,
+          "lowpass": 3260,
+          "attack": 0.11,
+          "release": 0.16
+        }
+      ],
+      "sha256": "5f0b6f3c740dd92cb9d54a1f99f36e2aa5443c57d4fe6c67389103278bbdc82d"
+    },
+    "grain-b": {
+      "label": "Ice clusters",
+      "frames": 44304,
+      "peak_db": -11.5,
+      "layers": [
+        {
+          "source": "FoleySet/audio/00501.wav",
+          "start": 0.089,
+          "end": 1.18,
+          "pitch": 3.1,
+          "highpass": 200,
+          "lowpass": 6700,
+          "attack": 0.022,
+          "release": 0.145
+        },
+        {
+          "source": "FoleySet/audio/00336.wav",
+          "start": 2.28,
+          "end": 2.843,
+          "pitch": 4.2,
+          "level_db": -4,
+          "at": 0.103,
+          "highpass": 370,
+          "lowpass": 8400,
+          "pan": -0.26
+        }
+      ],
+      "sha256": "f46c7d696c22221b74a33fdf734108d6a2d72d1e4fe1d47a8c16b221a2b4a60f"
+    },
+    "glitch-a": {
+      "label": "Signal hiccup",
+      "frames": 10416,
+      "peak_db": -9.6,
+      "layers": [
+        {
+          "source": "347698.ogg",
+          "start": 0.401,
+          "end": 0.639,
+          "pitch": 2,
+          "highpass": 145,
+          "lowpass": 5500,
+          "release": 0.028
+        },
+        {
+          "source": "349900.ogg",
+          "start": 2.146,
+          "end": 2.267,
+          "pitch": 0.2,
+          "level_db": -4,
+          "at": 0.055,
+          "highpass": 271,
+          "lowpass": 5400,
+          "release": 0.025
+        }
+      ],
+      "sha256": "864558ba284d53f2e89d58444168f81f313144e55ccb8f07345dccd94da40989"
+    },
+    "glitch-b": {
+      "label": "Digital tear",
+      "frames": 12720,
+      "peak_db": -11.8,
+      "layers": [
+        {
+          "source": "348585.ogg",
+          "start": 0.137,
+          "end": 0.387,
+          "pitch": -1.6,
+          "highpass": 125,
+          "lowpass": 6920,
+          "attack": 0.003,
+          "release": 0.029
+        },
+        {
+          "source": "347698.ogg",
+          "start": 0.004,
+          "end": 0.292,
+          "pitch": 1.3,
+          "level_db": -1,
+          "highpass": 90,
+          "lowpass": 2700,
+          "release": 0.056
+        }
+      ],
+      "sha256": "0e6dd5a9b23f3d718587eab2a8423df40c3d0dfcd9b7434ba0bb637e3e84a879"
+    },
+    "stream-a": {
+      "label": "Short packets",
+      "frames": 42720,
+      "peak_db": -14,
+      "layers": [
+        {
+          "source": "521050.ogg",
+          "start": 2.473,
+          "end": 3.615,
+          "pitch": 4.5,
+          "highpass": 175,
+          "lowpass": 4700,
+          "attack": 0.054,
+          "release": 0.109
+        },
+        {
+          "source": "347698.ogg",
+          "start": 0.48,
+          "end": 1.58,
+          "pitch": 4,
+          "level_db": -7,
+          "at": 0.004,
+          "highpass": 200,
+          "lowpass": 4800,
+          "attack": 0.08,
+          "release": 0.14
+        }
+      ],
+      "sha256": "2a7d34750fd21689938715a770791e1652de4fb98f12460e6f0af2db216b8e4e"
+    },
+    "stream-b": {
+      "label": "Interrupted flow",
+      "frames": 54096,
+      "peak_db": -11.4,
+      "layers": [
+        {
+          "source": "349900.ogg",
+          "start": 1.83,
+          "end": 2.96,
+          "highpass": 130,
+          "lowpass": 4600,
+          "attack": 0.057,
+          "release": 0.06
+        },
+        {
+          "source": "347698.ogg",
+          "start": 0.39,
+          "end": 1.679,
+          "pitch": 2,
+          "level_db": -1,
+          "at": 0.008,
+          "highpass": 117,
+          "lowpass": 3100,
+          "attack": 0.054,
+          "release": 0.163
+        }
+      ],
+      "sha256": "6ca16275d96897853b9b97bef042389d08adff9cbb698631f072430ff9464bbc"
+    },
+    "scan-a": {
+      "label": "Pulse trace",
+      "frames": 36096,
+      "peak_db": -14.2,
+      "layers": [
+        {
+          "source": "521050.ogg",
+          "start": 1.816,
+          "end": 2.65,
+          "pitch": 2.4,
+          "highpass": 120,
+          "lowpass": 3600,
+          "attack": 0.013,
+          "release": 0.076
+        },
+        {
+          "source": "521047.ogg",
+          "start": 1.89,
+          "end": 2.989,
+          "pitch": 8,
+          "level_db": -8,
+          "highpass": 775,
+          "lowpass": 4350,
+          "attack": 0.176,
+          "release": 0.154,
+          "width": 0.8
+        }
+      ],
+      "sha256": "4564cfc9b8659a05a59e1061b347d6549d675b0cfbf8d38cee57969115277a7d"
+    },
+    "scan-b": {
+      "label": "Return sweep",
+      "frames": 35280,
+      "peak_db": -14.3,
+      "layers": [
+        {
+          "source": "521050.ogg",
+          "start": 1.042,
+          "end": 1.782,
+          "pitch": 0.55,
+          "highpass": 220,
+          "lowpass": 4800,
+          "attack": 0.042,
+          "release": 0.152,
+          "reverse": true
+        },
+        {
+          "source": "347698.ogg",
+          "start": 0.448,
+          "end": 1.436,
+          "pitch": 5.5,
+          "level_db": -8,
+          "highpass": 230,
+          "lowpass": 6250,
+          "attack": 0.071,
+          "release": 0.169
+        }
+      ],
+      "sha256": "d3e630ad1e220c0783a719aede841b1d2785c3bd3386272bf8f06327bf86fe91"
+    },
+    "stretch-a": {
+      "label": "Friction pull",
+      "frames": 30192,
+      "peak_db": -12.4,
+      "layers": [
+        {
+          "source": "FoleySet/audio/04126.wav",
+          "start": 0.06,
+          "end": 0.426,
+          "pitch": -5,
+          "level_db": -3,
+          "at": 0.107,
+          "highpass": 110,
+          "lowpass": 6150,
+          "attack": 0.041,
+          "release": 0.103
+        },
+        {
+          "source": "521050.ogg",
+          "start": 0.964,
+          "end": 1.821,
+          "pitch": 6,
+          "highpass": 127,
+          "lowpass": 2050,
+          "attack": 0.191,
+          "release": 0.086
+        },
+        {
+          "source": "FoleySet/audio/03514.wav",
+          "start": 0.297,
+          "end": 0.483,
+          "pitch": 1.4,
+          "level_db": -5,
+          "at": 0.403,
+          "lowpass": 2700
+        }
+      ],
+      "sha256": "b79291e0898b968175ed2f836fd5ea94f1518ba7c8a5f690cd4485d29fe4ef4c"
+    },
+    "stretch-b": {
+      "label": "Recoil",
+      "frames": 37248,
+      "peak_db": -14.1,
+      "layers": [
+        {
+          "source": "522095.ogg",
+          "start": 0.123,
+          "end": 1.24,
+          "pitch": 5.8,
+          "highpass": 78,
+          "lowpass": 6100,
+          "attack": 0.046,
+          "release": 0.14,
+          "width": 0.63
+        }
+      ],
+      "sha256": "4377fe3a1da8ace34c7e60370d842bc339bc1194695eb4a01b5cd78e305d4714"
+    },
+    "dissolve-a": {
+      "label": "Soft focus",
+      "frames": 74880,
+      "peak_db": -15.6,
+      "layers": [
+        {
+          "source": "521047.ogg",
+          "start": 1.574,
+          "end": 3.717,
+          "pitch": 8.4,
+          "highpass": 236,
+          "lowpass": 7900,
+          "attack": 0.364,
+          "release": 0.517,
+          "width": 0.89
+        },
+        {
+          "source": "556153.ogg",
+          "start": 5.73,
+          "end": 6.873,
+          "pitch": -3,
+          "level_db": -9,
+          "at": 0.08,
+          "highpass": 675,
+          "lowpass": 4900,
+          "attack": 0.11,
+          "release": 0.76
+        }
+      ],
+      "sha256": "2bba2bf4de2adbac3b80ebdb0b168c63e43d367d8920dec0948d72fbb4ce1f6e"
+    },
+    "dissolve-b": {
+      "label": "Crystal tail",
+      "frames": 74544,
+      "peak_db": -16.7,
+      "layers": [
+        {
+          "source": "773403.ogg",
+          "start": 1.113,
+          "end": 2.919,
+          "pitch": 2.2,
+          "level_db": -4,
+          "highpass": 415,
+          "lowpass": 9500,
+          "attack": 0.174,
+          "release": 0.64
+        },
+        {
+          "source": "521044.ogg",
+          "start": 2.193,
+          "end": 4.161,
+          "pitch": 5,
+          "highpass": 118,
+          "lowpass": 5210,
+          "attack": 0.317,
+          "release": 0.62
+        }
+      ],
+      "sha256": "9c8fed2e19f32a58ed6cc65e20f5f72a0df236c79780c713198efffb1e7250e8"
+    },
+    "riser-a": {
+      "label": "Air lift",
+      "frames": 81216,
+      "peak_db": -13.9,
+      "layers": [
+        {
+          "source": "561207.ogg",
+          "start": 0.268,
+          "end": 2,
+          "pitch": 0.4,
+          "highpass": 86,
+          "lowpass": 6300,
+          "attack": 0.176,
+          "release": 0.052,
+          "width": 0.81
+        },
+        {
+          "source": "521047.ogg",
+          "start": 1.15,
+          "end": 2.79,
+          "pitch": -0.56,
+          "level_db": -8,
+          "highpass": 255,
+          "lowpass": 7650,
+          "attack": 0.35,
+          "release": 0.048
+        }
+      ],
+      "fade_out": 0.035,
+      "sha256": "14024ebe60e9fe2b2d04a1ac97732013edd06802cdb03538692ceaab8a123e08"
+    },
+    "riser-b": {
+      "label": "Chord lift",
+      "frames": 99840,
+      "peak_db": -16.2,
+      "layers": [
+        {
+          "source": "609765.ogg",
+          "start": 0.173,
+          "end": 3.374,
+          "pitch": 7.3,
+          "highpass": 67,
+          "lowpass": 4550,
+          "attack": 0.22,
+          "release": 0.068
+        },
+        {
+          "source": "521044.ogg",
+          "start": 0.488,
+          "end": 3.125,
+          "pitch": 4.2,
+          "level_db": -7,
+          "highpass": 330,
+          "lowpass": 6900,
+          "attack": 0.4,
+          "release": 0.078
+        }
+      ],
+      "sha256": "b79bb8be904ee532367ac8ec8d1bb6e3d097bd174d2c2d115f3f0e732e506dae"
+    },
+    "tension-a": {
+      "label": "Suspended air",
+      "frames": 156624,
+      "peak_db": -17.3,
+      "layers": [
+        {
+          "source": "108952.ogg",
+          "start": 1.136,
+          "end": 4.402,
+          "highpass": 125,
+          "lowpass": 4150,
+          "attack": 0.35,
+          "release": 0.68
+        },
+        {
+          "source": "407423.ogg",
+          "start": 55.35,
+          "end": 58.8,
+          "pitch": -1,
+          "level_db": -5,
+          "highpass": 48,
+          "lowpass": 770,
+          "attack": 0.45,
+          "release": 0.94
+        }
+      ],
+      "sha256": "458ff88e06fc6a1c0614d114a28b0b863e985330c5402f9cf46556e12156e64f"
+    },
+    "tension-b": {
+      "label": "Low chord",
+      "frames": 145152,
+      "peak_db": -18.5,
+      "layers": [
+        {
+          "source": "609765.ogg",
+          "start": 0.023,
+          "end": 2.614,
+          "pitch": -3.44,
+          "highpass": 72,
+          "lowpass": 1340,
+          "attack": 0.32,
+          "release": 0.64
+        },
+        {
+          "source": "697217.ogg",
+          "start": 3.1,
+          "end": 6.8,
+          "pitch": 2,
+          "level_db": -6,
+          "highpass": 124,
+          "lowpass": 5100,
+          "attack": 0.45,
+          "release": 0.66
+        }
+      ],
+      "sha256": "678e8c61edf014e47ee0be3e99837492d4848cbe13a26be6cf9a35fb2e0c31ec"
+    },
+    "bloom-a": {
+      "label": "Soft keys",
+      "frames": 103584,
+      "peak_db": -16.3,
+      "layers": [
+        {
+          "source": "223835.ogg",
+          "start": 0,
+          "end": 2.6,
+          "pitch": 1,
+          "highpass": 77,
+          "lowpass": 7200,
+          "attack": 0.013,
+          "release": 0.72
+        }
+      ],
+      "sha256": "817427973ced9c0089fd2079307694de5f3abfa7e04b9d0fbba72ac5714e0b42"
+    },
+    "bloom-b": {
+      "label": "Open voicing",
+      "frames": 113520,
+      "peak_db": -17,
+      "layers": [
+        {
+          "source": "449742.ogg",
+          "start": 0.067,
+          "end": 2.602,
+          "pitch": 1,
+          "highpass": 79,
+          "lowpass": 6700,
+          "attack": 0.139,
+          "release": 0.763
+        }
+      ],
+      "sha256": "fc805294b0567a4684b1153748481895b6bdb4d139f03c41abc3aaa1a7e6f728"
+    },
+    "resonance-a": {
+      "label": "Low glass",
+      "frames": 75936,
+      "peak_db": -13,
+      "layers": [
+        {
+          "source": "FoleySet/audio/08137.wav",
+          "start": 0.103,
+          "end": 0.993,
+          "pitch": -11.06,
+          "highpass": 105,
+          "lowpass": 3800,
+          "release": 0.28
+        },
+        {
+          "source": "FoleySet/audio/03514.wav",
+          "start": 0.101,
+          "end": 0.29,
+          "pitch": -2.5,
+          "level_db": -4,
+          "highpass": 91,
+          "lowpass": 2200
+        },
+        {
+          "source": "FoleySet/audio/04496.wav",
+          "start": 0.102,
+          "end": 0.83,
+          "pitch": -13.91,
+          "level_db": -14,
+          "at": 0.009,
+          "highpass": 215,
+          "lowpass": 3760,
+          "release": 0.291
+        }
+      ],
+      "sha256": "3c5c51d669aaa34e6a3e2fe6dd74d64dc37e02bb8e57dd9ff4938be02dcc22bd"
+    },
+    "resonance-b": {
+      "label": "Halo",
+      "frames": 86400,
+      "peak_db": -18.5,
+      "layers": [
+        {
+          "source": "108952.ogg",
+          "start": 0,
+          "end": 2.125,
+          "pitch": 2.5,
+          "highpass": 146,
+          "lowpass": 5500,
+          "attack": 0.019,
+          "release": 0.654
+        },
+        {
+          "source": "FoleySet/audio/08521.wav",
+          "start": 0.201,
+          "end": 0.79,
+          "pitch": -7.72,
+          "level_db": -10,
+          "highpass": 190,
+          "lowpass": 4400,
+          "attack": 0.009,
+          "release": 0.19
+        }
+      ],
+      "sha256": "635348680c5cb7e90115b02fc083560e5e34b08fdd96fe7da296c87e491e01b7"
+    },
+    "resolve-a": {
+      "label": "Warm fifth",
+      "frames": 68784,
+      "peak_db": -15.2,
+      "layers": [
+        {
+          "source": "FoleySet/audio/08137.wav",
+          "start": 0.102,
+          "end": 0.887,
+          "pitch": -10.48,
+          "level_db": -1,
+          "highpass": 210,
+          "lowpass": 4100,
+          "release": 0.175,
+          "decay": 0.27
+        },
+        {
+          "source": "FoleySet/audio/08137.wav",
+          "start": 0.103,
+          "end": 0.965,
+          "pitch": -3.46,
+          "level_db": -2,
+          "at": 0.192,
+          "highpass": 190,
+          "lowpass": 4400,
+          "release": 0.27,
+          "decay": 0.455
+        },
+        {
+          "source": "449742.ogg",
+          "start": 0.045,
+          "end": 1.579,
+          "pitch": 0.1,
+          "level_db": -6,
+          "at": 0.021,
+          "highpass": 174,
+          "lowpass": 1500,
+          "attack": 0.242,
+          "release": 0.684
+        }
+      ],
+      "sha256": "b418d8a1b14be4cfa801f67bf89bc8163549667775148fe583ade07279ebc121"
+    },
+    "resolve-b": {
+      "label": "Guitar answer",
+      "frames": 102816,
+      "peak_db": -17.2,
+      "layers": [
+        {
+          "source": "46992.ogg",
+          "start": 0,
+          "end": 2.44,
+          "pitch": 1.54,
+          "highpass": 130,
+          "lowpass": 5200,
+          "attack": 0.011,
+          "release": 0.695,
+          "width": 0.85
+        }
+      ],
+      "sha256": "35c4ebd36c6a28627b4e3c7f826e7771505a81f51323a37db15ef309723c83bb"
+    },
+    "signature-a": {
+      "label": "Glass triplet",
+      "frames": 63168,
+      "peak_db": -13.1,
+      "layers": [
+        {
+          "source": "FoleySet/audio/08137.wav",
+          "start": 0.102,
+          "end": 0.794,
+          "pitch": -10.48,
+          "highpass": 195,
+          "lowpass": 4190,
+          "release": 0.23,
+          "pan": -0.12,
+          "decay": 0.104
+        },
+        {
+          "source": "FoleySet/audio/08137.wav",
+          "start": 0.102,
+          "end": 0.794,
+          "pitch": -3.46,
+          "level_db": -2,
+          "at": 0.124,
+          "highpass": 195,
+          "lowpass": 4190,
+          "release": 0.23,
+          "pan": 0.12,
+          "decay": 0.133
+        },
+        {
+          "source": "FoleySet/audio/08137.wav",
+          "start": 0.102,
+          "end": 0.794,
+          "pitch": 1.54,
+          "level_db": -4,
+          "at": 0.329,
+          "highpass": 195,
+          "lowpass": 4190,
+          "release": 0.23,
+          "decay": 0.36
+        },
+        {
+          "source": "FoleySet/audio/03514.wav",
+          "start": 0.101,
+          "end": 0.281,
+          "pitch": -3,
+          "level_db": -5,
+          "highpass": 84,
+          "lowpass": 1800
+        }
+      ],
+      "sha256": "125a4803b7a86ee3deed5bb4b87c3ef0a52fca379fd17a4e4d641ea0b810c685"
+    },
+    "signature-b": {
+      "label": "Soft trill",
+      "frames": 77808,
+      "peak_db": -17.4,
+      "layers": [
+        {
+          "source": "753819.ogg",
+          "start": 0,
+          "end": 2.131,
+          "pitch": 1.71,
+          "highpass": 125,
+          "lowpass": 5600,
+          "attack": 0.005,
+          "release": 0.518
+        },
+        {
+          "source": "FoleySet/audio/03514.wav",
+          "start": 0.296,
+          "end": 0.483,
+          "pitch": -1,
+          "level_db": -7,
+          "at": 0.004,
+          "lowpass": 2400
+        }
+      ],
+      "sha256": "e8d402e96fc4b03005a73491d55cc7de6eaa3ac50a1d59c08c877aa5fe44701c"
+    },
+    "mouse-a": {
+      "label": "Close switch",
+      "frames": 12576,
+      "peak_db": -10,
+      "layers": [
+        {
+          "source": "FoleySet/audio/03608.wav",
+          "start": 0.096,
+          "end": 0.381,
+          "pitch": 0.73,
+          "highpass": 96,
+          "lowpass": 8110
+        }
+      ],
+      "sha256": "673d910957e3409e7ef7a1d9d7c434858ba859995ae7d5b1c0a936f7c09fb912"
+    },
+    "mouse-b": {
+      "label": "MX 620",
+      "frames": 14496,
+      "peak_db": -6.4,
+      "layers": [
+        {
+          "source": "FoleySet/audio/00551.wav",
+          "start": 0.134,
+          "end": 0.442,
+          "pitch": -2,
+          "highpass": 159,
+          "lowpass": 7430
+        }
+      ],
+      "sha256": "5b8fcd2954bb90a0974c00a0407701d766f4afa3729d00c846b14c47386bf9a4"
+    },
+    "cloth-a": {
+      "label": "Sleeve fold",
+      "frames": 17328,
+      "peak_db": -13.6,
+      "layers": [
+        {
+          "source": "FoleySet/audio/02261.wav",
+          "start": 0.065,
+          "end": 0.402,
+          "pitch": -1,
+          "highpass": 93,
+          "lowpass": 7400,
+          "attack": 0.016,
+          "release": 0.062
+        }
+      ],
+      "sha256": "9ce1258e4333575ce39107e81731af8ac7229ba00ba3cfa712c840045f3f7a7d"
+    },
+    "cloth-b": {
+      "label": "Fabric rub",
+      "frames": 30864,
+      "peak_db": -14.9,
+      "layers": [
+        {
+          "source": "FoleySet/audio/01407.wav",
+          "start": 0.062,
+          "end": 0.705,
+          "highpass": 127,
+          "lowpass": 9700,
+          "attack": 0.043,
+          "release": 0.091
+        }
+      ],
+      "sha256": "581b84681dc2335f6be2ec113f93cf7010ef6bd3a7403ce3d97c17e762530b51"
+    },
+    "twig-a": {
+      "label": "Dry branch",
+      "frames": 18720,
+      "peak_db": -9.6,
+      "layers": [
+        {
+          "source": "FoleySet/audio/03130.wav",
+          "start": 0.013,
+          "end": 0.387,
+          "pitch": -1.85,
+          "highpass": 121,
+          "lowpass": 8700,
+          "attack": 0.004
+        }
+      ],
+      "sha256": "8777e5d7539d9256666a3651ed9f54acb07af50e9966711ac9e6fbb46841908b"
+    },
+    "twig-b": {
+      "label": "Bent stick",
+      "frames": 29280,
+      "peak_db": -10.4,
+      "layers": [
+        {
+          "source": "FoleySet/audio/09665.wav",
+          "start": 0.21,
+          "end": 0.823,
+          "pitch": -1,
+          "highpass": 143,
+          "lowpass": 8300,
+          "attack": 0.017,
+          "release": 0.067
+        }
+      ],
+      "sha256": "67a6f62d437a53464600db2dd33b9ca145a89f16164c52321b666d09d31a195c"
+    },
+    "blade-a": {
+      "label": "Quick draw",
+      "frames": 20832,
+      "peak_db": -14.5,
+      "layers": [
+        {
+          "source": "FoleySet/audio/04271.wav",
+          "start": 0.153,
+          "end": 0.59,
+          "pitch": -2,
+          "highpass": 160,
+          "lowpass": 11800,
+          "attack": 0.013,
+          "release": 0.075
+        }
+      ],
+      "sha256": "fe1f94de27e499d2cbac5a4d8ef62534eb5e2533f0ea8da681f05b2d3b3519ab"
+    },
+    "blade-b": {
+      "label": "Metal scrape",
+      "frames": 44256,
+      "peak_db": -17,
+      "layers": [
+        {
+          "source": "FoleySet/audio/05729.wav",
+          "start": 0.035,
+          "end": 0.922,
+          "pitch": -1,
+          "highpass": 135,
+          "lowpass": 9100,
+          "attack": 0.02,
+          "release": 0.098
+        }
+      ],
+      "sha256": "dda905eecad14b27f96abfc4f286d9a7bb167fa706416867ef2fe7e28d804eb7"
+    },
+    "sand-a": {
+      "label": "Dry step",
+      "frames": 24528,
+      "peak_db": -13.6,
+      "layers": [
+        {
+          "source": "FoleySet/audio/01409.wav",
+          "start": 0.075,
+          "end": 0.557,
+          "pitch": -1.6,
+          "highpass": 95,
+          "lowpass": 8800,
+          "attack": 0.011,
+          "release": 0.084
+        }
+      ],
+      "sha256": "c5b5355223e9d1ef2f8661f5db52988f003ed38e5459e748790fb12e01365ffe"
+    },
+    "sand-b": {
+      "label": "Wet sand",
+      "frames": 23424,
+      "peak_db": -13.3,
+      "layers": [
+        {
+          "source": "FoleySet/audio/01304.wav",
+          "start": 0.183,
+          "end": 0.558,
+          "pitch": -4.72,
+          "highpass": 90,
+          "lowpass": 7290,
+          "attack": 0.012,
+          "release": 0.087
+        }
+      ],
+      "sha256": "54aa3ecc2434c58ebf20463ab70742d2be8c2dd4b480a12f1464e6d5cc44e583"
+    }
+  }
+}

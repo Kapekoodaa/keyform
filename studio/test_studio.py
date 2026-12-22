@@ -5,6 +5,7 @@ from PIL import Image
 from compose import plan, STYLES, RATIOS, MOVES
 from motion import Film, transition, camera, spring
 from score import synth
+from timing import bar_window, text_window
 
 ROOT = Path(__file__).parent
 
@@ -142,6 +143,55 @@ class Studio(unittest.TestCase):
             with wave.open(str(p)) as f:
                 self.assertEqual(f.getnframes(), 48000 * doc["seconds"])
                 self.assertEqual(f.getnchannels(), 2)
+
+    def test_sound_follows_repairs(self):
+        self.shot.update(seconds=0.1, cue="none")
+        chart = dict(
+            title="Count", data={"Left": 8, "Right": 14}, transition="push",
+            seconds=3, effects=[
+                dict(effect="whoosh", sync="transition_peak", at=-0.2),
+                dict(effect="wood", sync="text_end"),
+                dict(effect="select", sync="bar_end", index=1),
+            ],
+        )
+        self.doc["scenes"].append(chart)
+        doc = plan(self.doc, ROOT)
+        shot = doc["scenes"][1]
+        self.assertGreater(shot["start"], 0.1)
+        times = {c["effect"]: c["at"] - shot["start"] for c in doc["score"]["cues"]}
+        self.assertAlmostEqual(times["whoosh"], shot["delay"]/2 - 0.2)
+        self.assertAlmostEqual(times["wood"], sum(text_window(shot, 0)))
+        self.assertAlmostEqual(times["select"], sum(bar_window(1)))
+        chart["effects"][-1]["index"] = 2
+        with self.assertRaisesRegex(ValueError, "bar_end"):
+            plan(self.doc, ROOT)
+
+    def test_palette_silence_and_named_cues(self):
+        self.doc["scenes"].append(dict(self.shot, transition="sweep", title="Sunset"))
+        automatic = plan(dict(self.doc, palette="minimal"), ROOT)["score"]["cues"]
+        move = next(c for c in automatic if c["stem"] == "movement")
+        self.assertEqual(move["effect"], "whoosh")
+        self.assertLess(move["path"][0][1], move["path"][-1][1])
+        self.assertNotIn("score", plan(dict(self.doc, sound=False), ROOT))
+        for cue in ("none", "tap", "tide", "grain", "resonance"):
+            shot = dict(self.shot, cue=cue)
+            doc = plan(dict(self.doc, scenes=[shot]), ROOT)
+            self.assertEqual([c["effect"] for c in doc["score"]["cues"]], [] if cue == "none" else [cue])
+
+    def test_pan_follows_rendered_boundary(self):
+        blank = np.zeros((180, 320, 3), np.uint8)
+        for kind in ("sweep", "push"):
+            shot = dict(self.shot, transition=kind)
+            plan_ = plan(dict(self.doc, scenes=[self.shot, shot], palette="minimal"), ROOT)
+            cue = next(c for c in plan_["score"]["cues"] if "path" in c)
+            start = plan_["scenes"][1]["start"]
+            duration = plan_["scenes"][1]["delay"]
+            for t, pan, _, _ in cue["path"]:
+                p = (cue["at"] + t - start)/duration
+                if 0.3 < p < 0.7:
+                    image = transition(blank, 255-blank, p, kind)
+                    edge = np.argmax(abs(np.diff(image[90,:,0].astype(float))))/320
+                    self.assertAlmostEqual(pan, (edge-.5)*1.44, delta=.015)
 
 
 if __name__ == "__main__":

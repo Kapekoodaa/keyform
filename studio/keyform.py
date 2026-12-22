@@ -1,10 +1,10 @@
 """Build a contact sheet, preview or master from a local brief."""
 
-import argparse, json, subprocess
+import argparse, json, subprocess, sys
 from pathlib import Path
 from compose import plan
 from motion import Film
-from score import synth
+from score import synth, inspect_file
 from inspect_video import analyze, probe, sheet
 
 
@@ -30,7 +30,8 @@ def export(doc, base, out, master):
         "-",
     ]
     if doc["sound"]:
-        synth(doc, out / "score.wav")
+        report = synth(doc, out / "score.wav", base, handoff=True)
+        print("Sound review:", report["warnings"])
         cmd += ["-i", str(out / "score.wav"), "-c:a", "aac", "-b:a", "224k"]
     cmd += [
         "-vcodec",
@@ -64,6 +65,7 @@ def export(doc, base, out, master):
         )
         != (film.w, film.h, count, f"{fps}/1", "yuv420p")
         or bool(audio) != doc["sound"]
+        or (audio and (audio["sample_rate"] != "48000" or audio["channels"] != 2))
         or (audio and abs(float(audio["duration"]) - doc["seconds"]) > 0.05)
     ):
         raise RuntimeError("Unexpected streams")
@@ -77,25 +79,9 @@ def export(doc, base, out, master):
     print(path, count, "frames. Review large changes at", review["cut_candidates"])
     print("Review low-motion holds", review["quiet_spans"])
     if audio:
-        meter = subprocess.run(
-            [
-                "ffmpeg",
-                "-hide_banner",
-                "-nostats",
-                "-i",
-                str(path),
-                "-vn",
-                "-af",
-                "ebur128=peak=true:framelog=verbose",
-                "-f",
-                "null",
-                "-",
-            ],
-            stderr=subprocess.PIPE,
-            check=True,
-            text=True,
-        )
-        (out / path.stem / "levels.txt").write_text(meter.stderr.split("Summary:")[-1])
+        encoded = inspect_file(path, out / "score.wav", out / path.stem / "levels.txt")
+        (out / path.stem / "audio.json").write_text(json.dumps(encoded, indent=2), encoding="utf-8")
+        print("Encoded audio:", encoded["ebu"], encoded["warnings"])
 
 
 def main():
@@ -111,9 +97,11 @@ def main():
         print("Candidate changes", report["cut_candidates"])
         print("Review low-motion holds", report["quiet_spans"])
         return
-    doc = plan(json.loads(args.input.read_text()), base)
+    doc = plan(json.loads(args.input.read_text(encoding="utf-8-sig")), base)
     out.mkdir(parents=True, exist_ok=True)
-    (out / "plan.json").write_text(json.dumps(doc, indent=2, ensure_ascii=False))
+    (out / "plan.json").write_text(json.dumps(doc, indent=2, ensure_ascii=False), encoding="utf-8")
+    if doc["sound"]:
+        (out / "cues.json").write_text(json.dumps(doc["score"], indent=2), encoding="utf-8")
     print("Adjustments:", doc["repairs"], "Review:", doc["review"])
     film = Film(doc, base, 1)
     times = [s["start"] + s["seconds"] - 0.25 for s in doc["scenes"]]
@@ -129,4 +117,5 @@ def main():
 
 
 if __name__ == "__main__":
+    sys.stdout.reconfigure(errors="backslashreplace")
     main()

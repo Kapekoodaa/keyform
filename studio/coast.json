@@ -2,10 +2,35 @@
   "ratio": "16:9",
   "style": "tidal",
   "sound": true,
+  "mix": {"atmosphere": 2, "ceiling_db": -2},
   "scenes": [
-    {"title": "What does the ocean sound like?", "art": "shell", "seconds": 3.4, "cue": "resonance"},
-    {"title": "A low hum", "art": "waves", "seconds": 2.7, "transition": "sweep", "cue": "tide", "reverse": true},
-    {"title": "A thousand tiny clicks", "art": "particles", "seconds": 2.9, "transition": "iris", "cue": "grain"},
-    {"title": "Listen to the tide", "art": "shell", "seconds": 3.2, "transition": "push", "cue": "resonance", "reverse": true}
+    {
+      "title": "What does the ocean sound like?", "art": "shell", "seconds": 3.4,
+      "effects": [
+        {"id":"air", "effect":"wind", "duration":4.3, "intensity":0.35, "room":0.16, "pan":-0.24, "pan_end":0.21},
+        {"id":"shell", "effect":"resonance", "sync":"text_peak", "pitch":5, "duration":2.6, "room":0.42, "intensity":0.57}
+      ]
+    },
+    {
+      "title": "A low hum", "art": "waves", "seconds": 2.7, "transition": "sweep", "reverse": true,
+      "effects": [
+        {"id":"hum", "effect":"resonance", "sync":"transition_peak", "at":-0.32, "duration":2.82, "pitch":-7, "intensity":0.84, "room":0.37},
+        {"id":"swell", "effect":"tide", "at":-0.28, "duration":3.06, "lowpass":1200, "intensity":0.38, "pan":-0.4, "pan_end":0.28}
+      ]
+    },
+    {
+      "title": "A thousand tiny clicks", "art": "particles", "seconds": 2.9, "transition": "iris",
+      "effects": [
+        {"id":"near", "effect":"grain", "sync":"transition_peak", "at":-0.2, "duration":1.48, "pan":-0.48, "pan_end":0.25, "room":0.25, "gain_db":4},
+        {"id":"far", "effect":"grain", "sync":"text_end", "duration":1.75, "pitch":4, "distance":0.2, "room":0.4, "pan":0.58, "pan_end":-0.38, "gain_db":5}
+      ]
+    },
+    {
+      "title": "Listen to the tide", "art": "shell", "seconds": 3.2, "transition": "push", "reverse": true,
+      "effects": [
+        {"id":"foam", "effect":"tide", "at":-0.47, "duration":3.6, "pan":-0.2, "pan_end":0.18, "intensity":0.65, "room":0.12},
+        {"id":"return", "effect":"resonance", "sync":"text_peak", "duration":1.7, "room":0.4, "pitch":5, "intensity":0.44}
+      ]
+    }
   ]
 }

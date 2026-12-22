@@ -1,6 +1,6 @@
 # What should the audience hear?
 
-Choose the leading sound and leave space around it. Align cues to picture frames or source timestamps. See [sound and voice](../sound-and-voice.md) for recording, synthesis and caption workflows.
+Choose the leading sound and leave space around it. Align cues to picture frames or source timestamps. Use the [effects atlas](effects.md) for individual sounds and [sound and voice](../sound-and-voice.md) for narration and captions.
 
 | Sound | Construction | Playback check |
 | --- | --- | --- |

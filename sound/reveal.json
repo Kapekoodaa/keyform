@@ -1,0 +1,14 @@
+{
+  "seconds": 4.5,
+  "fps": 60,
+  "seed": 245,
+  "mix": {"ceiling_db": -2, "movement": -2},
+  "cues": [
+    {"id":"air", "effect":"whoosh", "at":0.18, "duration":0.66, "weight":0.28, "character":"silky", "pan":-0.58, "pan_end":0.14, "intensity":0.5},
+    {"id":"focus", "effect":"select", "frame":49, "intensity":0.46, "pan":0.14, "pitch":-1, "room":0.12},
+    {"id":"draw", "effect":"reverse", "at":1.25, "duration":0.45, "pitch":-5, "intensity":0.55},
+    {"id":"edge", "effect":"glass", "frame":102, "intensity":0.35, "pitch":-6, "resonance":0.2, "pan":0.09},
+    {"id":"seat", "effect":"impact", "at":1.705, "material":"felt", "weight":0.64, "intensity":0.76, "room":0.27},
+    {"id":"light", "effect":"bloom", "at":1.74, "intensity":0.61, "duration":1.7, "room":0.42, "stem":"music"}
+  ]
+}

@@ -1,15 +1,26 @@
 """Read the same production tables as the agent. Standard library only."""
 import argparse
+from functools import lru_cache
 from pathlib import Path
 import re
+import runpy
 
 base = Path(__file__).resolve().parents[1] / 'references' / 'atlas'
-groups = ('jobs', 'looks', 'methods', 'surfaces', 'sounds')
+groups = ('jobs', 'looks', 'methods', 'surfaces', 'sounds', 'effects')
 
 def key(text):
     return re.sub(r'[^a-z0-9]+','-',text.lower()).strip('-')
 
+@lru_cache(None)
 def read(group):
+    if group == 'effects':
+        # Load the same cards as the renderer without importing NumPy or SciPy.
+        cards = runpy.run_path(str(base.parents[1] / 'sound' / 'catalog.py'))
+        return {
+            slug: [f"{card.group} / {card.title}", f"{card.use} {card.build}\n"
+                   f"Audition sound/library/{slug}-a.wav and {slug}-b.wav", card.check]
+            for slug, card in cards['RECIPES'].items()
+        }
     table = {}
     for line in (base / (group+'.md')).read_text(encoding='utf8').splitlines():
         if not line.startswith('| '):
@@ -52,7 +63,7 @@ def main():
             term=args['search']
             if slug in selected or (term and term.casefold() in ' '.join((slug,name,build,check)).casefold()):
                 print(f'\n{group.upper()} / {name} ({slug})\n{build}')
-                print('Reject if' if group=='jobs' else 'Review →',check)
+                print('Reject if' if group=='jobs' else 'Review:',check)
                 found=True
     if not found:
         parser.error('No matches. Use --list all')

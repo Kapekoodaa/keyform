@@ -12,4 +12,6 @@ ffmpeg -hide_banner -i output.mp4 -map 0:a:0 -af ebur128=peak=true -f null -
 
 Review the final encode at normal speed and reduced size, then inspect difficult frames. Check beginning and ending, caption timing, audio sync and levels, even dimensions for subsampled video, color shifts, dropped frames, and aspect ratio. For vertical or square delivery, inspect the reflowed composition and captions together.
 
+For Keyform effects, keep the authored brief, resolved cues.json, referenced recordings and credits, score.wav, review.json and time-aligned stems together. See [mix and delivery](../sound/README.md#mix-and-delivery) for encoded checks. Verify that the recipient can rerender with the supplied paths and has the rights needed for included sources.
+
 Provide the render, source, reproducible commands, asset credits and captions as applicable. Include stems or a clean feed when someone else will re-edit or localize it. Mark any checks that were measured without a playback or listening pass.

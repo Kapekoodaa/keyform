@@ -9,12 +9,14 @@ Select one row from each relevant table. Read a row as a starting hypothesis. Th
 | Animation | [Methods](methods.md) | Which property changes and what stays fixed? |
 | Destination | [Surfaces](surfaces.md) | Where must this play and what can fail there? |
 | Audio | [Sounds](sounds.md) | What sets the timing and what needs space? |
+| Individual cues | [Effects](effects.md) | What can we hear move, touch or change? |
 
 Read directly or run the zero-dependency Python lookup from the checkout. Use --list all for exact keys. Repeat a flag to compare approaches. Search is literal and case-insensitive.
 
 ```sh
 python scripts/atlas.py --list looks
 python scripts/atlas.py --search silhouette
+python scripts/atlas.py --effect tap --effect mouse
 python scripts/atlas.py --job documentary --look paper-collage --method multiplane --surface vertical-short --sound voice-led
 ```
 

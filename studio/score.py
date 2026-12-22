@@ -1,66 +1,119 @@
-"""Cue timing derives from the repaired shot list. No external samples."""
+"""Map Studio poses to sound events after timing repairs."""
 
-import wave
-import numpy as np
+import sys
+from pathlib import Path
+
+from timing import bar_window, boundary, ease, text_window
+
+# The installed skill may be invoked by absolute path from a client project.
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from sound import RECIPES, prepare, render  # noqa: E402
+from sound.motion import PALETTES, number  # noqa: E402
+from sound.review import inspect_file  # noqa: E402, F401
+
+CUES = ("auto", "none", *RECIPES)
+STYLES = {
+    "tidal": "cinematic",
+    "signal": "minimal",
+    "press": "editorial",
+    "neon": "retro",
+    "gallery": "glass",
+}
 
 
-def synth(plan, path):
-    sr = 48000
-    bus = np.zeros((round(plan["seconds"] * sr), 2))
-    rng = np.random.default_rng(426)
+def anchor(shot, name, index):
+    if type(index) is not int or index < 0:
+        raise ValueError("Use a nonnegative line or bar index")
+    if name in ("text_peak", "text_end") and index < len(shot["lines"]):
+        start, length = text_window(shot, index)
+        return start + (0.5 if name == "text_peak" else 1) * length
+    if name == "bar_end" and index < len(shot.get("data", {})):
+        return sum(bar_window(index))
+    if index == 0 and name in ("start", "transition_peak", "transition_end"):
+        return shot["delay"] * {"start": 0, "transition_peak": 0.5, "transition_end": 1}[name]
+    raise ValueError(f"No {name} at index {index} in this shot")
 
-    def put(at, signal, pan=0.5):
-        i = round(at * sr)
-        chunk = bus[i : i + len(signal)]
-        chunk += signal[: len(chunk), None] * np.sqrt([1 - pan, pan])
 
-    for i, shot in enumerate(plan["scenes"]):
-        cue = shot["cue"]
-        if cue == "none":
-            continue
+def build_sheet(doc, base):
+    palette = doc.get("palette", STYLES[doc["style"]])
+    if palette not in tuple(PALETTES):
+        raise ValueError(f"Unknown sound palette {palette}")
+    _, contact, arrival, material = PALETTES[palette]
+    cues, tracks = [], []
+    for i, shot in enumerate(doc["scenes"]):
+        label = f"shot-{i + 1}"
         start = shot["start"]
-        hit = start + max(0.12, shot["delay"] * 0.52)
-        freq = [110, 82.407, 123.47, 164.81][i % 4]
-        t = np.arange(round(sr * min(shot["seconds"] + 0.4, 4))) / sr
-        if cue in ("resonance", "tide"):
-            env = (
-                (1 - np.exp(-6 * t)) * np.exp(-1.3 * t) * np.clip((t[-1] - t) * 5, 0, 1)
-            )
-            for j, k in enumerate([0.5, 1, 1.5, 2.003, 3.01]):
-                put(
-                    hit + 0.021 * j,
-                    0.23
-                    * env
-                    * np.sin(2 * np.pi * freq * k * t + 0.3 * np.sin(4 * t))
-                    / (1 + j * 0.35),
-                    0.2 + j * 0.15,
+        delay = shot["delay"]
+        name = shot["cue"]
+        if name == "auto":
+            if delay and shot["transition"] in ("push", "sweep"):
+                w, h = doc["width"], doc["height"]
+                points = [
+                    [
+                        start + delay * k / 24,
+                        boundary(shot["transition"], ease(k / 24), w, h, h / 2) / w,
+                        0.5,
+                    ]
+                    for k in range(25)
+                ]
+                tracks.append(dict(id=label, points=points, size=0.32, distance=0.2))
+            if "data" in shot:
+                end = anchor(shot, "bar_end", len(shot["data"]) - 1)
+                cues.append(
+                    dict(id=label + "/chart", effect=contact, at=start + end, intensity=0.43)
                 )
-        if cue == "tide":
-            for j in range(2):
-                air = np.convolve(
-                    rng.normal(size=len(t)), np.ones(42) / 42, mode="same"
+            elif i == len(doc["scenes"]) - 1 and i:
+                cues.append(
+                    dict(
+                        id=label + "/resolve",
+                        effect=arrival,
+                        intensity=0.49,
+                        at=start + anchor(shot, "text_peak", 0),
+                    )
                 )
-                put(start, 0.46 * air * np.sin(np.pi * t / t[-1]) ** 2, 0.12 + 0.76 * j)
-        if cue in ("grain", "tap"):
-            u = np.arange(3600) / sr
-            for j in range(22 if cue == "grain" else 1):
-                f = rng.uniform(760, 2300)
-                snap = np.sin(2 * np.pi * f * u) * np.exp(-u * 125) + 0.2 * rng.normal(
-                    size=len(u)
-                ) * np.exp(-u * 300)
-                put(
-                    hit + j * 0.052 + rng.uniform(0, 0.01),
-                    snap * 0.18 / (1 + j * 0.09),
-                    rng.uniform(0.2, 0.8),
+            elif not delay or shot["transition"] == "iris":
+                cue = dict(
+                    id=label + "/type",
+                    effect=contact,
+                    intensity=0.46,
+                    at=start + anchor(shot, "text_peak", 0),
                 )
-        u = np.arange(sr // 2) / sr
-        put(
-            hit,
-            0.24
-            * np.sin(2 * np.pi * (freq * 0.5 * u + 0.7 * (1 - np.exp(-40 * u))))
-            * np.exp(-10 * u),
-        )
-    bus[-12000:] *= np.linspace(1, 0, 12000)[:, None]
-    with wave.open(str(path), "wb") as out:
-        out.setparams((2, 2, sr, 0, "NONE", "NONE"))
-        out.writeframes((np.tanh(bus * 1.65) * 27000).astype("<i2").tobytes())
+                if contact == "impact":
+                    cue["material"] = material
+                cues.append(cue)
+        elif name != "none":
+            at = start + (delay / 2 if delay else anchor(shot, "text_peak", 0))
+            cues.append(dict(id=label, effect=name, at=at))
+        for j, raw in enumerate(shot.get("effects", [])):
+            if not isinstance(raw, dict) or "frame" in raw:
+                raise ValueError("Use shot-relative at or sync for Studio effects")
+            cue = dict(raw)
+            offset = number(cue.pop("at", 0), -doc["seconds"], doc["seconds"], "at")
+            moment = anchor(shot, cue.pop("sync", "start"), cue.pop("index", 0))
+            cue["at"] = start + moment + offset
+            cue.setdefault("id", f"{label}/effect-{j + 1}")
+            cues.append(cue)
+    return prepare(
+        dict(
+            seconds=doc["seconds"],
+            palette=palette,
+            seed=doc.get("seed", 426),
+            mix=doc.get("mix", {}),
+            cues=cues,
+            tracks=tracks,
+        ),
+        base,
+    )
+
+
+def synth(plan, path, base=Path("."), *, handoff=False):
+    """Keep the original WAV-only entry point available for callers."""
+    sheet = plan.get("score") or build_sheet(plan, base)
+    path = Path(path)
+    if handoff:
+        return render(sheet, path.parent, base, filename=path.name)
+    from sound import mixdown
+    from sound.dsp import write_wav
+
+    audio, _, _ = mixdown(sheet, base, meter=False)
+    write_wav(path, audio)

@@ -10,6 +10,26 @@ A motion design and video production skill for coding agents. Start with a line 
 
 For a first cut, ask for a **contact sheet**. You’ll get a grid of stills to check the composition and reading order before spending time on a full render.
 
+## Design sound effects
+
+[Watch the 11.3-second sound study](studies/sound/sound.mp4) · [See the cue sheets and source](studies/sound/)
+
+[Play the eight-second product sequence](sound/product.wav) or open the [offline sound library](sound/index.html). Compare 104 edited takes across 52 effects at matched levels, copy an editable cue or download the WAV. The [effects atlas](references/atlas/effects.md) and [credits](sound/CREDITS.md) cover the sounds used by Studio and the standalone renderer.
+
+> $keyform Score this product demo. Follow the tray as it slides out, add a soft click when it locks, and save the confirmation for the moment the screen updates.
+
+The [product palette](sound/product.json) pairs short, tactile contacts with movement. The library travels with the skill, so a client project can use named effects without copying the WAVs.
+
+> $keyform Score a 3.2-second animation of a rubber puck. Follow its motion from left to right. Give the first landing weight and make each rebound smaller. Let me hear three options for the first contact.
+
+The [sound engine](sound/README.md) runs independently or inside Studio. Build a cue sheet from frames, motion paths or recorded events. Render a stereo mix, separate stems and a review report. Read [sound direction](references/sound-design.md) for source choice, layering and listening checks.
+
+```sh
+python -m pip install -r sound/requirements.txt
+python scripts/sfx.py audition rubber ../rubber-takes
+python scripts/sfx.py render sound/track.json ../puck
+```
+
 ## Build with Keyform Studio
 
 [Studio](studio/README.md) turns an editable JSON brief into a storyboard, transition sheets, a scored preview and a checked master. It measures and refits text, protects reading time and lets you lock exact requirements. Its separate video inspector works on local reference clips and other renderers' outputs.
@@ -32,6 +52,7 @@ Mix [42 project types](references/atlas/jobs.md), [48 visual languages](referenc
 
 ```sh
 python scripts/atlas.py --job animated-poster --look swiss-grid --method procedural-geometry --surface led-wall --sound music-led
+python scripts/atlas.py --effect glass --effect ceramic
 ```
 
 ## Cinematic motion with Forma
@@ -49,6 +70,13 @@ From the root of your local clone, run the following in a macOS or Linux termina
 ```sh
 mkdir -p ~/.agents/skills
 ln -s "$PWD" ~/.agents/skills/keyform
+```
+
+On Windows, run this once from the clone in PowerShell.
+
+```powershell
+New-Item -ItemType Directory -Force -Path "$HOME\.agents\skills" | Out-Null
+New-Item -ItemType Junction -Path "$HOME\.agents\skills\keyform" -Target (Get-Location).Path
 ```
 
 Open a new Codex session and type `$keyform`. The link points to your checkout, so pulling updates there keeps the skill current.

@@ -1,0 +1,22 @@
+{
+  "seconds": 3.6,
+  "fps": 30,
+  "cues": [
+    {
+      "id": "switch", "sample": "recordings/mouse.wav",
+      "source": "https://freesound.org/people/Kragnour/sounds/474802/",
+      "credit": "Kragnour", "license": "CC0-1.0",
+      "frame": 9, "trim": 0.077, "gain_db": -2.5, "pitch": -3, "lowpass": 4800, "pan": -0.3
+    },
+    {
+      "id": "drawer", "sample": "recordings/cloth.wav",
+      "source": "https://freesound.org/people/Joao_Janz/sounds/493294/",
+      "credit": "Joao_Janz", "license": "CC0-1.0",
+      "at": 0.46, "trim": 0.064, "pitch": -5, "pan": -0.3, "pan_end": 0.23,
+      "stem": "movement", "gain_db": -6
+    },
+    {"id":"stop", "effect":"tap", "at":0.94, "weight":0.73, "pan":0.23},
+    {"id":"choice", "effect":"toggle", "at":1.566, "pitch":-2, "pan":0.1},
+    {"id":"saved", "effect":"confirm", "at":2.04, "room":0.21, "intensity":0.57, "pitch":-3, "stem":"accents"}
+  ]
+}
