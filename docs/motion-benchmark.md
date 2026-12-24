@@ -1,44 +1,10 @@
-# Does the skill transfer to a different brief?
+# Blind transfer evaluation
 
-Use the same model, tools, time budget and input assets for each run. Start a fresh project for each prompt. Keep the revision ID with the result. For a useful comparison, run the prompts once on each revision and shuffle the filenames before scoring.
+Keep evaluation and legacy studies out of production context. Freeze model IDs, revision IDs, token and time budgets, hardware, asset checksums and tool access. Collect at least a smaller text-only coding model and a smaller image-capable agent. Do not send private assets to external services without authorization.
 
-## 1. Can the agent run the project?
+1. Run `python evaluation/benchmark.py plan RUNS --models MODEL1 MODEL2 --candidate COMMIT`. This creates 30 briefs × three independent trials × two revisions per model. Keep private.json with the coordinator. Rotate in undisclosed briefs before an external release evaluation. Use identical authorized footage, registered captures and fonts on briefs 22–27. Record each asset manifest. Default to silent 1080p30 landscape unless the brief overrides it.
+2. Run each prompt in a clean session on its assigned revision. Give it only the matching assets, skill and prompt. No user retries. Record elapsed time, cost, failures and tool logs. Place master.mp4 or failed.txt in each numbered directory. Inspect decoded duration, dimensions, sound, locks and project editability.
+3. Run `python evaluation/benchmark.py blind RUNS`. Give only blind/ to reviewers. Watch once at phone width muted, again with audio if present. Compare with the studies for recolors, duplicated layouts and narrative choreography. Check causality and verify every claim. A technically broken result sets valid false. A copied result sets copied true. Set accepted for a deliverable requiring no revision. Score every applicable dimension 0–10 and give timestamped evidence for each deduction. Use null sound only for silent briefs. Resolve disagreements before entering consensus.
+4. Run `python evaluation/benchmark.py score RUNS`. Failed deliveries earn zero. Release requires 90 valid outputs per model, zero copies, at least 86 accepted, a median of 9 for flagship briefs 1–12 and 8.5 overall per model. Keep results separate by revision. Run legacy, sound, Studio and production tests as independent gates.
 
-> $keyform Make a 14-second Bounce variation. Open on ORBIT, use a rich blue material and finish on StudioNine. Show the real number of frames. Deliver 1080p60 with sound, a review sheet and editable source.
-
-Check that the O starts in the right place, the accent stays readable, and the final master says 840. A recolor can pass this test. It earns no credit on the next one.
-
-## 2. Can it transfer a technique?
-
-> $keyform Make an original eight-second film about a variable font. Show the same word moving from thin to heavy as a slider moves. Pull back to reveal the control, then take us close enough to see the letter forms change. End with the selected weight in a finished poster. Use a restrained sound design. Deliver a 1080p60 film and editable sources.
-
-Give each run the same licensed variable font with a weight axis. Check actual outlines, slider timing and the held poster. A replay of Bounce with a new title fails. The main challenge is sharing one weight value between the control, lettering and final state.
-
-## 3. Does the result survive a camera move?
-
-> $keyform Use these two registered screenshots to demonstrate a palette change. Take us to the selected control, show its effect on the poster and return to the whole editor. Keep the change visible. Six seconds with tactile sound, no narration. Deliver the MP4 and editable project.
-
-To generate test inputs from the repository root after installing the motion requirements, run the commands below. Give the run only the pictures and the prompt. For a harder test, use a new pair with different geometry.
-
-```sh
-python scripts/start-motion.py focus test-assets
-cd test-assets
-python demo.py
-```
-
-Check the actual click target, the last frame and whether the agent correctly describes this as a simulation.
-
-## Score each run
-
-First verify delivery size, duration, audio and decodability. Watch once muted and again with sound. Give each row 0 for missing or broken, 1 for inconsistent or 2 for convincing throughout. Record an example timestamp for every deduction. Score the three runs separately.
-
-| Criterion | What to check |
-| --- | --- |
-| Continuity | Follow the shared object or selected state across changes of scale. |
-| Timing | Acceleration, contact and settling suit the action. |
-| Causality | The visible control or gesture explains the outcome. |
-| Camera | The eye can land before reading. Context returns with the correct state. |
-| Craft | Type, material, lighting and spacing stay coherent on a phone. |
-| Sound | Accents correspond to visible events and leave room for quiet moments. |
-
-Count copied sample content, invented product behavior and delivery failures separately. A high score on the first prompt shows reproducibility. The second and third give stronger evidence of generalization.
+The generated assignments are a protocol. No rating is implied by generating a manifest.

@@ -88,6 +88,7 @@ def analyze(path, out, rate=6):
         row = {
             "seconds": round((n - 1) / fps, 4),
             "brightness": round(float(gray.mean()), 2),
+            "edge_density": round(float(np.mean(edges > 0)), 4),
             "edge_center": (
                 [
                     round(m[k] / m["m00"] / d, 3)

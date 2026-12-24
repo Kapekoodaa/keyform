@@ -15,6 +15,11 @@ class Studio(unittest.TestCase):
         self.shot = dict(title="Blue sky", art="waves", seconds=3)
         self.doc = dict(style="press", ratio="16:9", sound=True, scenes=[self.shot])
 
+    def test_missing_glyph(self):
+        self.shot["title"] = "通勤方式"
+        with self.assertRaisesRegex(ValueError, "U[+]901A"):
+            plan(self.doc, ROOT)
+
     def test_quiet_spans(self):
         from inspect_video import find_holds
 

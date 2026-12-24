@@ -10,15 +10,9 @@ A motion design and video production skill for coding agents. Start with a line 
 
 For a first cut, ask for a **contact sheet**. You’ll get a grid of stills to check the composition and reading order before spending time on a full render.
 
-## See two camera moves in context
+## Original production workflow
 
-[Watch Bounce · 14 seconds](docs/bounce.mp4) · [Watch Focus · 6 seconds](docs/focus.mp4) · [Build a project](templates/motion/README.md) · [Benchmark a model](docs/motion-benchmark.md)
-
-**Bounce** turns a letter into a ball, follows its impacts and pulls back to show the curve driving it. **Focus** uses two screenshots to frame one control, press it and follow the result. Both examples use fictional interfaces.
-
-> $keyform Use Focus with these two captures. Follow the palette selection, show the poster change, then pull back with the new palette still selected.
-
-The [choreography guide](references/choreography.md) explains how to adapt individual transitions. The [small motion module](templates/motion/motion.py) includes camera framing, coordinate projection, easing and parabolic flight. The project generator writes an editable copy and leaves the installed skill intact.
+Start with [the production CLI](production/README.md). New projects contain no artwork, concept or shot sequence. Use [the evaluation protocol](docs/motion-benchmark.md) to compare versions. This branch is a release candidate pending blind model trials.
 
 ## Design sound effects
 
@@ -65,13 +59,17 @@ python scripts/atlas.py --job animated-poster --look swiss-grid --method procedu
 python scripts/atlas.py --effect glass --effect ceramic
 ```
 
-## Cinematic motion with Forma
+## Legacy study archive
+
+For maintenance only. [Bounce and Focus](templates/motion/README.md) and Forma remain available via the legacy command.
+
+### Forma
 
 ![Forma storyboard showing a prompt becoming a festival site and a second edit turning sunset into night](docs/forma.jpg)
 
 > $keyform Make a 17-second film for a fictional website builder called Muse. Show a desert photography exhibition being built, then switch to the night series. Use the Forma template. Give me the preview and editable source.
 
-The [cinematic playbook](references/cinematic.md) breaks down the camera, type, transitions, artwork and score. The [runnable template](templates/forma/README.md) includes the fonts, art, sound and source. It runs with Node, npm and FFmpeg. HyperFrames is optional for Keyform and isn't needed for this example.
+The [legacy playbook](templates/forma/study.md) breaks down the camera, type, transitions, artwork and score. The [runnable template](templates/forma/README.md) includes the fonts, art, sound and source. It runs with Node, npm and FFmpeg. HyperFrames is optional for Keyform and isn't needed for this example.
 
 ## Install
 
@@ -114,3 +112,9 @@ Open a new Codex session and type `$keyform`. The link points to your checkout, 
 - **Tempo** follows a listening spike through a working dashboard. [Explore the walkthrough](example/)
 
 For a runnable illustration of footage compositing, caption muxing, and gain automation, see the [Field Note technical sample](studies/field-note/).
+
+## Release candidate installation
+
+Run `python scripts/release.py ../dist` in a Git checkout. Extract Keyform-RC.zip into an empty skills directory. The production archive excludes complete studies, starter scripts, tests and benchmark prompts. Keep the optional Keyform-learning.zip outside the skill. Extract it alongside the skill only for the legacy command. Keep a full checkout for development, benchmarks and tests.
+
+Use the virtual environment described in [production setup](production/README.md). Invoke the executable with that environment on PATH. The optional existing Studio and sound workflows also need `pip install -r studio/requirements.txt`. Existing projects keep their original commands. For a live upgrade preserve the previous skill link and switch only after [release evaluation](docs/motion-benchmark.md).

@@ -1,3 +1,4 @@
 Pillow>=10.2
 -r ../sound/requirements.txt
 opencv-python-headless>=4.9
+fonttools>=4.50

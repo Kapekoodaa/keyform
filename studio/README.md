@@ -6,7 +6,7 @@ A local renderer for short typographic pieces, photo stories, comparisons and ab
 
 ## Run from the repository root
 
-Use Python 3.10+ and FFmpeg with ffprobe, libx264, AAC and ebur128. Use a project virtual environment. The bundled fonts live in templates/forma with their notices. No npm, Blender, hosted models or API keys are needed for Studio.
+Use Python 3.10+ and FFmpeg with ffprobe, libx264, AAC and ebur128. Use a project virtual environment. The bundled fonts live in production/fonts with their notices. No npm, Blender, hosted models or API keys are needed for Studio.
 
 ```sh
 python -m venv .venv
@@ -19,7 +19,7 @@ python studio/keyform.py render studio/coast.json ../coast-master
 python studio/keyform.py inspect ../coast-draft/preview.mp4 ../coast-analysis
 ```
 
-With an installed skill, resolve the script path from SKILL.md, keep the brief and output outside the installation and use absolute paths. Copy [coast.json](coast.json) or [transit.json](transit.json) into the project first. Outputs with matching names are replaced. Use fresh folders to keep each review and avoid stale files.
+With an installed skill, resolve the script path from SKILL.md, keep the brief and output outside the installation and use absolute paths. Maintain existing Studio documents here. Start new projects in [production](../production/README.md). Outputs with matching names are replaced. Use fresh folders to keep each review and avoid stale files.
 
 ## Production sequence for agents
 

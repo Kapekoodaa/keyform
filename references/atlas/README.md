@@ -22,7 +22,7 @@ python scripts/atlas.py --job documentary --look paper-collage --method multipla
 
 ## From choices to a cut
 
-Write a short working plan. Fill every shot with a real subject, an initial pose, an action, a final pose, duration, sound cue and a specific reason to reject the shot. Decide what can be removed. For an open brief, compare two directions with different staging and timing, choose the stronger one, then build it. Alternate directions need not become extra deliverables.
+Write a short working plan. Fill every shot with a real subject, an initial pose, an action, a final pose, duration, sound cue and a specific reason to reject the shot. Decide what can be removed. For an open brief, compare three directions with different staging and timing, choose the stronger one, then build it. Alternate directions need not become extra deliverables.
 
 **Conflict order.** Protect factual meaning, safety, accessibility and required content first. Meet the destination's technical limits. Preserve the subject's legibility and the timing of the performance. Adapt style and effects last. For example, put the grit of a distressed print on the scenery and keep the chart's labels clean.
 
@@ -38,11 +38,11 @@ Use documentary, paper collage, multiplane, vertical short and voice led. Obtain
 
 ### Music poster on an LED wall
 
-Use animated poster, Swiss grid, procedural geometry, LED wall and music led. At 120 BPM one 4/4 bar spans two seconds. At 30 fps block four bars over 240 frames. Hold the event name on the first, phase a shape across the second, invert figure and ground once on the third and return by the fourth. Keep date and venue stationary. Run at venue resolution and remove strokes that shimmer. Use [layout or typecut](../../studies/atlas/) for the first timing test.
+Use animated poster, Swiss grid, procedural geometry, LED wall and music led. At 120 BPM one 4/4 bar spans two seconds. At 30 fps block four bars over 240 frames. Hold the event name on the first, phase a shape across the second, invert figure and ground once on the third and return by the fourth. Keep date and venue stationary. Run at venue resolution and remove strokes that shimmer. Test one original phrase at delivery size.
 
 ### Physical mechanism in an exhibit
 
-Use technical assembly, photoreal CG, 3D object, kiosk and silent. Begin assembled. One visitor action exposes the mechanism along actual axes. Stop at an intermediate position to explain a physical constraint. Permit reversal from any point. Reset after inactivity without trapping focus. Use actual dimensions, test for collisions and inspect from seated height. Start with the [Blender study](../../studies/atlas/sculpture.py) for lighting only.
+Use technical assembly, photoreal CG, 3D object, kiosk and silent. Begin assembled. One visitor action exposes the mechanism along actual axes. Stop at an intermediate position to explain a physical constraint. Permit reversal from any point. Reset after inactivity without trapping focus. Use actual dimensions, test for collisions and inspect from seated height. Build lighting around the supplied geometry.
 
 ### New hybrid with no exact entry
 

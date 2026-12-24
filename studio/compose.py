@@ -1,13 +1,14 @@
 """Plan normalized layouts, measure real type and repair only unlocked settings."""
 
 from functools import lru_cache
+from glyphs import check
 from pathlib import Path
 from PIL import ImageFont, ImageColor, Image, ImageDraw
 import math
 import copy
 from score import CUES, build_sheet
 
-FONTS = Path(__file__).resolve().parents[1] / "templates/forma"
+FONTS = Path(__file__).resolve().parents[1] / "production/fonts"
 # paper, ink, accent, typeface, transition duration, type entrance, tracking via native shaping
 STYLES = {
     "tidal": ("#071e28", "#fcf0d7", "#fc8e58", "Serif", 0.70, "rise"),
@@ -198,6 +199,7 @@ def plan(source, base):
             and s["seconds"] > 0,
             tag + " invalid length",
         )
+        check(FONTS / (face + ".ttf"), title, tag)
         require(type(s.get("reverse", False)) is bool, tag + " reverse must be boolean")
         require(
             sum(k in s for k in ("art", "image", "data")) == 1,
@@ -254,6 +256,7 @@ def plan(source, base):
                 + " requires 1–5 nonnegative integer values with a positive maximum",
             )
             for k, v in data.items():
+                check(FONTS / "Inter.ttf", k, tag)
                 require(
                     k.strip()
                     and k.isprintable()
