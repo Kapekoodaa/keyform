@@ -4,6 +4,7 @@ from pathlib import Path
 import json, math
 from jsonschema import Draft202012Validator
 from studio.glyphs import missing
+from .envelopes import tracks as audio_tracks
 
 ROOT = Path(__file__).resolve().parent
 
@@ -72,7 +73,13 @@ camera = obj(
 layer = obj(
     dict(
         id=ID,
-        kind=enum("text rect ellipse path image video cursor"),
+        kind=enum("text rect ellipse path image video cursor field"),
+        form=enum("threads rings shell dust"),
+        count=dict(type="integer", minimum=1, maximum=1600),
+        seed=dict(type="integer", minimum=0, maximum=2147483647),
+        **tracks("amount spread", num(0, 1)),
+        **tracks("phase twist", num(-1000, 1000)),
+        **tracks("bloom", num(0, 2)),
         parent=ID,
         start=TIME,
         end=TIME,
@@ -103,7 +110,9 @@ layer = obj(
         state=ID,
         bind=dict(
             type="object",
-            propertyNames=enum("x y w h scale sx sy opacity progress rotate text"),
+            propertyNames=enum(
+                "x y w h scale sx sy opacity progress rotate text amount spread twist phase bloom blur glow tracking stroke"
+            ),
             additionalProperties=obj(
                 dict(signal=ID, factor=N, bias=N, suffix=S), "signal"
             ),
@@ -159,7 +168,9 @@ docs = {
             layers=arr(layer, 1),
             grain=num(0, 1),
             shutter=num(0, 1),
-            audio=arr(obj(dict(src=asset, at=TIME, gain=num(-80, 12)), "src at")),
+            audio=arr(
+                obj(dict(src=asset, at=TIME, gain=num(-80, 12), react=ID), "src at")
+            ),
         ),
         "background layers",
     ),
@@ -276,6 +287,23 @@ def resolve(p, d):
         {a: asset_path(p, a) for a in assets if a.lower().endswith((".ttf", ".otf"))}
     )
     warnings = []
+    need(b["sound"] == bool(t.get("audio")), "Match brief.sound to supplied audio cues")
+    for cue in t.get("audio", []):
+        need(cue["src"] in assets and time(cue["at"]) < end, "Check cue asset and time")
+        cue["at"] = time(cue["at"])
+        if "react" in cue:
+            signals = t.setdefault("signals", {})
+            derived = audio_tracks(asset_path(p, cue["src"]), cue, end, b["fps"])
+            for name, points in derived.items():
+                need(
+                    name not in signals,
+                    f"Signal {name} already exists. Choose a unique react prefix.",
+                )
+                signals[name] = points
+                if max(v[1] for v in points) < 0.01:
+                    warnings.append(
+                        f"{name} has negligible energy. Check the cue before binding."
+                    )
     copy = []
     for l in t["layers"]:
         name, k = l["id"], l["kind"]
@@ -305,7 +333,16 @@ def resolve(p, d):
                     k == "text" and isinstance(l.get("text"), str),
                     f"{name}: bind text on a static text layer",
                 )
+        field_keys = {"form", "count", "seed", "amount", "spread", "phase", "twist"}
+        if k != "field":
+            need(
+                not field_keys.intersection(set(l) | set(l.get("bind", {}))),
+                f"{name}: field controls require kind field",
+            )
+        elif l.get("form") != "dust":
+            need(l.get("count", 1) <= 240, f"{name}: use at most 240 strands")
         for attr in dict(
+            field=["form", "w", "h"],
             text=["text"],
             path=["points"],
             image=["src", "w", "h"],
@@ -373,8 +410,4 @@ def resolve(p, d):
     )
     for claim in b.get("claims", []):
         need(claim in " ".join(copy), f"Missing exact copy {claim!r}")
-    need(b["sound"] == bool(t.get("audio")), "Match brief.sound to supplied audio cues")
-    for cue in t.get("audio", []):
-        need(cue["src"] in assets and time(cue["at"]) < end, "Check cue asset and time")
-        cue["at"] = time(cue["at"])
     return fonts, warnings

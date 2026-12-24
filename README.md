@@ -12,7 +12,7 @@ For a first cut, ask for a **contact sheet**. You’ll get a grid of stills to c
 
 ## Original production workflow
 
-Start with [the production CLI](production/README.md). New projects contain no artwork, concept or shot sequence. Use [the evaluation protocol](docs/motion-benchmark.md) to compare versions. This branch is a release candidate pending blind model trials.
+Start with [the production CLI](production/README.md). New projects contain no artwork, concept or shot sequence. [Direct the motion](production/direction.md) covers style transfer and quick frame checks. [Independent effects](production/README.md#independent-effects) include procedural curves, particles, selective bloom and audio-driven controls. Use [the evaluation protocol](docs/motion-benchmark.md) to compare versions. This branch is a release candidate pending blind model trials.
 
 ## Design sound effects
 

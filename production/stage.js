@@ -51,18 +51,17 @@ function mix(a, b, u) {
 }
 function value(track, t) {
   if (!Array.isArray(track)) return track;
-  let prev = track[0];
-  if (t <= prev[0]) return prev[1];
-  for (let next of track.slice(1)) {
-    if (t < next[0])
-      return mix(
-        prev[1],
-        next[1],
-        ease((t - prev[0]) / (next[0] - prev[0]), next[2]),
-      );
-    prev = next;
+  // Audio curves can be thousands of keys long.
+  let lo = 0, hi = track.length;
+  if (t <= track[0][0]) return track[0][1];
+  while (lo + 1 < hi) {
+    const mid = (lo + hi) >>> 1;
+    if (track[mid][0] <= t) lo = mid;
+    else hi = mid;
   }
-  return prev[1];
+  const prev = track[lo], next = track[hi];
+  if (!next) return prev[1];
+  return mix(prev[1], next[1], ease((t-prev[0])/(next[0]-prev[0]), next[2]));
 }
 function sample(obj, t) {
   let o = {};
@@ -92,6 +91,8 @@ window.prepare = async ({ brief, timeline, fonts, urls, ratio }) => {
   W = brief.width;
   H = brief.height;
   T = timeline;
+  noise = null;
+  media = {};
   canvas = document.createElement("canvas");
   canvas.width = Math.ceil((W * ratio) / 2) * 2;
   canvas.height = Math.ceil((H * ratio) / 2) * 2;
@@ -223,6 +224,12 @@ function draw(o, t, cam, boxes) {
     );
     c.clip();
   }
+  const main = o.bloom > 0 && !geometryOnly ? isolateLight() : null;
+  if (main && kind === "text") {
+    c.direction = main.direction;
+    c.font = main.font;
+    c.letterSpacing = main.letterSpacing;
+  }
   c.fillStyle = fill;
   if (o.gradient) {
     let g = o.radial
@@ -236,7 +243,9 @@ function draw(o, t, cam, boxes) {
   c.lineWidth = o.stroke || 1;
   c.lineCap = "round";
   c.lineJoin = "round";
-  if (kind === "text") {
+  if (kind === "field") {
+    if (!geometryOnly) drawField(o, t);
+  } else if (kind === "text") {
     if (o.unit) {
       let segments =
         o.unit === "word"
@@ -301,7 +310,9 @@ function draw(o, t, cam, boxes) {
     if (kind !== "path" || o.closed) c.fill();
     if (o.stroke || (kind === "path" && !o.closed)) c.stroke();
   }
+  if (main) emitLight(main, o.bloom);
 }
+let geometryOnly = false;
 function paint(t) {
   let layers = T.layers.map((l) => sample(l, t)),
     cam = { x: W / 2, y: H / 2, zoom: 1, ...sample(T.camera || {}, t) },
@@ -347,6 +358,7 @@ function paint(t) {
   return { boxes, cam };
 }
 window.frame = async ([time, fps, only]) => {
+  geometryOnly = only;
   for (let o of T.layers.filter(
     (o) => o.kind === "video" && time >= o.start && time < o.end,
   )) {

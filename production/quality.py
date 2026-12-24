@@ -30,6 +30,12 @@ def originality(d, prints=None):
     alltext = json.dumps(layers, ensure_ascii=False).lower()
     flags = []
     for name, groups in {
+        "Tide": [
+            r"ocean|sea of light",
+            r"music|audio.reactiv",
+            r"bass|slider",
+            r"orbit|planet",
+        ],
         "Bounce": [
             "letter|glyph",
             "ball|sphere|bounce",
@@ -65,6 +71,21 @@ def originality(d, prints=None):
         ),
         "Sample content found. Supply project-specific assets and copy.",
     )
+    for layer in layers:
+        if layer.get("kind") == "field":
+            if layer.get("glow") and layer.get("bloom"):
+                flags.append(
+                    f"{layer['id']}: overlapping light effects. Check the brightest frame for lost detail."
+                )
+            if (
+                layer.get("form") != "dust"
+                and layer.get("count", 52) > 100
+                and isinstance(layer.get("stroke"), (float, int))
+                and layer["stroke"] > 3
+            ):
+                flags.append(
+                    f"{layer['id']}: dense strands. Inspect motion at phone size for solid patches or flicker."
+                )
     if prints:
         for name, ref in json.loads((ROOT / "fingerprints.json").read_text()).items():
             matches = sum(

@@ -2,12 +2,17 @@
 """Run Keyform from a checkout or an extracted delivery."""
 
 from pathlib import Path
+import os
 import sys
 
 try:
     from production.cli import main
 except ModuleNotFoundError as e:
-    requirements = Path(__file__).resolve().parent / "production/requirements.txt"
+    root = Path(__file__).resolve().parent
+    local = root / ".venv/bin/python"
+    if local.is_file() and Path(sys.prefix).resolve() != local.parent.parent.resolve():
+        os.execv(str(local), [str(local), *sys.argv])
+    requirements = root / "production/requirements.txt"
     sys.exit(
         f'Missing {e.name}. Activate the project environment and run python -m pip install -r "{requirements}"'
     )

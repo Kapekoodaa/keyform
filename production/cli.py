@@ -4,7 +4,7 @@ import numpy as np
 from studio.inspect_video import analyze, probe
 from .contract import ROOT, blank, save, read, resolve, docs, need, asset_path
 from .quality import originality, verify
-from .render import browser, board, export
+from .render import browser, board, export, still, reactive_peaks
 
 
 def digest(p):
@@ -106,13 +106,14 @@ def package(p, b, report):
     print(p / "delivery.zip")
 
 
-def run(cmd, p):
+def run(cmd, p, at=None):
     d = read(p)
     fonts, warnings = resolve(p, d)
     warnings += originality(d)
     b = d["brief"]
     report = dict(
         inputs=digest(p),
+        reactive_peaks=reactive_peaks(d["timeline"]),
         warnings=warnings,
         corrections=[],
         errors=[],
@@ -123,6 +124,10 @@ def run(cmd, p):
         ],
     )
     path = p / "review.json"
+    if cmd == "still":
+        with browser() as page:
+            print(still(page, p, d, fonts, at))
+        return
     if cmd == "validate":
         print("Valid.", *warnings)
         return
@@ -186,12 +191,18 @@ def run(cmd, p):
 def main():
     parser = argparse.ArgumentParser()
     subs = parser.add_subparsers(dest="cmd", required=True)
-    commands = "new validate board preview review render repair package analyze legacy"
+    commands = (
+        "new validate still board preview review render repair package analyze legacy"
+    )
     for name in commands.split():
         sub = subs.add_parser(name)
         if name == "legacy":
             sub.add_argument("study", choices=["bounce", "focus", "forma"])
         sub.add_argument("path", type=Path)
+        if name == "still":
+            sub.add_argument(
+                "--at", type=float, help="Seconds. Defaults to storyboard hero."
+            )
         if name == "analyze":
             sub.add_argument("out", nargs="?", type=Path)
     subs.add_parser("doctor")
@@ -246,6 +257,6 @@ def main():
         elif a.cmd == "analyze":
             analyze_reference(p, a.out or p.with_suffix(".analysis"))
         else:
-            run(a.cmd, p)
+            run(a.cmd, p, getattr(a, "at", None))
     except Exception as e:
         parser.exit(1, f"{a.cmd}: {e}\n")

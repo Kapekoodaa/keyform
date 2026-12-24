@@ -162,3 +162,72 @@ class Production(unittest.TestCase):
         self.project()
         with self.assertRaisesRegex(ValueError, "changed"):
             run("package", self.p)
+
+    def test_reactive_fields(self):
+        from production.render import reactive_peaks, still
+
+        src = ROOT.parent / "sound/library/impact-a.wav"
+        shutil.copy(src, self.p / "assets")
+        self.b.update(assets=[src.name], sound=True)
+        self.t.update(
+            events={"hit": 0.2}, audio=[dict(src=src.name, at="hit", react="fx")]
+        )
+        self.t["layers"] = [
+            dict(
+                id=name,
+                kind="field",
+                form=form,
+                x=240,
+                y=135,
+                w=380,
+                h=242,
+                bloom=0.7,
+                seed=8,
+                count=20,
+                fill="#ff593a",
+                bind=dict(amount=dict(signal="fx_level")),
+            )
+            for name, form in zip("abcd", ["threads", "shell", "rings", "dust"])
+        ]
+        self.project()
+        d = read(self.p)
+        fonts, _ = resolve(self.p, d)
+        for key in ("level", "bass", "body", "air"):
+            track = d["timeline"]["signals"]["fx_" + key]
+            self.assertEqual(track[0][:2], [0.2, 0])
+            self.assertEqual(track[-1][1], 0)
+            self.assertTrue(all(0 <= pt[1] <= 1 for pt in track))
+        peak = reactive_peaks(d["timeline"])["a.fx_level"]
+        self.assertGreater(peak, 0.2)
+        with browser() as page:
+            prepare(page, self.p, d, fonts, 1)
+
+            def capture(t):
+                return page.evaluate("a=>frame(a)", [t, 24, False])["image"]
+
+            first = capture(peak)
+            self.assertNotEqual(first, capture(0.12))
+            self.assertEqual(first, capture(peak))
+            self.assertGreater(still(page, self.p, d, fonts, None).stat().st_size, 1000)
+            with self.assertRaisesRegex(ValueError, "inside"):
+                still(page, self.p, d, fonts, 1)
+        self.t["signals"] = {"fx_level": 0}
+        with self.assertRaisesRegex(ValueError, "unique react"):
+            self.project()
+
+    def test_field_guards(self):
+        self.l.update(form="dust")
+        with self.assertRaisesRegex(ValueError, "field controls"):
+            self.project()
+        self.t["layers"] = [
+            dict(id="a", kind="field", form="rings", count=300, w=200, h=200)
+        ]
+        with self.assertRaisesRegex(ValueError, "240 strands"):
+            self.project()
+
+    def test_style_transfer_warning(self):
+        d = self.project()
+        d["storyboard"]["beats"][0][
+            "action"
+        ] = "ocean follows music, bass slider to planet"
+        self.assertTrue(any("Tide" in w for w in originality(d)))

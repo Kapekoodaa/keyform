@@ -32,6 +32,7 @@ def browser():
         try:
             page = client.new_page()
             page.add_script_tag(path=str(ROOT / "stage.js"))
+            page.add_script_tag(path=str(ROOT / "fields.js"))
             yield page
         finally:
             client.close()
@@ -53,6 +54,41 @@ def prepare(page, p, d, fonts, ratio):
     )
 
 
+def still(page, p, d, fonts, at):
+    b = d["brief"]
+    at = d["storyboard"]["hero"] if at is None else at
+    need(0 <= at < b["seconds"], "Choose a time in seconds inside the film")
+    prepare(page, p, d, fonts, 1)
+    frame = page.evaluate("args=>frame(args)", [at, b["fps"], False])
+    path = p / "still.jpg"
+    path.write_bytes(base64.b64decode(frame["image"]))
+    return path
+
+
+def reactive_peaks(timeline):
+    # Include the strongest response within each bound layer's life.
+    prefixes = [c["react"] + "_" for c in timeline.get("audio", []) if "react" in c]
+    peaks = {}
+    for layer in timeline["layers"]:
+        for binding in layer.get("bind", {}).values():
+            name = binding["signal"]
+            if not any(
+                name == prefix + band
+                for prefix in prefixes
+                for band in ("bass", "body", "air", "level")
+            ):
+                continue
+            keys = timeline["signals"][name]
+            peak = max(
+                (k for k in keys if layer["start"] <= k[0] < layer["end"]),
+                key=lambda k: k[1],
+                default=None,
+            )
+            if peak and peak[1] > 0:
+                peaks[layer["id"] + "." + name] = peak[0]
+    return peaks
+
+
 def board(page, p, d, fonts):
     b, s = d["brief"], d["storyboard"]
     prepare(page, p, d, fonts, min(1, 640 / b["width"]))
@@ -61,6 +97,7 @@ def board(page, p, d, fonts):
         0,
         *(last * i / 8 for i in range(1, 8)),
         s["hero"],
+        *reactive_peaks(d["timeline"]).values(),
         last,
         *d["timeline"].get("events", {}).values(),
     }
